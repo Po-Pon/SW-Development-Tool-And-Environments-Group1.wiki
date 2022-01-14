@@ -1,9 +1,9 @@
 # Trello
-## > Pros:
+> ## Pros:
 * #1
 * #2
 * #3
-## Cons:
+> ## Cons:
 * #1
 * #2
 * #3
