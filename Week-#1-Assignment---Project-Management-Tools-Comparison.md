@@ -117,6 +117,77 @@
 
 ------------
 
+## ราคา Plans
+<table>
+<tbody>
+<tr>
+<td><b>Basic</b></td>
+<td><b>Premium</b></td>
+<td><b>Business</b></td>
+</tr>
+<tr>
+<td>สำหรับบุคคลหรือทีมที่เพิ่งเริ่มต้น Project</td>
+<td>สำหรับบุคคลหรือทีมที่เพิ่งเริ่มต้น Project</td>
+<td>สำหรับ ทีม และ บริษัท ที่ต้องการเริ่มต้นการจัดการงาน</td>
+</tr>
+<tr>
+<td>Free</td>
+<td>ราคา 10.99 USD ต่อเดือน</td>
+<td>ราคา 24.99 USD ต่อเดือน</td>
+</tr>
+<tr style="vertical-align:top;">
+<td> <!-- Free -->
+<ul>
+<li>Unlimited tasks</li>
+<li>Unlimited projects</li>
+<li>Unlimited messages</li>
+<li>Unlimited activity log</li>
+<li>Unlimited file storage (100MB per file)</li>
+<li>Collaborate with up to 15 teammates</li>
+<li>List view projects</li>
+<li>Board view projects</li>
+<li>Calendar view</li>
+<li>Assignee and due dates</li>
+<li>Project Overview</li>
+<li>Project Brief</li>
+<li>iOS and Android mobile apps</li>
+<li>Time tracking with integrations - See time tracking apps</li>
+<li>100+ free integrations with your favorite apps</li>
+</ul>
+</td>
+<td> <!-- Premium -->
+<ul>
+<li>Timeline</li>
+<li>Unlimited Dashboards</li>
+<li>Reporting across unlimited projectsNEW</li>
+<li>Advanced search</li>
+<li>Custom fields</li>
+<li>Unlimited free guests</li>
+<li>Forms</li>
+<li>Rules</li>
+<li>Start dates and times</li>
+<li>Task Templates</li>
+<li>Milestones</li>
+<li>Admin Console</li>
+<li>Private teams & projects</li>
+</ul>
+</td>
+<td> <!-- Business -->
+<ul>
+<li>Portfolios</li>
+<li>Goals</li>
+<li>Workload</li>
+<li>Custom rules builder</li>
+<li>Forms branching & customization</li>
+<li>Approvals</li>
+<li>Proofing</li>
+<li>Lock custom fields</li>
+<li>integrations with Salesforce, Adobe Creative Cloud, Tableau, Power BI</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## ข้อดี
 * มีรูปแบบการแสดงผลทั้งหมด 4 รูปแบบ คือ 1.) List 2.) Board 3.) Timeline 4.) Calendar
