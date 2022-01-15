@@ -1,6 +1,6 @@
 ## Welcome to Group1 wiki
 
-* [Our Teams](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Our-Team)
+* [Our Team](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Our-Team)
 
 ## Assignment
 
