@@ -4,6 +4,12 @@
 - [Notion](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Notion)
 - [Redmine](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Redmine)
 - [Jira](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Jira)
+# Project management tool ที่เลือกใช้
+<br /><br />
+<p align="center">
+<a href="https://trello.com/th"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task%201/trello_logo.png?raw=true" /></a>
+</p>
+
 # [Trello](https://www.trello.com)
 > ## ข้อดี:
 * มีการอัพเดทแบบทันทีโดยไม่มีการดีเลย์หรือการต้องรีเฟรชหน้าเพจ
