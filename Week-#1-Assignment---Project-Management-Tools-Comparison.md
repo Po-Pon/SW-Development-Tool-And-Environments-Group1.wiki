@@ -1,3 +1,9 @@
+# Project management tools
+- [Trello](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Trello)
+- [Asana](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Asana)
+- [Notion](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Notion)
+- [Redmine](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Redmine)
+- [Jira](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-%231-Assignment---Project-Management-Tools-Comparison#Jira)
 # [Trello](https://www.trello.com)
 > ## ข้อดี:
 * มีการอัพเดทแบบทันทีโดยไม่มีการดีเลย์หรือการต้องรีเฟรชหน้าเพจ
@@ -206,7 +212,7 @@
 * การแสดงผลอาจไม่ real time ในบางครั้ง อาจต้องใช้การ refresh เพื่ออัปเดตข้อมูล
 * อาจมีความซับซ้อนในการใช้งานเล็กน้อยสำหรับผู้ใช้ใหม่
 
-# [Notion](https://www.notion.so/) คืออะไร
+# [Notion](https://www.notion.so/)
 Notion เป็นซอฟต์แวร์notetaking และ project management software ที่ช่วยให้ผู้ใช้บริหารจัดการชีวิตส่วนตัวและช่วยในการบริหารธุรกิจโดยการบันทึกเป็น Note หรือ Task
 
 ------------
