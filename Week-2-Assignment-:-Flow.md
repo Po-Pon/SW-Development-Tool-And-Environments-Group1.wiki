@@ -1,5 +1,17 @@
-# USER FLOW
+# Flow : ค้นหาและจองเตียง
+## User Flow
+## UI Flow
+## Acceptance Test
+## Technical
 
-# UI FLOW
+# Flow : การเพิ่ม/ลดจำนวนเตียงของผู้ให้บริการ
+## User Flow
+## UI Flow
+## Acceptance Test
+## Technical
 
-# ACCEPTANCE TEST
+# Flow : การอัปเดตผู้ติดเชื้อรายวัน
+## User Flow
+## UI Flow
+## Acceptance Test
+## Technical
