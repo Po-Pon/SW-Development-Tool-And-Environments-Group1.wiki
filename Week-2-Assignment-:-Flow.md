@@ -8,7 +8,7 @@
 <span></span> 4. ยืนยันการจองเตียง (หลังจากที่ได้ทำการกรอกข้อมูลส่วนตัวของผู้จองและอ่านรายละเอียดแล้ว)
 ## UI Flow
 - Main Page <br>
-<img src="https://raw.githubusercontent.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/main/Tasks/Task2/searchingAndReservingBedFeature_mainPage.jpg" alt="searchingAndReservingBedFeature_mainPage" height="400"> <br>
+<img src="https://raw.githubusercontent.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/main/Tasks/Task2/searchingAndReservingBedFeature_MainPage.jpg" alt="searchingAndReservingBedFeature_mainPage" height="400"> <br>
 - หน้าแสดงผลลัพธ์การค้นหาเตียง <br>
 <img src="https://raw.githubusercontent.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/main/Tasks/Task2/searchingAndReservingBedFeature_bedSearchingResultsPage.jpg" alt="searchingAndReservingBedFeature_bedSearchingResultsPage" height="400"> <br>
 - หน้ายืนยันการจองเตียง <br>
