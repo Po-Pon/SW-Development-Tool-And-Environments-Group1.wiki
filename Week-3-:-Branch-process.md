@@ -9,3 +9,6 @@
 
 # Development Workflow 
 <p align="center">
+<img src="https://github.com/docxed/virusbooking/blob/main/tasks/Task3/flow.png?raw=true">
+</p>
+การจัดการ pull request หรือ PR จะเป็นแบบ manual เนื่องจากต้องทำการ Review และ ทดสอบ code โดยเงื่อนไขของการ review คือจะต้องมี Reviewer อย่างน้อย 2 คน มาเป็นผู้รีวิว โดยประเด็นหลัก ๆ ที่จะใช้ในการสนทนาจะมี
