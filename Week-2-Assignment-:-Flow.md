@@ -103,3 +103,90 @@ Test
 Deploy
 
 - ใช้ Heroku ในการdeploy
+
+Database
+มีการใช้ Firebase โดยใช้ 1 Collection
+  - Bed Collection
+ 
+2. bookingBed API : API สำหรับการจองเตียงที่ผู้ใช้เลือก
+
+Design API
+
+- End point: /bookinBed
+- Request: POST (เป็นข้อมูลการจองของผู้ใช้)
+- Response: JSON
+
+Develop
+
+- ExpressJs เว็บเฟรมเวิร์คจาก NPM ที่ใช้สำหรับพัฒนาเว็บแอพพลิเคชันหรือเว็บไซต์บน Node.js
+
+Test
+
+- ตรวจสอบการเข้าถึงแล้วการเชื่อมต่อกับฐานข้อมูล
+- ตรวจสอบข้อมูลที่ส่งมาว่าได้รับข้อมูลทั้งหมด
+- ตรวจสอบการส่งข้อมูลจากผู้ใช้ไปสู่ backend
+
+Deploy
+
+- ใช้ Heroku ในการdeploy
+
+Database
+
+มีการใช้ Firebase โดยใช้ 1 Collection
+- Bed Collection
+ 
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87/tech.jpg?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87/tech.jpg?raw=true" width="50%" height="50%" /></a>
+</p>
+<br /><br />
+
+## Flowchart
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87/flowchart.png?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87/flowchart.png?raw=true" width="20%" height="20%" /></a>
+</p>
+<br />
+คำอธิบายของ Flowchart นี้:
+Flowchart นี้แสดงถึงการทำงานของฟีเจอร์ของ "การค้นหาเตียงและการจองเตียง" มีขั้นตอนต่าง ๆ คือ
+
+1. ผู้ใช้ป้อนคำค้นหาเข้ามา
+2. ผู้ใช้นำตัวกรองการค้นหามาใช้ (ค่าตั้งต้นคือไม่มีตัวกรองการค้นหา)
+3. ระบบนำไปเทียบกับข้อมูลในฐานข้อมูล<br />
+&nbsp;&nbsp;&nbsp;&nbsp;3.1 ถ้าระบบไม่พบข้อมูลที่ตรงกับที่ผู้ใช้ป้อนคำค้นหาเข้ามาในฐานข้อมูล ระบบจะพาผู้ใช้กลับไปยังหน้าค้นหา<br />
+&nbsp;&nbsp;&nbsp;&nbsp;3.2 ถ้าระบบพบข้อมูลที่ตรงกับที่ผู้ใช้ป้อนคำค้นหาเข้ามาในฐานข้อมูล ระบบจะแสดงรายชื่อของเตียงที่มีเพื่อให้ผู้ใช้ทำการเลือก และสามารถไปสู่ขั้นถัดไปของกระบวนการได้
+4. ในขั้นตอนของการจองเตียง ผู้ใช้จะมีทางเลือกอยู่ 2 ทาง คือ จองหรือไม่จองเตียง โดยที่<br />
+&nbsp;&nbsp;&nbsp;&nbsp;4.1 ผู้ใช้ตัดสินใจที่จะไม่จองเตียง - ถ้าผู้ใช้ตัดสินใจไม่จองเตียง ระบบจะพาผู้ใช้ย้อนกลับไปยังขั้นตอนของการเลือกเตียงเพื่อดูตัวเลือกอื่น ๆ
+&nbsp;&nbsp;&nbsp;&nbsp;4.2 ผู้ใช้ตัดสินใจที่จะจองเตียง ระบบจะทำการตรวจสอบว่าผู้ใช้คนนั้นเคยทำการจองเตียงมาก่อนหรือ
+5. ในขั้นตอนนี้ระบบจะทำการตรวจสอบความซ้ำซ้อนของการจองเตียงสำหรับผู้ใช้แต่ละคนที่กำลังใช้งานระบบอยู่ ณ ขณะนั้น ๆ ผลลัพธ์ที่เป็นไปได้จากขั้นตอนนี้จะมีอยู่ 2 แบบ คือ<br />
+&nbsp;&nbsp;&nbsp;&nbsp;5.1 ตรวจพบการซ้ำของการจอง - จบกระบวนการใน Flowchart นี้โดยไม่มีการจอง<br />
+&nbsp;&nbsp;&nbsp;&nbsp;5.2 ตรวจไม่พบการซ้ำของการจอง - เพิ่มข้อมูลของการจองเตียงเข้าไปในฐานข้อมูล พร้อมทั้งแสดงผลลัพธ์ของการจองให้ผู้ใช้ได้รับทราบ
+
+
+<br />
+
+# 2. ผู้ให้บริการเตียงเพิ่ม/ลดจำนวนเตียงที่ให้บริการได้
+## User Flow
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/userflow.png?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/userflow.png?raw=true" /></a>
+</p>
+<br />
+User Flow ของฟีเจอร์ผู้ให้บริการเตียงเพิ่ม/ลดจำนวนเตียงที่ให้บริการได้ประกอบด้วย 5 ขั้นตอนดังนี้
+
+1. ผู้ให้บริการเตียงเลือกเข้าหน้าการจัดการเตียงจากหน้า Main
+2. เลือกสถานที่ ที่ให้บริการเตียงที่ต้องการจัดการเพิ่ม/ลด จากนั้นจะเข้ามาที่หน้าของการแก้ไขข้อมูลเตียง
+3. ทำการแก้ไขข้อมูล และเพิ่ม/ลดจำนวนเตียงตามที่ต้องการ
+4. กดอัปเดตข้อมูล จากนั้นจะเข้ามาที่หน้า ยืนยันการอัปเดตข้อมูลเตียง
+5. ตรวจสอบ และ กดยืนยันการอัปเดตข้อมูล
+
+<br />
+
+## UI Flow
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/uiflow.jpg?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/uiflow.jpg?raw=true" /></a>
+</p>
+<br />
+ในส่วนของ UI Flow จะประกอบไปด้วย 4 หน้าหลัก ๆ
+
+1. Main  เป็นหน้าแรกที่ user จะพบหลังจากที่ Login เข้าสู่ระบบ ภายในหน้านี้จะเป็นหน้าหลักของแอพพลิเคชั่นที่ให้ผู้ใช้สามารถเลือกใช้งานฟังก์ชั่นหลักๆได้จากหน้า Main นี้
+ซึ่ง user สามารถเข้าสู่หน้าการจัดการเตียงผ่านทางหน้า Main นี้
+2. หน้าการจัดการเตียง ในหน้านี้เป็นหน้าที่รวบรวม list ของสถานที่ที่ให้บริการเตียงที่ผู้ให้บริการเตียงสามารถทำการจัดการได้
+3. หน้าแก้ไขข้อมูลเตียง หน้านี้จะปรากฏเมื่อผู้ให้บริการเตียงทำการเลือกสถานที่ที่ให้บริการเตียงที่ต้องการแก้ไข 
