@@ -250,3 +250,66 @@ Test
 Deploy
 
 - ใช้ Heroku ในการdeploy
+
+Database
+
+มีการใช้ Firebase โดยใช้ 2 Collection
+
+- Bed Collection
+- User Collection
+
+4. getBedAllByUserId API : API สำหรับการดึงข้อมูลว่าผู้ให้บริการเตียงเป็นเป็นเจ้าของเตียงอะไรบ้าง
+Design API
+
+- End point: /getBedByUserId
+  - Parameters
+    - UserID : ของผู้ให้บริการเตียง  
+- Request: GET 
+- Response: JSON
+
+Develop
+
+- ExpressJs เว็บเฟรมเวิร์คจาก NPM ที่ใช้สำหรับพัฒนาเว็บแอพพลิเคชันหรือเว็บไซต์บน Node.js
+
+Test
+
+- ตรวจสอบการเข้าถึงแล้วการเชื่อมต่อกับฐานข้อมูล
+- ตรวจสอบข้อมูลที่ส่งมาว่าได้รับข้อมูลทั้งหมด
+
+Deploy
+
+- ใช้ Heroku ในการdeploy
+
+Database
+
+มีการใช้ Firebase โดยใช้ 1 Collection
+
+- User Collection
+
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/tech.jpg?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/tech.jpg?raw=true" /></a>
+</p>
+<br /><br />
+
+## Flowchart
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/flowchart.png?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-%E0%B8%A5%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%84%E0%B8%94%E0%B9%89/flowchart.png?raw=true" width="20%" height="20%" /></a>
+</p>
+<br />
+
+คำอธิบายของ Flowchart นี้: Flowchart นี้แสดงถึงการทำงานของ feature "การเพิ่ม/ลดเตียงที่ให้บริการของผู้ให้บริการ" มีขั้นตอนต่าง ๆ คือ
+1. ผู้ใช้เลือกเมนูของการเพิ่มเตียง
+2. ผู้ใช้ทำการแก้ไขข้อมูล - ในขั้นตอนนี้ระบบจะมีการตรวจสอบว่าในกล่องข้อความผู้ใช้ได้เว้นว่างบางกล่องข้อความหรือทุกกล่องข้อความหรือไม่ โดยที่
+    - ถ้าหากผู้ใช้ได้เว้นว่างบางกล่องข้อความหรือทุกกล่องข้อความ ระบบจะไม่พาไปยังขั้นถัดไปใน Flowchart นี้
+    - ถ้าหากทุกกล่องข้อความมีข้อความทั้งหมด ระบบจะดำเนินการในขั้นตอนถัดไป
+3. แสดงข้อมูลเก่าที่ผู้ใช้ต้องการที่จะแก้ไขให้ผู้ใช้ดู โดยที่ผู้ใช้สามารถที่จะทำแก้ไขข้อมูลเก่าให้เป็นปัจจุบันได้
+4. ผู้ใช้ทำการตรวจสอบความถูกต้องของข้อมูลที่ผ่านการทำการแก้ไขมาแล้ว ผู้ใช้จะมี 2 ทางเลือกในขั้นตอนนี้คือ
+    - ผู้ใช้คิดว่าข้อมูลยังไม่ถูกต้อง - ถ้าผู้ใช้คิดว่าข้อมูลยังไม่ถูกต้อง ผู้ใช้สามารถเลือกที่จะกดปุ่มยกเลิกเพื่อกลับไปทำการแก้ไขข้อมูลให้ถูกต้องได้
+    - ผู้ใช้คิดว่าข้อมูลถูกต้องแล้ว - ถ้าผู้ใช้คิดว่าข้อมูลถูกต้องแล้ว ผู้ใช้สามารถที่จะกดปุ่มยืนยันเพื่อยืนยันความถูกต้องของข้อมูลที่แก้ไขแล้วได้ ซึ่งจะนำไปสู่ขั้นตอนถัดไปในกระบวนการ
+5. ระบบจะอัพเดตข้อมูลในฐานข้อมูลให้เป็นข้อมูลใหม่ และจะจบกระบวนการใน Flowchart นี้
+
+
+<br />
+
+# 3. อัปเดตผู้ติดเชื้อรายวัน
+## User Flow
