@@ -1,5 +1,6 @@
 ## Welcome to Group1 wiki
 
+* [ข้อกำหนดและรูปแบบในการตั้ง commit message](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1#readme)
 * [Our Team](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Our-Team)
 
 ## Assignment
