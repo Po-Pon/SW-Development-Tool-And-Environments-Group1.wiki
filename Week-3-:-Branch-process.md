@@ -21,3 +21,6 @@
 
 - Add reviews ซึ่งก็คืออยากให้ใครมาดู PR ของตน 
 - แนบไฟล์ Screenshot ของ Feature นั้น ๆ ลงไป สำหรับ Front End อาจจะแนบรูปส่วนที่เป็น UI หรือ Back End อาจจะแนบรูปในส่วนของ API Spec ซึ่งจะช่วยให้ Reviewers สามารถ โฟกัสได้ทันว่า PR นั้นจะสื่ออะไร
+- รอให้มีคนมากด Approve ซึ่งต้องการ 1 Approve เป็นขั้นต่ำ
+- สร้าง PR ที่จาก Feature branch ที่เราต้องการ Merge เข้าไปยัง Main branch
+- ตั้งชื่อ PR ให้สอดคล้องกับ Project management tool: Trello 
