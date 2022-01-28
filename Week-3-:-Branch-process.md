@@ -6,13 +6,13 @@
 
 # Branch Process 
 <p align="center">
-<img src="https://github.com/docxed/virusbooking/blob/main/tasks/Task3/process.png?raw=true">
+<img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task3/process.png?raw=true">
 </p>
 กระบวนการ branch process เริ่มจากแต่ละคนในทีม folk base repository ไปเป็น personal repository ของตนเอง จากนั้นก็ clone ลงเครื่องตัวเอง เพื่อลงมือทำพัฒนางานที่ได้รับมอบหมาย เมื่อเสร็จแล้วก็ commit และ push เข้า personal repository ของตนเอง จากนั้นก็ทำการขอ pull request มาที่ base repository
 
 # Development Workflow 
 <p align="center">
-<img src="https://github.com/docxed/virusbooking/blob/main/tasks/Task3/flow.png?raw=true">
+<img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task3/flow.png?raw=true">
 </p>
 การจัดการ pull request หรือ PR จะเป็นแบบ manual เนื่องจากต้องทำการ Review และ ทดสอบ code โดยเงื่อนไขของการ review คือจะต้องมี Reviewer อย่างน้อย 2 คน มาเป็นผู้รีวิว โดยประเด็นหลัก ๆ ที่จะใช้ในการสนทนาจะมี
 
