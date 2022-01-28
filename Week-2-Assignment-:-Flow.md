@@ -313,3 +313,65 @@ Database
 
 # 3. อัปเดตผู้ติดเชื้อรายวัน
 ## User Flow
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/userflow.png?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/userflow.png?raw=true" /></a>
+</p>
+<br />
+
+User Flow ของฟีเจอร์อัปเดตผู้ติดเชื้อรายวัน แบ่งออกได้เป็น 2 ขั้นตอนดังนี้
+
+1. User ต้องการทราบจำนวนของผู้ติดเชื้อรายวัน
+2. User ทำการ login เข้าสู่ระบบ เพื่อดูจำนวนของผู้ติดเชื้อรายวันผ่านหน้า Main ของแอพพลิเคชั่น
+
+
+<br />
+
+## UI Flow
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/uiflow.png?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/uiflow.png?raw=true" /></a>
+</p>
+<br />
+
+ในส่วน UI Flow มีเพียง 1 หน้าหลัก ๆ คือ หน้า Main เป็นหน้าแรกที่ผู้ใช้จะพบหลังจากได้ทำการล็อกอินเข้าสู่ระบบ เป็นหน้าที่รวบรวมฟีเจอร์หลัก ๆ ของแอปพลิเคชั่นไว้ในหน้านี้ นอกจากนี้ยังเป็นหน้าที่แสดงผลจำนวนผู้ติดเชื้อรายวัน
+
+<br />
+
+## Acceptance Test
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/acctest.png?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/acctest.png?raw=true" /></a>
+</p>
+<br />
+
+case1: การที่ระบบจะสามารถแสดงผลข้อมูลเกี่ยวกับการติดเชื้อโควิดได้นั้นจะต้อง ทำการ Get ข้อมูลจากเว็บปลายทางสำเร็จ<br />
+case2: การที่ระบบไม่สามาถแสดงผลข้อมูลเกี่ยวกับการติดเชื้อโควิดได้นั้นสามารถเกิดจากระบบไม่สามารถ Get ข้อมูล จากเว็บปลายทางได้
+
+<br />
+
+## Technical
+ในด้าน technical ของ feature การดูอัปเดตผู้ติดเชื้อรายวัน สามารถอธิบายและแบ่งออกเป็นหัวข้อย่อย ๆ ได้ ดังนี้
+
+**Frontend**
+
+ในส่วน Frontend เราจะมีการกำหนดขั้นตอนการพัฒนาอยู่ทั้งหมด 5 ขั้นตอน พร้อมกำหนดรายละเอียดคร่าว ๆ ลงในแต่ละขั้นตอน ดังนี้
+
+1. ออกแบบ UI เป็นการออกแบบหน้าตา UI ของการทำงานต่าง ๆ ที่เกี่ยวข้องกับ Feature การดูอัปเดตผู้ติดเชื้อรายวัน โดยใน Feature นี้ จะมีหน้าจอหลักอยู่เพียงหน้าจอเดียว ได้แก่ หน้าแสดงผลการอัปเดตผู้ติดเชื้อรายวัน
+2. ออกแบบ Business Logic เป็นการออกแบบตัว Frontend ให้ตอบสนองกับตัว Business ที่ต้องการจาก feature ตัวนี้
+3. ทำการเขียนโค้ดเพื่อพัฒนาหน้า UI ต่าง ๆ ขึ้นมา ตามที่ได้ออกแบบไว้ใน 2 ขั้นตอนที่กล่าวไปข้างต้น โดยในส่วนนี้จะใช้ Vue.JS ในการพัฒนาเป็นหลัก โดยที่อาจจะมีการใช้เครื่องมืออื่น ๆ ในการพัฒนาร่วมด้วย ยกตัวอย่างเช่น
+
+- HTML
+- CSS
+- Bootstrap
+
+4. ทำการ Test หรือก็คือ ทำการทดสอบตัว Frontend ที่พัฒนาจนเสร็จสิ้นแล้วในแต่ละส่วน ว่าสามารถทำงานได้สมบูรณ์ตามที่คาดหวังไว้หรือไม่ ไปจนถึงการทดสอบส่วนของ Frontend ที่เกี่ยวข้องทั้งหมด เพื่อทำการยืนยันความสมบูรณ์ในขั้นสุดท้าย
+5. ทำการ Deploy เป็นขั้นตอนสุดท้ายในขั้นตอนการพัฒนาที่ได้กำหนดไว้ โดยเมื่อทำการทดสอบตัว Frontend จนสมบูรณ์แล้ว จะทำการ Deploy Frontend ในส่วนนั้น ๆ โดยใช้ HEROKU
+
+**Backend**
+
+- API ของทางDepartment of Disease Control of Thailand (กรมควบคุมโรค) โดยเราจะใช้ API : https://covid19.ddc.moph.go.th/api/Cases/today-cases-all
+- API ของทาง DIsease.sh โดยเราจะใช้ API : https://corona.lmao.ninja/v2/countries/TH
+
+
+<p align="center">
+<a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/tech.jpg?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99/tech.jpg?raw=true" width="50%" height="50%" /></a>
+</p>
+<br /><br />
