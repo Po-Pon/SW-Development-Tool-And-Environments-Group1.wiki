@@ -1,5 +1,5 @@
 
-> [ค้นหาและจองเตีย Demo](https://still-everglades-77754.herokuapp.com/)
+> [ค้นหาและจองเตียง Demo](https://still-everglades-77754.herokuapp.com/)
 
 <h1>
  Killer feature ค้นหาและจองเตียง </h1>
