@@ -70,6 +70,11 @@
 
  > [Demo ค้นหาและจองเตียง](https://still-everglades-77754.herokuapp.com/)
 
+```
+อีเมล: test@gmail.com
+รหัสผ่าน: Passw0rd
+```
+
  <h2>
  Coding with Team
  </h2>
