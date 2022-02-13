@@ -1,6 +1,3 @@
-
-> [Demo ค้นหาและจองเตียง](https://still-everglades-77754.herokuapp.com/)
-
 <h1>
  Killer feature ค้นหาและจองเตียง </h1>
  <p>
@@ -70,6 +67,9 @@
  </p>
  <h2>
  Demo and Review :: (First flow + Acceptance tests) </h2>
+
+ > [Demo ค้นหาและจองเตียง](https://still-everglades-77754.herokuapp.com/)
+
  <h2>
  Coding with Team
  </h2>
