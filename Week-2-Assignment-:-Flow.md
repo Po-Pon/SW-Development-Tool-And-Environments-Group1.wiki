@@ -83,11 +83,11 @@ case5: การจองเตียงที่ไม่สำเร็จส�
 
 **Backend**
 
-1. SearchAllBed API : API สำหรับการค้นหาเตียงทั้งหมด
+1. Findbeds API : API สำหรับการค้นหาเตียงทั้งหมด
 
 Design API
 
-- End point: /searchBed/all
+- End point: /bedsready
 - Request: GET
 - Response: JSON
 
@@ -105,14 +105,14 @@ Deploy
 - ใช้ Heroku ในการdeploy
 
 Database
-มีการใช้ Firebase โดยใช้ 1 Collection
-  - Bed Collection
+มีการใช้ MongoDB โดยใช้ 1 Collection
+  - Beds Collection
  
-2. bookingBed API : API สำหรับการจองเตียงที่ผู้ใช้เลือก
+2. Bedsdealing API : API สำหรับการจองเตียงที่ผู้ใช้เลือก
 
 Design API
 
-- End point: /bookinBed
+- End point: /bedsdealing
 - Request: POST (เป็นข้อมูลการจองของผู้ใช้)
 - Response: JSON
 
@@ -132,8 +132,9 @@ Deploy
 
 Database
 
-มีการใช้ Firebase โดยใช้ 1 Collection
-- Bed Collection
+มีการใช้ MongoDB โดยใช้ 2 Collection
+- Beds Collection
+- Bedsdealing Collection
  
 <p align="center">
 <a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87/tech.jpg?raw=true"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B8%A2%E0%B8%87/tech.jpg?raw=true" width="50%" height="50%" /></a>
@@ -253,7 +254,7 @@ Deploy
 
 Database
 
-มีการใช้ Firebase โดยใช้ 2 Collection
+มีการใช้ MongoDB โดยใช้ 2 Collection
 
 - Bed Collection
 - User Collection
@@ -282,7 +283,7 @@ Deploy
 
 Database
 
-มีการใช้ Firebase โดยใช้ 1 Collection
+มีการใช้ MongoDB โดยใช้ 1 Collection
 
 - User Collection
 
