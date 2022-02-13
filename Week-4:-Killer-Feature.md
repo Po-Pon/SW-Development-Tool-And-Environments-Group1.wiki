@@ -207,7 +207,7 @@
  <p>
  <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/7.png?raw=true" alt=""> </p>
  <p>
-<p> <!-- boss -->
+<p>
  <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/8.png?raw=true" alt=""> </p>
  <p>
  Result : API ที่เกี่ยวข้องกับการจัดเก็บและแก้ไขข้อมูลการจองเตียง สามารถครอบคลุมเงื่อนไขที่ระบุไว้ใน Task นี้ได้อย่างครบถ้วน </p>
