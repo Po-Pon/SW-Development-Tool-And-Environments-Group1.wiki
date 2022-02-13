@@ -207,3 +207,54 @@
  <p>
  <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/7.png?raw=true" alt=""> </p>
  <p>
+<p> <!-- boss -->
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/8.png?raw=true" alt=""> </p>
+ <p>
+ Result : API ที่เกี่ยวข้องกับการจัดเก็บและแก้ไขข้อมูลการจองเตียง สามารถครอบคลุมเงื่อนไขที่ระบุไว้ใน Task นี้ได้อย่างครบถ้วน </p>
+ </div>
+ <b>
+ 3. Database
+ </b>
+ <b>
+ Task 1 : ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ </b>
+ <ul>
+ <li>
+ Database ที่ออกแบบจะต้องเป็นในรูปแบบของ NOSQL </li>
+ <li>
+ Database ที่ออกแบบจะต้องมีการเก็บข้อมูลแยกย่อยออกมาทั้งหมด 2 ส่วน ได้แก่ ข้อมูลสถานที่ให้บริการเตียง และข้อมูลการจองของ User </li>
+ </ul>
+ <b>
+ Acceptance Test
+ </b>
+ <p>
+ จากการออกแบบ เราสามารถแบ่ง Database ที่เกี่ยวข้องออกเป็นทั้งหมด 3 Cllection ดังนี้ </p>
+ <ul>
+ <li>
+ User เป็น collection ที่มีหน้าที่ในการเก็บข้อมูลส่วนตัวของ User โดยประกอบด้วย attribute ดังนี้ <ol>
+ <li>
+ _id  : เป็น id ระบุตัวตนของ User </li>
+ <li>
+ idcard : เก็บข้อมูลรหัสบัตรประจำตัวประชาชนของ User </li>
+ <li>
+ fname : เก็บข้อมูลชื่อจริงของ User </li>
+ <li>
+ lname : เก็บข้อมูลนามสกุลของของ User </li>
+ <li>
+ phone : เก็บข้อมูลเบอร์โทรศัพท์ของ User </li>
+ <li>
+ lineid : เก็บข้อมูล id Line ของ User </li>
+ <li>
+ email : เก็บข้อมูล email ของ User </li>
+ <li>
+ pass : เก็บข้อมูลรหัสผ่านที่ User ใช้ในการเข้าสู่ระบบ </li>
+ </ol>
+ </li>
+ <li>
+ beds เป็น collection ที่มีหน้าที่ในการเก็บข้อมูลสถานที่ให้บริการเตียง โดยประกอบด้วย attribute ดังนี้ <ol>
+ <li>
+ _id : เป็น id ระบุสถานที่ให้บริการเตียง </li>
+ <li>
+ amount : เก็บข้อมูลจำนวนเตียงที่ว่างอยู่ของแต่ละสถานที่ให้บริการเตียง </li>
+ <li>
+ hno : เก็บข้อมูลเลขที่อยู่ของสถานที่ให้บริการเตียง </li>
+ <li>
