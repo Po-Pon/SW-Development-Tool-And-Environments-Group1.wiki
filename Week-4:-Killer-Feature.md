@@ -154,3 +154,56 @@
  <ul>
  <li>
  Endpoint : /bedsready <br> Methods: GET <br>
+ รูปแบบการทำงาน : เป็นการดึงข้อมูลสถานที่ให้บริการเตียงทั้งหมดที่พร้อมรับการจองเตียง (จำนวนเตียงที่ว่างมากกว่า 0) </li> <!-- pon -->
+ <li>
+ Endpoint : /bedsdealing <br> Methods: POST <br>
+ รูปแบบการทำงาน : เป็นการบันทึกข้อมูลการจองลงใน Database </li>
+ <li>
+ Endpoint : /beds/:id <br> Methods: GET <br>
+ รูปแบบการทำงาน : เป็นการเข้าถึงข้อมูลสถานที่รับการจองเตียงแบบเฉพาะเจาะจง เพื่อให้ User สามารถทำการจองเตียงได้ </li>
+ <li>
+ Endpoint : /bedsdealingbybeds/:id <br> Methods: GET <br>
+ รูปแบบการทำงาน : เป็นการเข้าถึงข้อมูลสถานที่รับการจองเตียงแบบที่ User ได้ทำการจองเรียบร้อยแล้ว </li>
+ </ul>
+ <p>
+ Result : API ทั้ง 4 ตัว ที่ออกแบบมานั้น สามารถครอบคลุมเงื่อนไขที่ระบุไว้ใน Task นี้ได้อย่างครบถ้วน </p>
+ <b>
+ Task 2 : พัฒนา Backend เพื่อรองรับการเข้าถึงข้อมูลสถานที่ให้บริการเตียงโดยใช้ Node.js ในการพัฒนา </b>
+ <ul>
+ <li>
+ สามารถเข้าถึงข้อมูลของสถานที่ให้บริการเตียงใน database ได้ </li>
+ <li>
+ สามารถส่งข้อมูลสถานที่ให้บริการเตียงไปกลับไปยังฝั่งของ frontend ได้อย่างถูกต้อง </li>
+ </ul>
+ <b>
+ Acceptance Test
+ </b>
+ <p>
+ API ที่เกี่ยวข้อง : /bedsready </p>
+ <div align="center">
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/4.png?raw=true" alt=""> </p>
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/5.png?raw=true" alt=""> </p>
+ <p>
+ Result : API ที่เกี่ยวข้องกับการค้นหาข้อมูลสถานที่ให้บริการเตียง สามารถทำงานได้ตรงตามเงื่อนไขที่วางไว้ </p>
+ </div>
+ <b>
+ Task 3 : พัฒนา Backend สำหรับจัดเก็บและแก้ไขข้อมูลการจองเตียง เพื่อรองรับการจองเตียงของ User โดยใช้ Node.js </b>
+ <ul>
+ <li>
+ สามารถเข้าถึงและแก้ไขข้อมูลใน Database ของการจองเตียงได้ </li>
+ <li>
+ สามารถนำข้อมูลการจองเตียงของ User จัดเก็บลง database ที่ใช้จัดเก็บข้อมูลของการจองเตียง </li>
+ </ul>
+ <b>
+ Acceptance Test
+ </b>
+ <p>
+ API ที่เกี่ยวข้อง : /bedsdealing, /beds/:id, /bedsdealingbybeds/:id </p>
+ <div align="center">
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/6.png?raw=true" alt=""> </p>
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/7.png?raw=true" alt=""> </p>
+ <p>
