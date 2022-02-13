@@ -285,3 +285,27 @@ no : เก็บข้อมูลเลขหมู่ของสถานท
  </li>
  </ul>
  <p>
+ Result : จากข้อมูลการออกแบบ Database ดังกล่าว จะเห็นได้ว่าสามารถตอบสนองตรงตามเงื่อนไขที่ได้ตั้งไว้อย่างครบถ้วน </p>
+ <b>
+ Task 2 : สร้าง Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ </b>
+ <ul>
+ <li>
+ Database ที่พัฒนาขึ้นมาสามารถจัดเก็บข้อมูลที่จำเป็นทั้งหมดได้ ตามที่ออกแบบไว้ </li>
+ <li>
+ Database ที่พัฒนาขึ้นมาจะต้องมีการใช้ชนิดข้อมูล (Data Type) ที่เหมาะสมกับข้อมูลนั้น </li>
+ </ul>
+ <b>
+ Acceptance Test
+ </b>
+ <p>
+ ตัวอย่างโครงสร้างของ collection ตามที่ได้ออกแบบไว้ </p>
+ <div align="center">
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/9.png?raw=true" alt=""> </p>
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/10.png?raw=true" alt=""> </p>
+ <p>
+ <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/11.png?raw=true" alt=""> </p>
+ <p>
+ Result : จากตัวอย่างโครงสร้างดังกล่าว สามารถบอกได้ว่า Database ที่พัฒนาขึ้นมา สามารถตอบสนองได้ตรงตามเงื่อนไขที่ได้ตั้งไว้ </p>
+ </div>
