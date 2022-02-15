@@ -93,8 +93,8 @@
  <br>
  <p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/coding%20pr.png?raw=true" alt=""></p>
  <p><b>Pull request</b></p>
- <br>
  </div>
+ <br>
  <h2>เงื่อนไขในการผ่าน Acceptance Test</h2> <b>
  1. Frontend
  </b>
