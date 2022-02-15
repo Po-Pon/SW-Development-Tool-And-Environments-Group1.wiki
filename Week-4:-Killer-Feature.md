@@ -2,6 +2,16 @@
  Killer feature ค้นหาและจองเตียง </h1>
  <p>
  สาเหตุที่ทางกลุ่มผู้พัฒนาเลือกให้ฟีเจอร์การค้นหาและจองเตียงเป็น Killer feature นั้น เป็นเพราะว่าฟีเจอร์นี้ตอบโจทย์และแก้ปัญหา Pain point ของกลุ่มเป้าหมายผู้ใช้งานในปัจจุบันที่มีความต้องการจองเตียงเพื่อรักษาตัวในช่วงสถานการ์ณโควิดในปัจจุบัน ทำให้ฟีเจอร์การค้นหาและจองเตียง ถือเป็นฟีเจอร์ที่โดดเด่นและสำคัญที่สุด จึงทำให้ทางกลุ่มผู้พัฒนาเลือกฟีเจอร์ดังกล่าวขึ้นมาเป็น Killer feature </p>
+
+- [List of Task](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-4:-Killer-Feature#-list-of-task-)
+- [Deployment on target server](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-4:-Killer-Feature#-deployment-on-target-server-)
+- [Demo and Review](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-4:-Killer-Feature#-demo-and-review--first-flow--acceptance-tests-)
+- [Coding with Team](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-4:-Killer-Feature#-coding-with-team-)
+- [เงื่อนไขในการผ่าน Acceptance Test](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-4:-Killer-Feature#%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%82%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-acceptance-test)
+
+ <p> <b>หมายเหตุ</b>: การแตก  task ใน document นี้ เป็นการแตก task ในภาพรวม ทำให้ในการแตก task จริง ๆ ใน Project management tool (Trello) จะมีการแตก task แยกย่อยลงไปมากกว่านี้ </p>
+ <hr>
+
  <h2>
  List of Task
  </h2>
@@ -50,7 +60,7 @@
  <td> 1. ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ </td>
  <td align="center"> 3 ชั่วโมง </td> <td align="center"> นายปภัส เงาธัมมะสกุล </td> </tr>
  <tr>
- <td> 2. พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ Firebase ในการพัฒนา </td> <td align="center"> 3 ชั่วโมง </td> <td align="center"> นายพิชญะ สิงห์มีศรี </td> </tr>
+ <td> 2. พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ Firebase ในการพัฒนา </td> <td align="center"> 3 ชั่วโมง </td> <td align="center"> นายประธาน นาเวียง </td> </tr>
  </table>
  <h2>
  Deployment on target server </h2>
@@ -85,7 +95,9 @@
  <ul>
  <li><a href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1#readme">Commit message format คลิกที่นี่</a></li>
  <li><a
- href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-3-:-Branch-process">Collaboration with Branch strategy คลิกที่นี่</a></li> </ul>
+ href="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-3-:-Branch-process">Collaboration with Branch strategy คลิกที่นี่</a></li>
+<li><a
+ href="https://trello.com/b/iXn2GrFR">Trello คลิกที่นี่</a></li> </ul>
  <br>
  <div align="center">
  <p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task4/coding%20trello.png?raw=true" alt=""></p>
