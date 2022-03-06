@@ -1289,4 +1289,4 @@
  </tr>
  </table>
  <br>
- <p><b>หมายเหตุ: </b>นายอคิราภ์ สีแสนยง commit package-lock.json ก่อนประกาศ .gitignore</p>
+ <p><b>หมายเหตุ: </b>นายอคิราภ์ สีแสนยง commit package-lock.json ก่อนประกาศ .gitignore ของทางฝั่ง frontend และ นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง commit package-lock.json ก่อนประกาศ .gitignore ของทางฝั่ง backend</p>
