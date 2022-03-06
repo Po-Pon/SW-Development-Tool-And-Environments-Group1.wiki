@@ -1201,8 +1201,8 @@
  <tr align="center">
  <td><b>Student No.</b></td>
  <td><b>Name</b></td>
- <td><b>Line Change (%)</b></td>
  <td><b>No. of Commit (%)</b></td>
+ <td><b>Line Change (%)</b></td>
  </tr>
  <tr align="center">
  <td><b>62070112</b></td>
