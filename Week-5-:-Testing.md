@@ -1248,43 +1248,43 @@
  <tr align="center">
  <td><b>Student No.</b></td>
  <td><b>Name</b></td>
- <td><b>Line Change (%)</b></td>
  <td><b>No. of Commit (%)</b></td>
+ <td><b>Line Change (%)</b></td>
  </tr>
  <tr align="center">
  <td><b>62070112</b></td>
  <td>นายปภัส เงาธัมมะสกุล</td>
- <td></td>
- <td></td>
+ <td>16%</td>
+ <td>3.66%</td>
  </tr>
  <tr align="center">
  <td><b>62070113</b></td>
  <td>นายประธาน นาเวียง</td>
- <td></td>
- <td></td>
+ <td>8%</td>
+ <td>3.81%</td>
  </tr>
  <tr align="center">
  <td><b>62070134</b></td>
  <td>นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</td>
- <td></td>
- <td></td>
+ <td>10%</td>
+ <td>24.72%</td>
  </tr>
  <tr align="center">
  <td><b>62070139</b></td>
  <td>นายพิชญะ สิงห์มีศรี</td>
- <td></td>
- <td></td>
+ <td>9%</td>
+ <td>2.67%</td>
  </tr>
  <tr align="center">
  <td><b>62070168</b></td>
  <td>นายวิชยุตม์ ทวิชัยยุทธ</td>
- <td></td>
- <td></td>
+ <td>12%</td>
+ <td>2.67%</td>
  </tr>
  <tr align="center">
  <td><b>62070215</b></td>
  <td>นายอคิราภ์ สีแสนยง</td>
- <td></td>
- <td></td>
+ <td>40%</td>
+ <td>62.46%</td>
  </tr>
  </table>
