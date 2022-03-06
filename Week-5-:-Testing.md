@@ -559,11 +559,11 @@
  <li>ทำการ clone project จาก github มา และเปิดไฟล์ด้วย Vscode</li>
 
  <li>
- เปิด terminal ใน Vscode ขึ้นมา และพิมพ์คำสั่ง cd frontend-demo-test
+ เปิด terminal ใน Vscode ขึ้นมา และพิมพ์คำสั่ง cd backend-demo-test
  </li>
 
  <li>
- หลังเข้ามาที่ frontend-demo แล้ว พิมพ์คำสั่ง yarn เพื่อติดตั้ง node
+ หลังเข้ามาที่ backend-demo-test แล้ว พิมพ์คำสั่ง yarn เพื่อติดตั้ง node
  module
  </li>
 
@@ -970,3 +970,250 @@
  <h2>Component Test</h2>
  <ul>
  <li>
+<b>Frontend</b>
+ <p>
+ ผลการทดสอบ Component test ในส่วนของ Frontend จะแบ่งออกแป็น 4 ส่วน
+ เหมือนที่ได้กล่าวไว้ในส่วนของ test stratergies ดังนี้
+ </p>
+ <ol>
+ <li>
+ <b>การทำ Component test ในส่วนของหน้า login</b>
+ <ul>
+ <li>
+ ช่องกรอก Email ของผู้ใช้
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้า login มีในส่วนของช่องกรอก Email
+ อยู่จริง <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ช่องกรอกรหัสผ่านของผู้ใช้
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้า login
+ มีในส่วนของช่องกรอกรหัสผ่านอยู่จริง <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ปุ่มสำหรับกดเพื่อทำการ Login
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้า login
+ มีในส่วนของปุ่มสำหรับกดเพื่อทำการ Login อยู่จริง
+ <b>(Success)</b>
+ </p>
+ </li>
+ </ul>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/11.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ <li>
+ <b>การทำ Component test ในส่วนของหน้า main</b>
+ <ul>
+ <li>
+ ปุ่มสำหรับกด เพื่อเข้าถึงหน้าค้นหาเตียง
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้า main มีในส่วนของปุ่มสำหรับกด
+ เพื่อเข้าถึงหน้าค้นหาเตียง โดยจะมีอยู่ใน 2 ส่วน ได้แก่ ใน
+ navbar ของหน้า และในแทบฟีเจอร์การค้นหาและจองเตียง
+ <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ปุ่มสำหรับกด เพื่อเข้าถึงหน้าจองเตียง
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้า main มีในส่วนของปุ่มสำหรับกด
+ เพื่อเข้าถึงหน้าจองเตียง โดยจะมีอยู่ใน 2 ส่วน ได้แก่ ใน
+ navbar ของหน้า และในแทบฟีเจอร์การค้นหาและจองเตียง
+ <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ช่องแสดงชื่อ และนามสกุลของผู้ใช้
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้า main มีในส่วนของช่องแสดงชื่อ
+ และนามสกุลของผู้ใช้อยู่จริง <b>(Success)</b>
+ </p>
+ </li>
+ </ul>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/12.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ <li>
+ <b>การทำ Component test ในส่วนของหน้าค้นหาเตียง</b>
+ <ul>
+ <li>
+ ช่องเลือกจังหวัดที่ต้องการค้นหาสถานที่ให้บริการเตียง
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้าค้นหาเตียง
+ มีในส่วนของช่องเลือกจังหวัดที่ต้องการค้นหาสถานที่ให้บริการเตียงอยู่จริง
+ <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ จำนวนจังหวัดที่มีให้เลือกในช่องเลือกจังหวัด
+ <p>
+ <b>ผลการทดสอบ :</b> ในช่องเลือกจังหวัดของหน้าค้นหาเตียง
+ มีจำนวนตัวเลือกอยู่ทั้งหมด 78 ตัวเลือกครบถ้วน
+ ตามที่ได้กำหนดไว้ใน test stratergies <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ช่องแสดงตัวเลขของจำนวนสถานที่ให้บริการเตียงในจังหวัดที่ผู้ใช้เลือก
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้าค้นหาเตียง
+ มีในส่วนของช่องแสดงตัวเลขของจำนวนสถานที่ให้บริการเตียงในจังหวัดที่ผู้ใช้เลือกอยู่จริง
+ <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ช่องแสดงรายละเอียดของสถานที่ให้บริการเตียง
+ <p>
+ <b>ผลการทดสอบ :</b>
+ ในช่องแสดงรายละเอียดของสถานที่ให้บริการเตียงในหน้าค้นหาเตียง
+ มีรายละเอียดของสถานที่ให้บริการเตียงอยู่ครบถ้วน
+ ตามที่ได้กำหนดไว้ <b>(Success)</b>
+ </p>
+ </li>
+ </ul>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/13.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/14.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/15.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ <li>
+ <b>การทำ Component test ในส่วนของหน้าการจองเตียง</b>
+ <ul>
+ <li>
+ ช่องแสดงรายละเอียดต่างๆของสถานที่ให้บริการเตียง
+ <p>
+ <b>ผลการทดสอบ :</b>
+ ในช่องแสดงรายละเอียดของสถานที่ให้บริการเตียงในหน้าจองเตียง
+ มีรายละเอียดของสถานที่ให้บริการเตียงอยู่ครบถ้วน
+ ตามที่ได้กำหนดไว้ <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ช่องเลือกวันที่ผู้ใช้ต้องการเข้ามาพักอาศัย
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้าจองเตียง
+ มีในส่วนของช่องเลือกวันที่ผู้ใช้ต้องการเข้ามาพักอาศัยอยู่จริง
+ <b>(Success)</b>
+ </p>
+ </li>
+ <li>
+ ปุ่มสำหรับกด เพื่อทำการยืนยันการจองเตียง
+ <p>
+ <b>ผลการทดสอบ :</b> ในหน้าจองเตียง มีในส่วนของปุ่มสำหรับกด
+ เพื่อทำการยืนยันการจองเตียงอยู่จริง <b>(Success)</b>
+ </p>
+ </li>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/a1.png?raw=true"
+ alt=""
+ />
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/a2.png?raw=true"
+ alt=""
+ />
+ </p>
+ </ul>
+ </li>
+ </ol>
+ </li>
+ </ul>
+ <h2>End-to-End Test</h2>
+ <ul>
+ <li>
+ <b>Frontend</b>
+ <p>
+ การทดสอบแบบ End To End
+ จะเป็นการทดสอบที่คลอบคลุมการใช้งานทุกส่วนที่เกี่ยวข้องกับการใช้งาน
+ ตัว feature การจองเตียง โดยการทดสอบนั้นจะเริ่มต้นจาก
+ </p>
+ <ol>
+ <li>
+ กรอกข้อมูลที่ email และpasswordให้ถูกต้อง ในช่องกรอกข้อมูล และ
+ กดปุ่มลงชื่อเข้าใช้ที่หน้า login
+ </li>
+ <li>กดปุ่ม ค้นหาเตียง ที่หน้า index</li>
+ <li>
+ ทำการเลือกจังหวัดที่ต้องการค้นหา ที่ช่อง drop down
+ จากนั้นกดปุ่มไอคอน แว่นขยาย เพื่อค้นหา ที่หน้า findbeds
+ </li>
+ <li>
+ ทำการกดปุ่ม ดูรายละเอียด ในช่องที่เลือก เพื่อเข้าไปดูรายละเอียด
+ ในหน้า buybeds
+ </li>
+ <li>
+ ทำการเลือกวันที่ต้องการจองให้ถูกต้อง จากนั้นกดปุ่ม จอง และกดปุ่ม
+ ยืนยัน เพื่อทำการจองเตียง
+ </li>
+ </ol>
+ <p>
+ <b>ผลการทดสอบ:</b> การใช้งานโดยรวมของตัว feature การจองเตียง
+ สามารถใช้งานได้อย่างถูกต้องทุกส่วนตามที่ควรจะเป็น <b>(Success)</b>
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/16.gif?raw=true"
+ alt=""
+ width="100%"
+ />
+ </p>
+ </li>
+ </ul>
+ <h1>Code/test coverage</h1>
+ <b>Backend</b>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/17.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ <h1>Line change and Number commit of Group</h1>
+ <p><b>wiki</b></p>
+ <br>
+ <table>
+ <tr align="center">
+ <td><b>Student No.</b></td>
+ <td><b>Name</b></td>
+ <td><b>Line Change (%)</b></td>
+ <td><b>No. of Commit (%)</b></td>
+ </tr>
+ <tr align="center">
+ <td><b>62070112</b></td>
+ <td>นายปภัส เงาธัมมะสกุล</td>
+ <td></td>
+ <td></td>
+ </tr>
+ <tr align="center">
+ <td><b>62070113</b></td>
+ <td>นายประธาน นาเวียง</td>
+ <td></td>
+ <td></td>
+ </tr>
+ <tr align="center">
