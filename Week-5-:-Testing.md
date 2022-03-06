@@ -1278,7 +1278,7 @@
  <tr align="center">
  <td><b>62070168</b></td>
  <td>นายวิชยุตม์ ทวิชัยยุทธ</td>
- <td>12%</td>
+ <td>16%</td>
  <td>2.67%</td>
  </tr>
  <tr align="center">
