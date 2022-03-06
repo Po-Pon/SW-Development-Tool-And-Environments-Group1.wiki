@@ -426,3 +426,282 @@
  <li>
  <b>การทำ Component test ในส่วนของหน้าการจองเตียง</b>
  เป็นการทดสอบ
+ เพื่อดูว่าหน้าจองเตียงมีส่วนประกอบต่างๆครบถ้วนหรือไม่
+ โดยในหน้าจองเตียงจะมีส่วนประกอบที่ต้องมีอยู่ทั้งหมด 3 ส่วนประกอบ
+ ได้แก่
+ <ul>
+ <li>
+ ช่องแสดงรายละเอียดต่างๆของสถานที่ให้บริการเตียง
+ จะตัองมีส่วนประกอบย่อย ๆ อยู่ทั้งหมด ดังนี้
+ <br /><br />
+ <table>
+ <tr>
+ <td>
+ <b
+ >1.
+ ปุ่มสำหรับกดเพื่อดูดำแหน่งของสถานที่ให้บริการเตียง
+ ผ่านบริการของ Google Maps</b
+ >
+ </td>
+ </tr>
+ <tr>
+ <td>
+ <b
+ >2. ชื่อและนามสกุล
+ ของเจ้าของสถานที่ให้บริการเตียง</b
+ >
+ </td>
+ </tr>
+ <tr>
+ <td>
+ <b>3. เบอร์โทรติดต่อของสถานที่ให้บริการเตียง</b>
+ </td>
+ </tr>
+ <tr>
+ <td>
+ <b>4. LINE ID สำหรับติดต่อสถานที่ให้บริการเตียง</b>
+ </td>
+ </tr>
+ <tr>
+ <td><b>5. ข้อมูลที่อยู่ของสถานที่ให้บริการเตียง</b></td>
+ </tr>
+ <tr>
+ <td>
+ <b
+ >6.
+ จำนวนเตียงที่ว่างอยู่ของสถานที่ให้บริการเตียงที่ผู้ใช้เลือก</b
+ >
+ </td>
+ </tr>
+ </table>
+ </li>
+ <li>ช่องเลือกวันที่ผู้ใช้ต้องการเข้ามาพักอาศัย</li>
+ <li>ปุ่มสำหรับกด เพื่อทำการยืนยันการจองเตียง</li>
+ </ul>
+ </li>
+ </ol>
+ </li>
+ </ul>
+ <h2>End-to-End test</h2>
+ <ul>
+ <li>
+ <b> Frontend </b>
+ <p>
+ เป็นการทดสอบการใช้งาน ตัวfeature จองเตียงตั้งแต่เริ่มจนจบ
+ ซึ่งจะเริ่มตั้งแต่หน้า login => index => findbeds => buybeds
+ โดยมีจุดประสงค์เพื่อทดลองว่า featureนี้ สามารถใช้งานได้จริง
+ โดยเริ่มจาก
+ </p>
+ <ol>
+ <li>
+ การกรอกข้อมูล email และ รหัสผ่านให้ถูกต้อง
+ เพื่อลงชื่อเข้าใช้งานที่หน้า login
+ </li>
+ </ol>
+ <ol>
+ <li>กดปุ่มค้นหาเตียงที่หน้า index</li>
+ </ol>
+ <ol>
+ <li>ทำการเลือกจังหวัดที่ต้องการค้นหาสถานที่ ที่หน้า findbeds</li>
+ </ol>
+ <ol>
+ <li>กดดูรายละเอียดของสถานที่ ที่ต้องการจองเตียง</li>
+ </ol>
+ <ol>
+ <li>ทำการเลือกวันที่ ที่ต้องการจองเตียง</li>
+ </ol>
+ <ol>
+ <li>กดปุ่ม จอง จากนั้น กดปุ่ม ยืนยัน เพื่อทำการจอง</li>
+ </ol>
+ </li>
+ </ul>
+ <h1>Instruction of test</h1>
+ <p>
+ <b> เทคโนโลยีที่เลือกใช้ </b>
+ </p>
+ <ul>
+ <li>Cypress: ใช้ในการทดสอบส่วน Frontend</li>
+ <li>Mocha: ใช้ในการทดสอบส่วน Backend</li>
+ <li>nyc: ใช้ในการหา Code coverage Backend</li>
+ </ul>
+ <p><b>วิธีการ run automated test</b></p>
+ <p><b>Frontend</b></p>
+ <ol>
+ <li>ทำการ clone project จาก github มา และเปิดไฟล์ด้วย Vscode</li>
+ <li>
+ เปิด terminal ใน Vscode ขึ้นมา และพิมพ์คำสั่ง cd frontend-demo-test
+ </li>
+
+ <li>
+ หลังเข้ามาที่ frontend-demo แล้ว พิมพ์คำสั่ง yarn เพื่อติดตั้ง node
+ module
+ </li>
+
+ <li>
+ หลังพิมพ์คำสั่ง yarn ให้พิมพ์คำสั่ง yarn add cypress
+ เพื่อทำการติดตั้ง cypress
+ </li>
+
+ <li>
+ หลังติดตั้ง cypress ให้พิมพ์คำสั่ง yarn cypress open
+ เพื่อเปิดหน้าต่าง run test cypress ขึ้นมา แล้วเลือกไฟล์ Test
+ ที่ต้องการ run
+ </li>
+
+ <li>
+ เมื่อมีหน้าต่าง run test cypress ขึ้นมาแล้ว ให้ทำการ double click
+ เพื่อเลือกรูปแบบของ test ที่ต้องการ run test (unit, component, e2e)
+ </li>
+ </ol>
+
+ <p><b>Backend</b></p>
+ <ol>
+ <li>ทำการ clone project จาก github มา และเปิดไฟล์ด้วย Vscode</li>
+
+ <li>
+ เปิด terminal ใน Vscode ขึ้นมา และพิมพ์คำสั่ง cd frontend-demo-test
+ </li>
+
+ <li>
+ หลังเข้ามาที่ frontend-demo แล้ว พิมพ์คำสั่ง yarn เพื่อติดตั้ง node
+ module
+ </li>
+
+ <li>
+ หลังพิมพ์คำสั่ง yarn ให้พิมพ์คำสั่ง yarn add mocha chai chai-http
+ nyc --dev เพื่อทำการติดตั้ง mocha
+ </li>
+
+ <li>
+ หลังจากติดตั้ง ให้พิมพ์คำสั่ง yarn run test เพื่อทำการรันคำสั่ง test
+ </li>
+
+ <li>หลังจากจะมีหน้าต่างแสดงผลการ test ออกมา</li>
+ </ol>
+ <h1>Test result</h1>
+ <p>ผลการดำเนินการของการทำ Testing แบ่งออกได้เป็น 3 ส่วน ดังนี้</p>
+ <h2>Unit Test</h2>
+ <ul>
+ <li>
+ <b>Frontend</b>
+ <p>
+ ผลการทดสอบ unit test ในส่วนของ Frontend จะแบ่งออกแป็น 3 ส่วน
+ เหมือนที่ได้กล่าวไว้ในส่วนของ test stratergies ดังนี้
+ </p>
+ <ol>
+ <li>
+ ทดสอบช่องกรอก Email และ Password
+ <ul>
+ <li>
+ ทำการ login โดยการใส่รหัสผ่านผิด และทำการกดปุ่ม login
+ <p>
+ <b> ผลการทดสอบ :</b> ในส่วนของหน้า login มีการ alert
+ ข้อความ “โปรดกรอกข้อมูลให้ถูกต้อง” และแสดงข้อความตัวสีแดง
+ “โปรดใส่รหัสผ่านให้ถูกต้อง” ใต้ช่องกรอก Password
+ <b>(Success)</b>
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/1.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ <li>
+ <b
+ >ทำการ login โดยการใส่ทั้ง Email และรหัสผ่านผิด
+ และทำการกดปุ่ม login</b
+ >
+ <p>
+ <b>ผลการทดสอบ : </b>ในส่วนของหน้า login มีการ alert
+ ข้อความ “โปรดกรอกข้อมูลให้ถูกต้อง” และแสดงข้อความตัวสีแดง
+ “โปรดใส่รหัสผ่านให้ถูกต้อง” และ “โปรดใส่ Email ให้ถูกต้อง”
+ ใต้ช่องกรอก Password และช่องกรอก Email <b>(Success)</b>
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/2.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ <li>
+ ทำการ login โดยการใส่ทั้ง Email และรหัสผ่านให้ถูกต้อง
+ และทำการกดปุ่ม login ผลการทำสอบ : login สำเร็จและแสดงหน้า
+ Main page <b>(Success)</b>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/3.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ </ul>
+ </li>
+ <li>
+ <b
+ >ทดสอบช่องเลือกจังหวัดที่ต้องการค้นหาสถานที่จองเตียง
+ ในหน้าค้นหาเตียง
+ </b>
+ <ul>
+ <li>
+ <b>ทำการเลือกจังหวัดกรุงเทพฯ และกดปุ่มค้นหา</b>
+ <p>
+ <b>ผลการทดสอบ : </b
+ >แสดงผลข้อมูลของสถานที่จองเตียงเฉพาะในส่วนของจังหวัดกรุงเทพฯเท่านั้น
+ <b>(Success)</b>
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/4.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ </ul>
+ </li>
+ <li>
+ ทดสอบช่องเลือกวันที่ต้องการจองเตียง
+ <ul>
+ <li>
+ ทำการเลือกวันที่ที่จอง เป็นวันในอดีต และกดปุ่มจองเตียง
+ <p>
+ <b>ผลการทดสอบ : </b>ในส่วนของหน้าจองเตียง มีการ alert
+ ข้อความ “โปรดกรอกข้อมูลให้ถูกต้อง” และแสดงข้อความตัวสีแดง
+ “โปรดเลือกวันที่ให้ถูกต้อง” ใต้ช่องเลือกวันที่
+ <b>(Success)</b>
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/5.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ <li>
+ <b
+ >ทำการเลือกวันที่ที่จอง เป็นวันนี้หรือวันในอนาคต
+ และกดปุ่มจองเตียง</b
+ >
+ <p>
+ <b>ผลการทดสอบ :</b>
+ สามารถจองเตียงได้สำเร็จและแสดงผลข้อมูลการจองเตียงทั้งหมดของผู้ใช้
+ </p>
+ <p align="center">
+ <img
+ src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/6.PNG?raw=true"
+ alt=""
+ />
+ </p>
+ </li>
+ </ul>
+ </li>
+ </ol>
+ </li>
+ <li>
+ <b>Backend</b>
+ <p>
+ ผลการทดสอบ unit test ในส่วนของ Backend จะแบ่งออกแป็น 4 ส่วน
+ เหมือนที่ได้กล่าวไว้ในส่วนของ test stratergies ดังนี้
+ </p>
+ <ol>
