@@ -1207,38 +1207,38 @@
  <tr align="center">
  <td><b>62070112</b></td>
  <td>นายปภัส เงาธัมมะสกุล</td>
- <td></td>
- <td></td>
+ <td>17%</td>
+ <td>16.67%</td>
  </tr>
  <tr align="center">
  <td><b>62070113</b></td>
  <td>นายประธาน นาเวียง</td>
- <td></td>
- <td></td>
+ <td>5%</td>
+ <td>16.60%</td>
  </tr>
  <tr align="center">
 <td><b>62070134</b></td>
  <td>นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</td>
- <td></td>
- <td></td>
+ <td>13%</td>
+ <td>16.60%</td>
  </tr>
  <tr align="center">
  <td><b>62070139</b></td>
  <td>นายพิชญะ สิงห์มีศรี</td>
- <td></td>
- <td></td>
+ <td>10%</td>
+ <td>16.71%</td>
  </tr>
  <tr align="center">
  <td><b>62070168</b></td>
  <td>นายวิชยุตม์ ทวิชัยยุทธ</td>
- <td></td>
- <td></td>
+ <td>17%</td>
+ <td>16.57%</td>
  </tr>
  <tr align="center">
  <td><b>62070215</b></td>
  <td>นายอคิราภ์ สีแสนยง</td>
- <td></td>
- <td></td>
+ <td>37%</td>
+ <td>16.85%</td>
  </tr>
  </table>
  <br /><br />
