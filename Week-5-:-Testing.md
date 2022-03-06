@@ -1,13 +1,13 @@
 
- - [Test Stratergies]()
- - [Test result]()
- - [Code/test coverage]()
- - [Test Stratergies]()
- - [Line change and Number commit of Group]()
+ - [Test Strategies](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-5-:-Testing#test-strategies)
+ - [Instruction of test](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-5-:-Testing#instruction-of-test)
+ - [Test Result](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-5-:-Testing#test-result) 
+ - [Code Test Coverage](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-5-:-Testing#codetest-coverage)
+ - [Line change and Number commit of Group](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-5-:-Testing#line-change-and-number-commit-of-group)
 
  <hr />
 
- <h1>Test Stratergies</h1>
+ <h1>Test Strategies</h1>
  <p>
  ในการทดสอบระบบการค้นหาและจองเตียง จะมีการแบ่งรูปแบบของการทดสอบออกเป็น
  3 ส่วน ดังนี้
