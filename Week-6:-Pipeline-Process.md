@@ -68,3 +68,25 @@
 <tr style="height: 18px;" align="center">
 <td style="width: 24.911%; height: 18px;"><strong>62070168</strong></td>
 <td style="width: 25.089%; height: 18px;">นายวิชยุตม์ ทวิชัยยุทธ</td>
+<td style="width: 24.911%; height: 18px;">16.13%</td>
+<td style="width: 24.911%; height: 18px;">16%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070215</strong></td>
+<td style="width: 25.089%; height: 18px;">นายอคิราภ์ สีแสนยง</td>
+<td style="width: 24.911%; height: 18px;">19.27%</td>
+<td style="width: 24.911%; height: 18px;">41%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>code</strong></p>
+<table style="border-collapse: collapse; width: 100%; height: 190px;" border="1">
+<tbody>
+<tr style="height: 64px;">
+<td style="width: 24.911%; text-align: center; height: 64px;">
+<p><strong>Student No.</strong></p>
+</td>
+<td style="width: 25.089%; text-align: center; height: 64px;">
+<p><strong>Name</strong></p>
+</td>
+<td style="width: 24.911%; text-align: center; height: 64px;">
