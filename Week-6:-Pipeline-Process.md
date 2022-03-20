@@ -19,4 +19,7 @@
 <li><strong>Pull code from branch main</strong><br />Step 1 ทำการ pull หรือ clone code จาก github branch main ลงมายังเครื่อง local computer</li>
 <li><strong>Download Dependencies</strong><br />Step 2 ทำการ Download Dependencies ต่าง ๆที่จำเป็นด้วยคำสั่ง yarn install</li>
 <li><strong>Build or create software artifact</strong><br />Step 3 ทำการแปลงตัว source code ให้เป็น software หรือ Build ด้วยคำสั่ง yarn build</li>
+<li><strong>Run unit test</strong><br />Step 4 เริ่มต้นทำการทดสอบแบบ unit test ด้วยคำสั่ง yarn test:unit</li>
+<li><strong>Run component test</strong><br />Step 5 เริ่มต้นทำการทดสอบแบบ component test ด้วยคำสั่ง yarn test:component</li>
+<li><strong>Run End-to-End test</strong><br />Step 6 เริ่มต้นทำการทดสอบแบบ End-to-End test ด้วยคำสั่ง yarn test:e2e</li>
 </ol>
