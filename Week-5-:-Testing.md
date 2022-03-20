@@ -25,7 +25,7 @@
 <p><strong>Backend</strong></p>
 <ul>
 <li><strong>index.js(server)</strong><br />เป็นส่วนที่ทำหน้าที่เป็นเหมือน server กลางในการเชื่อมต่อระหว่าง frontend และ backend<strong><br /></strong></li>
-<li><strong>controller</strong><br />เป็นส่วนที่กำหนด fnction การทำงานภายในทั้งหมดของระบบ</li>
+<li><strong>controller</strong><br />เป็นส่วนที่กำหนด function การทำงานภายในทั้งหมดของระบบ</li>
 </ul> 
  <h1>Test Strategies</h1>
  <p>
