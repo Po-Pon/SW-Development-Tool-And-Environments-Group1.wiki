@@ -9,3 +9,8 @@
 <li><strong>Pull code from branch main</strong><br />Step 1 ทำการ pull หรือ clone code จาก github branch main ลงมายังเครื่อง local computer</li>
 <li><strong>Download Dependencies</strong><br />Step 2 ทำการ Download Dependencies ต่าง ๆที่จำเป็นด้วยคำสั่ง yarn</li>
 <li><strong>Scan code with Lint</strong><br />Step 3 ทำการ scan &amp; auto fixed code ด้วยคำสั่ง yarn lint เพื่อทำการตรวจสอบ code เบื้องต้นก่อนเข้าสู่กระบวนการ testing</li>
+<li><strong>Run unit test</strong><br />Step 4 เริ่มต้นทำการทดสอบแบบ unit test ด้วยคำสั่ง yarn unit</li>
+<li><strong>Run unit test coverage</strong><br />Step 5 ทำการตรวจสอบความครอบคลุมในการทดสอบของตัว unit test ด้วยคำสั่ง yarn unit:coverage</li>
+<li><strong>Component and E2E test</strong><br />Step 6 เริ่มต้นทำการทดสอบแบบ component test และ E2E test ด้วยคำสั่ง yarn e2e</li>
+<li><strong>Build or create software artifact</strong><br />Step 7 ทำการแปลงตัว source code ให้เป็น software หรือ Build ด้วยคำสั่ง yarn build</li>
+</ol>
