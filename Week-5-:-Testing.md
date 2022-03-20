@@ -26,6 +26,11 @@
 <ul>
 <li><strong>index.js(server)</strong><br />เป็นส่วนที่ทำหน้าที่เป็นเหมือน server กลางในการเชื่อมต่อระหว่าง frontend และ backend<strong><br /></strong></li>
 <li><strong>controller</strong><br />เป็นส่วนที่กำหนด function การทำงานภายในทั้งหมดของระบบ</li>
+<li><strong>routes</strong><br />เป็นส่วนที่กำหนด path ที่ใช้ในการเข้าถึงที่แตกต่างกันไปตาม function</li>
+<li><strong>auth.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับการ login และ register ของ user ในส่วนของ backend</li>
+<li><strong>users.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับข้อมูลของ user ในส่วนของ backend</li>
+<li><strong>beds.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับข้อมูลเตียงในส่วนของ backend</li>
+<li><strong>bedsdealing.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับข้อมูลคำสั่งจองเตียงในส่วนของ backend</li>
 </ul> 
  <h1>Test Strategies</h1>
  <p>
