@@ -46,3 +46,25 @@
 <td style="width: 25.089%; height: 18px;">นายปภัส เงาธัมมะสกุล</td>
 <td style="width: 24.911%; height: 18px;">16.19%</td>
 <td style="width: 24.911%; height: 18px;">16%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070113</strong></td>
+<td style="width: 25.089%; height: 18px;">นายประธาน นาเวียง</td>
+<td style="width: 24.911%; height: 18px;">16.09%</td>
+<td style="width: 24.911%; height: 18px;">6%</td>
+</tr>
+<tr style="height: 36px;" align="center">
+<td style="width: 24.911%; height: 36px;"><strong>62070134</strong></td>
+<td style="width: 25.089%; height: 36px;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</td>
+<td style="width: 24.911%; height: 36px;">16.02%</td>
+<td style="width: 24.911%; height: 36px;">12%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070139</strong></td>
+<td style="width: 25.089%; height: 18px;">นายพิชญะ สิงห์มีศรี</td>
+<td style="width: 24.911%; height: 18px;">16.29%</td>
+<td style="width: 24.911%; height: 18px;">10%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070168</strong></td>
+<td style="width: 25.089%; height: 18px;">นายวิชยุตม์ ทวิชัยยุทธ</td>
