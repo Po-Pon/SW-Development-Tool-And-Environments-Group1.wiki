@@ -7,6 +7,10 @@
 
  <hr />
 
+<h1>Project Structure</h1>
+<p><strong>Frontend</strong></p>
+<ul>
+<li><strong>index.html</strong><br />เป็นส่วนที่ web browser นำมาใช้ในการ render เพื่อแสดงผลหน้า website ของเรา<strong><br /></strong></li>
  <h1>Test Strategies</h1>
  <p>
  ในการทดสอบระบบการค้นหาและจองเตียง จะมีการแบ่งรูปแบบของการทดสอบออกเป็น
