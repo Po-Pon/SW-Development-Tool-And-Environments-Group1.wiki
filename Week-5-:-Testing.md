@@ -9,6 +9,7 @@
  <hr />
 
 <h1>Project Structure</h1>
+<p align="left"> <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/s1.png?raw=true" alt="" /> </p>
 <p><strong>Frontend</strong></p>
 <ul>
 <li><strong>index.html</strong><br />เป็นส่วนที่ web browser นำมาใช้ในการ render เพื่อแสดงผลหน้า website ของเรา<strong><br /></strong></li>
@@ -23,6 +24,8 @@
 <li><strong>beds.vue</strong><br />เป็นส่วนที่ใช้แสดงข้อมูลผลลัพธ์หลังจากการจองเตียงเสร็จสิ้นบน website โดยจะแสดง วันที่เข้าพัก สถานที่ วันจอง และสถานะ โดยเราจะต้องทำการ login ก่อน ตัว website จึงจะแสดงผลหน้านี้ได้</li>
 <li><strong>addbedsforsell.vue</strong><br />เป็นส่วนของหน้าฟอร์มที่ใช้ในการกรอกข้อมูลบน website เพื่อทำการลงเตียงให้ผู้ใช้อื่นมาจอง โดยเราจะต้องทำการ login ก่อน ตัว website จึงจะแสดงผลหน้านี้ได้</li>
 </ul> 
+<hr />
+<p align="left"> <img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task5/s2.png?raw=true" alt="" /> </p>
 <p><strong>Backend</strong></p>
 <ul>
 <li><strong>index.js(server)</strong><br />เป็นส่วนที่ทำหน้าที่เป็นเหมือน server กลางในการเชื่อมต่อระหว่าง frontend และ backend<strong><br /></strong></li>
