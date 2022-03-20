@@ -14,3 +14,9 @@
 <li><strong>Component and E2E test</strong><br />Step 6 เริ่มต้นทำการทดสอบแบบ component test และ E2E test ด้วยคำสั่ง yarn e2e</li>
 <li><strong>Build or create software artifact</strong><br />Step 7 ทำการแปลงตัว source code ให้เป็น software หรือ Build ด้วยคำสั่ง yarn build</li>
 </ol>
+<p><strong>Backend</strong></p>
+<ol>
+<li><strong>Pull code from branch main</strong><br />Step 1 ทำการ pull หรือ clone code จาก github branch main ลงมายังเครื่อง local computer</li>
+<li><strong>Download Dependencies</strong><br />Step 2 ทำการ Download Dependencies ต่าง ๆที่จำเป็นด้วยคำสั่ง yarn install</li>
+<li><strong>Build or create software artifact</strong><br />Step 3 ทำการแปลงตัว source code ให้เป็น software หรือ Build ด้วยคำสั่ง yarn build</li>
+</ol>
