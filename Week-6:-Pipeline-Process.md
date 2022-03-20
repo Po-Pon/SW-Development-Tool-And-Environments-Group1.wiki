@@ -90,3 +90,25 @@
 <p><strong>Name</strong></p>
 </td>
 <td style="width: 24.911%; text-align: center; height: 64px;">
+<p><strong>Line Change (%)</strong></p>
+</td>
+<td style="width: 24.911%; text-align: center; height: 64px;">
+<p><strong>No. of Commit (%)</strong></p>
+</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070112</strong></td>
+<td style="width: 25.089%; height: 18px;">นายปภัส เงาธัมมะสกุล</td>
+<td style="width: 24.911%; height: 18px;">3.44%</td>
+<td style="width: 24.911%; height: 18px;">15%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070113</strong></td>
+<td style="width: 25.089%; height: 18px;">นายประธาน นาเวียง</td>
+<td style="width: 24.911%; height: 18px;">3.16%</td>
+<td style="width: 24.911%; height: 18px;">8%</td>
+</tr>
+<tr style="height: 36px;" align="center">
+<td style="width: 24.911%; height: 36px;"><strong>62070134</strong></td>
+<td style="width: 25.089%; height: 36px;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</td>
+<td style="width: 24.911%; height: 36px;">23.19%</td>
