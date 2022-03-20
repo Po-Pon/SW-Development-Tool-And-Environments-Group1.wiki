@@ -35,6 +35,10 @@
 <li><strong>users.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับข้อมูลของ user ในส่วนของ backend</li>
 <li><strong>beds.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับข้อมูลเตียงในส่วนของ backend</li>
 <li><strong>bedsdealing.js</strong><br />เป็นส่วนที่ทำหน้าที่รวบรวม path ในการใช้งาน function ต่างๆที่เกี่ยวข้องกับข้อมูลคำสั่งจองเตียงในส่วนของ backend</li>
+<li><strong>model User</strong><br />เป็นส่วนของ schema ที่ใช้ระบุถึงลักษณะ และชนิดของข้อมูลในการจัดเก็บ และเรียกใช้ของส่วน user</li>
+<li><strong>model Bed</strong><br />เป็นส่วนของ schema ที่ใช้ระบุถึงลักษณะ และชนิดของข้อมูลในการจัดเก็บ และเรียกใช้ของส่วน bed</li>
+<li><strong>model Beddealing</strong><br />เป็นส่วนของ schema ที่ใช้ระบุถึงลักษณะ และชนิดของข้อมูลในการจัดเก็บ และเรียกใช้ของส่วน beddealing</li>
+</ul>
 </ul> 
  <h1>Test Strategies</h1>
  <p>
