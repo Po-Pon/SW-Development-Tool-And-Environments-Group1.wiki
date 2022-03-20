@@ -112,3 +112,25 @@
 <td style="width: 24.911%; height: 36px;"><strong>62070134</strong></td>
 <td style="width: 25.089%; height: 36px;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</td>
 <td style="width: 24.911%; height: 36px;">23.19%</td>
+<td style="width: 24.911%; height: 36px;">14%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070139</strong></td>
+<td style="width: 25.089%; height: 18px;">นายพิชญะ สิงห์มีศรี</td>
+<td style="width: 24.911%; height: 18px;">2.22%</td>
+<td style="width: 24.911%; height: 18px;">10%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070168</strong></td>
+<td style="width: 25.089%; height: 18px;">นายวิชยุตม์ ทวิชัยยุทธ</td>
+<td style="width: 24.911%; height: 18px;">2.62%</td>
+<td style="width: 24.911%; height: 18px;">16%</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070215</strong></td>
+<td style="width: 25.089%; height: 18px;">นายอคิราภ์ สีแสนยง</td>
+<td style="width: 24.911%; height: 18px;">65.37%</td>
+<td style="width: 24.911%; height: 18px;">39%</td>
+</tr>
+</tbody>
+</table>
