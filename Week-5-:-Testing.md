@@ -22,6 +22,11 @@
 <li><strong>beds.vue</strong><br />เป็นส่วนที่ใช้แสดงข้อมูลผลลัพธ์หลังจากการจองเตียงเสร็จสิ้นบน website โดยจะแสดง วันที่เข้าพัก สถานที่ วันจอง และสถานะ โดยเราจะต้องทำการ login ก่อน ตัว website จึงจะแสดงผลหน้านี้ได้</li>
 <li><strong>addbedsforsell.vue</strong><br />เป็นส่วนของหน้าฟอร์มที่ใช้ในการกรอกข้อมูลบน website เพื่อทำการลงเตียงให้ผู้ใช้อื่นมาจอง โดยเราจะต้องทำการ login ก่อน ตัว website จึงจะแสดงผลหน้านี้ได้</li>
 </ul> 
+<p><strong>Backend</strong></p>
+<ul>
+<li><strong>index.js(server)</strong><br />เป็นส่วนที่ทำหน้าที่เป็นเหมือน server กลางในการเชื่อมต่อระหว่าง frontend และ backend<strong><br /></strong></li>
+<li><strong>controller</strong><br />เป็นส่วนที่กำหนด fnction การทำงานภายในทั้งหมดของระบบ</li>
+</ul> 
  <h1>Test Strategies</h1>
  <p>
  ในการทดสอบระบบการค้นหาและจองเตียง จะมีการแบ่งรูปแบบของการทดสอบออกเป็น
