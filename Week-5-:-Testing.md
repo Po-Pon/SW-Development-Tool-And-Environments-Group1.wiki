@@ -11,6 +11,11 @@
 <p><strong>Frontend</strong></p>
 <ul>
 <li><strong>index.html</strong><br />เป็นส่วนที่ web browser นำมาใช้ในการ render เพื่อแสดงผลหน้า website ของเรา<strong><br /></strong></li>
+<li><strong>main.js</strong><br />เป็นส่วนที่ทำหน้าที่นำหน้า website ของเราที่พัฒนาโดย vue ไปทำการ mount ลงใน file index.html โดยดูหน้า vue ที่ต้องทำการ mount จากการทำงานร่วมกับ router โดยมีหน้า default ที่ต้องทำการ mount ก่อนเป็นอันดับแรกคือหน้า App.vue</li>
+<li><strong>App.vue</strong><br />เป็นส่วนที่ใช้กำหนดรูปแบบการแสดงผลของหน้าแรก web site (Home page) เมื่อผู้ใช้ทำการเข้าสู่เว็บไซต์มาในตอนต้น</li>
+<li><strong>Router</strong><br />เป็นส่วนที่ทำหน้าที่ในการเปลี่ยนหน้า web site ของเราไปตาม path ที่เราเรียกใช้ผ่านหน้า web browser โดยการเปลี่ยนหน้าก็จะทำงานร่วมกับการ mount ของ view</li>
+<li><strong>login.vue</strong><br />เป็นส่วนที่ใช้ในการกำหนดรูปแบบการแสดงผลของหน้า login ใน website ของเรา</li>
+<li><strong>register.vue</strong><br />เป็นส่วนที่ใช้ในการกำหนดรูปแบบการแสดงผลของหน้า Register ใน website ของเรา</li>
  <h1>Test Strategies</h1>
  <p>
  ในการทดสอบระบบการค้นหาและจองเตียง จะมีการแบ่งรูปแบบของการทดสอบออกเป็น
