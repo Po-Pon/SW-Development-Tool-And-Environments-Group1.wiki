@@ -23,3 +23,26 @@
 <li><strong>Run component test</strong><br />Step 5 เริ่มต้นทำการทดสอบแบบ component test ด้วยคำสั่ง yarn test:component</li>
 <li><strong>Run End-to-End test</strong><br />Step 6 เริ่มต้นทำการทดสอบแบบ End-to-End test ด้วยคำสั่ง yarn test:e2e</li>
 </ol>
+<h2><strong>Line change and Number commit of Group</strong></h2>
+<p><strong>wiki</strong></p>
+<table style="border-collapse: collapse; width: 100%; height: 190px;" border="1">
+<tbody>
+<tr style="height: 64px;">
+<td style="width: 24.911%; text-align: center; height: 64px;">
+<p><strong>Student No.</strong></p>
+</td>
+<td style="width: 25.089%; text-align: center; height: 64px;">
+<p><strong>Name</strong></p>
+</td>
+<td style="width: 24.911%; text-align: center; height: 64px;">
+<p><strong>Line Change (%)</strong></p>
+</td>
+<td style="width: 24.911%; text-align: center; height: 64px;">
+<p><strong>No. of Commit (%)</strong></p>
+</td>
+</tr>
+<tr style="height: 18px;" align="center">
+<td style="width: 24.911%; height: 18px;"><strong>62070112</strong></td>
+<td style="width: 25.089%; height: 18px;">นายปภัส เงาธัมมะสกุล</td>
+<td style="width: 24.911%; height: 18px;">16.19%</td>
+<td style="width: 24.911%; height: 18px;">16%</td>
