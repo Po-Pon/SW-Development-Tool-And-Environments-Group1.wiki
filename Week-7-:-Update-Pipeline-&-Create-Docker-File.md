@@ -295,3 +295,95 @@
 <p><span style="font-weight: 400;">0</span></p>
 </td>
 </tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/02</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">1</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">1</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/03</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">7</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">4</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">3</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h1>Line change and Number commit of Group</h1>
+<p>wiki</p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p><strong>Student No.</strong></p>
+</td>
+<td style="width: 27.5801%; text-align: center;">
+<p><strong>Name</strong></p>
+</td>
+<td style="width: 25.6228%; text-align: center;">
+<p><strong>Line Change (%)</strong></p>
+</td>
+<td style="width: 28.6477%; text-align: center;">
+<p><strong>No. of Commit (%)</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p>62070112</p>
+</td>
+<td style="width: 27.5801%; text-align: center;">
+<p>นายปภัส&nbsp; เงาธัมมะสกุล</p>
+</td>
+<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
+<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p>62070113</p>
+</td>
+<td style="width: 27.5801%; text-align: center;">
+<p>นายประธาน นาเวียง</p>
+</td>
+<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
+<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p>62070134</p>
+</td>
+<td style="width: 27.5801%; text-align: center;">
+<p>นายพลัฏฐ์&nbsp; วงศ์สิทธิพรรุ่ง</p>
+</td>
+<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
+<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p>62070139</p>
+</td>
+<td style="width: 27.5801%; text-align: center;">
+<p>นายพิชญะ&nbsp; สิงห์มีศรี</p>
+</td>
+<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
+<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p>62070168</p>
+</td>
