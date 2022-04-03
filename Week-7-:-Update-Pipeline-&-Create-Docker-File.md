@@ -1,3 +1,13 @@
+
+ - [Best practices for writing Dockerfiles](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-7-:-Update-Pipeline-&-Create-Docker-File#best-practices-for-writing-dockerfiles)
+ - [หัวข้อ Best practices for writing Dockerfiles ที่นำมาใช้ใน project นี้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-7-:-Update-Pipeline-&-Create-Docker-File#%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%82%E0%B9%89%E0%B8%AD-best-practices-for-writing-dockerfiles-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B3%E0%B8%A1%E0%B8%B2%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99-project-%E0%B8%99%E0%B8%B5%E0%B9%89)
+ - [Link Docker Hub](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-7-:-Update-Pipeline-&-Create-Docker-File#link-docker-hub)
+ - [สรุปการสร้าง Dockerfile (frontend & backend)](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-7-:-Update-Pipeline-&-Create-Docker-File#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-dockerfile-frontend--backend) 
+ - [สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-7-:-Update-Pipeline-&-Create-Docker-File#%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3-build-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%AD%E0%B8%B1%E0%B8%95%E0%B9%82%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%94%E0%B8%B2%E0%B8%AB%E0%B9%8C%E0%B8%99%E0%B8%B5%E0%B9%89)
+ - [Line change and Number commit of Group](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-7-:-Update-Pipeline-&-Create-Docker-File#line-change-and-number-commit-of-group)
+
+ <hr />
+
 <h1>Best practices for writing Dockerfiles</h1>
 <ol>
 <li>Create ephemeral containers (สร้าง containers ชั่วคราว)
