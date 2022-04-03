@@ -360,8 +360,8 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายปภัส&nbsp; เงาธัมมะสกุล</p>
 </td>
-<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
-<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+<td style="width: 25.6228%; text-align: center;">16.66%</td>
+<td style="width: 28.6477%; text-align: center;">16%</td>
 </tr>
 <tr>
 <td style="width: 17.9715%; text-align: center;">
@@ -370,8 +370,8 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายประธาน นาเวียง</p>
 </td>
-<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
-<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+<td style="width: 25.6228%; text-align: center;">16.69%</td>
+<td style="width: 28.6477%; text-align: center;">6%</td>
 </tr>
 <tr>
 <td style="width: 17.9715%; text-align: center;">
@@ -380,8 +380,8 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายพลัฏฐ์&nbsp; วงศ์สิทธิพรรุ่ง</p>
 </td>
-<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
-<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+<td style="width: 25.6228%; text-align: center;">16.66%</td>
+<td style="width: 28.6477%; text-align: center;">12%</td>
 </tr>
 <tr>
 <td style="width: 17.9715%; text-align: center;">
@@ -390,8 +390,8 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายพิชญะ&nbsp; สิงห์มีศรี</p>
 </td>
-<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
-<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+<td style="width: 25.6228%; text-align: center;">16.69%</td>
+<td style="width: 28.6477%; text-align: center;">10%</td>
 </tr>
 <tr>
 <td style="width: 17.9715%; text-align: center;">
@@ -400,8 +400,8 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายวิชยุตม์&nbsp; ทวิชัยยุทธ</p>
 </td>
-<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
-<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+<td style="width: 25.6228%; text-align: center;">16.63%</td>
+<td style="width: 28.6477%; text-align: center;">16%</td>
 </tr>
 <tr>
 <td style="width: 17.9715%; text-align: center;">
@@ -410,8 +410,8 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายอคิราภ์&nbsp; สีแสนยง</p>
 </td>
-<td style="width: 25.6228%; text-align: center;">&nbsp;</td>
-<td style="width: 28.6477%; text-align: center;">&nbsp;</td>
+<td style="width: 25.6228%; text-align: center;">16.66%</td>
+<td style="width: 28.6477%; text-align: center;">40%</td>
 </tr>
 </tbody>
 </table>
