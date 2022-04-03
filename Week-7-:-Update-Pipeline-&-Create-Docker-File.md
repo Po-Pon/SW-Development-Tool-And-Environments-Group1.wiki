@@ -193,3 +193,105 @@
 </td>
 </tr>
 <tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/03</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">11</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">8</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">3</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-weight: 400;">Backend</span></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><strong>Date</strong></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><strong>Build</strong></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><strong>Build success</strong></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><strong>Build failure</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/03/28</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/03/29</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/03/30</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/03/31</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/01</span></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
