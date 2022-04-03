@@ -485,3 +485,26 @@
 <td style="width: 27.5801%; text-align: center;">
 <p>นายวิชยุตม์&nbsp; ทวิชัยยุทธ</p>
 </td>
+<td style="width: 25.6228%; text-align: center;">
+<p>2.20%</p>
+</td>
+<td style="width: 28.6477%; text-align: center;">
+<p>13%</p>
+</td>
+</tr>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
+<p>62070215</p>
+</td>
+<td style="width: 27.5801%; text-align: center;">
+<p>นายอคิราภ์&nbsp; สีแสนยง</p>
+</td>
+<td style="width: 25.6228%; text-align: center;">
+<p>69.12%</p>
+</td>
+<td style="width: 28.6477%; text-align: center;">
+<p>47%</p>
+</td>
+</tr>
+</tbody>
+</table>
