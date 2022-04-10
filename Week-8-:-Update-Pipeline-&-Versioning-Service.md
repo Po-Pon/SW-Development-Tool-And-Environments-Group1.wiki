@@ -439,3 +439,86 @@
 <tr style="height: 46px;">
 <td style="width: 17.9715%; height: 46px;">
 <p>62070112</p>
+</td>
+<td style="width: 27.5801%; height: 46px;">
+<p>นายปภัส&nbsp; เงาธัมมะสกุล</p>
+</td>
+<td style="width: 25.6228%; height: 46px;">
+<p>2.68%</p>
+</td>
+<td style="width: 28.6477%; height: 46px;">
+<p>12%</p>
+</td>
+</tr>
+<tr style="height: 46px;">
+<td style="width: 17.9715%; height: 46px;">
+<p>62070113</p>
+</td>
+<td style="width: 27.5801%; height: 46px;">
+<p>นายประธาน นาเวียง</p>
+</td>
+<td style="width: 25.6228%; height: 46px;">
+<p>4.15%</p>
+</td>
+<td style="width: 28.6477%; height: 46px;">
+<p>7%</p>
+</td>
+</tr>
+<tr style="height: 46px;">
+<td style="width: 17.9715%; height: 46px;">
+<p>62070134</p>
+</td>
+<td style="width: 27.5801%; height: 46px;">
+<p>นายพลัฏฐ์&nbsp; วงศ์สิทธิพรรุ่ง</p>
+</td>
+<td style="width: 25.6228%; height: 46px;">
+<p>18.09%</p>
+</td>
+<td style="width: 28.6477%; height: 46px;">
+<p>12%</p>
+</td>
+</tr>
+<tr style="height: 46px;">
+<td style="width: 17.9715%; height: 46px;">
+<p>62070139</p>
+</td>
+<td style="width: 27.5801%; height: 46px;">
+<p>นายพิชญะ&nbsp; สิงห์มีศรี</p>
+</td>
+<td style="width: 25.6228%; height: 46px;">
+<p>1.73%</p>
+</td>
+<td style="width: 28.6477%; height: 46px;">
+<p>8%</p>
+</td>
+</tr>
+<tr style="height: 46px;">
+<td style="width: 17.9715%; height: 46px;">
+<p>62070168</p>
+</td>
+<td style="width: 27.5801%; height: 46px;">
+<p>นายวิชยุตม์&nbsp; ทวิชัยยุทธ</p>
+</td>
+<td style="width: 25.6228%; height: 46px;">
+<p>2.04%</p>
+</td>
+<td style="width: 28.6477%; height: 46px;">
+<p>14%</p>
+</td>
+</tr>
+<tr style="height: 46px;">
+<td style="width: 17.9715%; height: 46px;">
+<p>62070215</p>
+</td>
+<td style="width: 27.5801%; height: 46px;">
+<p>นายอคิราภ์&nbsp; สีแสนยง</p>
+</td>
+<td style="width: 25.6228%; height: 46px;">
+<p>71.30%</p>
+</td>
+<td style="width: 28.6477%; height: 46px;">
+<p>41%</p>
+</td>
+</tr>
+</tbody>
+</table>
