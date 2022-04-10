@@ -1,9 +1,7 @@
-- [รูปแบบ Versioning ที่เลือกใช้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service)
+- [รูปแบบ Versioning ที่เลือกใช้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service#รูปแบบ Versioning ที่เลือกใช้)
  - [กำหนดการใช้งานและจัดการ versioning ของ tag](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service)
  - [ข้อดีและข้อเสียของการจัดการ verioning ที่เลือกใช้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service)
- - [สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/03/04 - 2022/04/12)](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service) 
- - [สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service)
- - [Line change and Number commit of Group (wiki)](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service)
+ - [สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/03/04 - 2022/04/12)](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service)
 
  <hr />
 <h1>รูปแบบ Versioning ที่เลือกใช้</h1>
