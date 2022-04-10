@@ -275,3 +275,72 @@
 <p><span style="font-weight: 400;">0</span></p>
 </td>
 <td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/09</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">1</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">1</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/10</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/11</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/12</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Line change and Number commit of Group (wiki)</strong></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 17.9715%; text-align: center;">
