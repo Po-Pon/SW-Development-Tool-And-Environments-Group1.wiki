@@ -1,7 +1,7 @@
-- [รูปแบบ Versioning ที่เลือกใช้]()
- - [กำหนดการใช้งานและจัดการ versioning ของ tag]()
- - [ข้อดีและข้อเสียของการจัดการ verioning ที่เลือกใช้]()
- - [สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้]()
+- [รูปแบบ Versioning ที่เลือกใช้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-:-Update-Pipeline-&-Versioning-Service#%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%9A%E0%B8%9A-versioning-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B9%83%E0%B8%8A%E0%B9%89)
+ - [กำหนดการใช้งานและจัดการ versioning ของ tag](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service#%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3-versioning-%E0%B8%82%E0%B8%AD%E0%B8%87-tag)
+ - [ข้อดีและข้อเสียของการจัดการ verioning ที่เลือกใช้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service#%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3-versioning-%E0%B8%82%E0%B8%AD%E0%B8%87-tag)
+ - [สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้](https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/wiki/Week-8-%3A-Update-Pipeline-%26-Versioning-Service#%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3-versioning-%E0%B8%82%E0%B8%AD%E0%B8%87-tag)
 
  <hr />
 <h1>รูปแบบ Versioning ที่เลือกใช้</h1>
