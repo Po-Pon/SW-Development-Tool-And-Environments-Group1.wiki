@@ -183,3 +183,95 @@
 </td>
 <td style="width: 12.2776%; height: 46px;">
 <p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%; height: 46px;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%; height: 46px;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Backend</strong></p>
+<p>&nbsp;</p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 28.1139%; text-align: center;">
+<p><strong>Date</strong></p>
+</td>
+<td style="width: 12.2776%; text-align: center;">
+<p><strong>Build</strong></p>
+</td>
+<td style="width: 31.1388%; text-align: center;">
+<p><strong>Build success</strong></p>
+</td>
+<td style="width: 28.1139%; text-align: center;">
+<p><strong>Build failure</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/04</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">2</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">2</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/05</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">1</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">1</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/06</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/07</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 28.1139%;">
+<p><span style="font-weight: 400;">2022/04/08</span></p>
+</td>
+<td style="width: 12.2776%;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 31.1388%;">
