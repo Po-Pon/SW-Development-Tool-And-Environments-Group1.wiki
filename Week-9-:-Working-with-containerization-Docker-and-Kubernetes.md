@@ -28,6 +28,9 @@
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Frontend : </span><a href="http://159.65.12.177:6480/"><span style="font-weight: 400;">http://159.65.12.177:6480</span></a></li>
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Backend : </span><a href="http://159.223.45.216:6481/bedsdealing"><span style="font-weight: 400;">http://159.223.45.216:6481</span></a></li>
 </ul>
+<p>&nbsp;</p>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/33.png?raw=true" alt="" /></p>
+<p><strong>หมายเหตุ: ในการเข้าใช้งานเว็บแอป Bestbeds จำเป็นที่ต้องอนุญาตการเข้าถึงตำแหน่ง เพื่อค้นหาเตียงที่ใกล้ที่สุด</strong></p>
 <h1>สรุป top 10 :: docker security จาก OWASP</h1>
 <p>top 10 :: docker security จาก OWASP คือ เป็นคำแนะนำ 10 ข้อ เพื่อเป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย โดยมีทั้งหมด ดังนี้</p>
 <ul style="list-style-type: square;">
@@ -1998,4 +2001,7 @@
 </tr>
 </tbody>
 </table>
+<p>&nbsp;</p>
+<p><strong>Coding with team</strong></p>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/32.png?raw=true" alt="" /></p>
 <p>&nbsp;</p>
