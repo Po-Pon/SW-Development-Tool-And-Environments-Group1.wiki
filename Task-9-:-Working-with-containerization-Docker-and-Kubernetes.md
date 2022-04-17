@@ -1,0 +1,439 @@
+<h1><strong>Task 9 : </strong><strong>Working with containerization Docker and Kubernetes</strong></h1>
+<h2><strong>update pipeline</strong></h2>
+<ul>
+<li><strong><span style="font-weight: 400;">frontend : </span><span style="font-weight: 400;"><a href="http://128.199.188.21:8080/job/team-1-frontend/">http://128.199.188.21:8080/job/team-1-frontend/</a></span></strong></li>
+<li><strong><span style="font-weight: 400;">backend : <a href="http://128.199.188.21:8080/job/team-1-backend/">http://128.199.188.21:8080/job/team-1-backend/</a></span></strong></li>
+</ul>
+<h2><strong>deploy ไปยังเครื่อง server ที่กำหนดให้</strong></h2>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Frontend : </span><a href="http://159.65.12.177:6480/"><span style="font-weight: 400;">http://159.65.12.177:6480</span></a></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Backend : </span><a href="http://159.223.45.216:6481/bedsdealing"><span style="font-weight: 400;">http://159.223.45.216:6481/bedsdealing</span></a></li>
+</ul>
+<h1>สรุป top 10 :: docker security จาก OWASP</h1>
+<p>top 10 :: docker security จาก OWASP คือ เป็นคำแนะนำ 10 ข้อ เพื่อเป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย โดยมีทั้งหมด ดังนี้</p>
+<ul style="list-style-type: square;">
+<li><strong>D1 Secure User Mapping :</strong> Application ใน container ไม่ควร run ด้วย root</li>
+<li><strong>D2 Patch Management Strategy :</strong> ต้องมีการจัดการในเรื่องของการทำ patching ทั้งในแบบปกติและแบบฉุกเฉินเอาไว้ เพื่อป้องกันการเกิด security bug ในเครื่อง host, base image และเครื่องมือในการจัดการ container</li>
+<li><strong>D3 Network Separation and Firewalling : </strong><span style="font-weight: 400;">ต้องให้ความสำคัญกับการออกแบบระบบ network&nbsp; ทั้ง network ของเครื่องมือในการจัดการ และ network ของ container ต่างๆ ว่า container ใดจะเข้าถึงได้จากภายในหรือภายนอกเท่านั้น</span></li>
+<li><span style="font-weight: 400;"><strong>D4 Secure Defaults and Hardening : </strong>สิ่งที่ถูกติดตั้งและใช้งานอยู่ ไม่ว่าจะเป็นที่ host, container หรือเครื่องมือในการจัดการ ต้องเป็นสิ่งที่เราใช้งานจริงๆเท่านั้น</span></li>
+<li><span style="font-weight: 400;"><strong>D5 Maintain Security Contexts : </strong>ทำการแยกการทำงานในส่วนของ frontend และ backend ออกจากกัน เพื่อเพิ่มความปลอดภัย และลดข้อผิดพลาดในการทำงานที่อาจเกิดขึ้น</span></li>
+<li><span style="font-weight: 400;"><strong>D6 Protect Secrets :</strong> ต้องมีการจัดการในส่วนของการป้องกันข้อมูลที่เป็นความลับ เช่น การจัดการ password, การจัดการ private key เป็นต้น</span></li>
+<li><span style="font-weight: 400;"><strong>D7 Resource Protection</strong> : ต้องมีการกำหนด limit ของการใช้งาน resource ให้กับแต่ละ container เพื่อให้แน่ใจว่าการทำงานของ container หนึ่ง จะไม่กระทบไปยังการทำงานของ container อื่นๆ</span></li>
+<li><span style="font-weight: 400;"><strong>D8 Container Image Integrity and Origin : </strong>image ต้องได้รับการปกป้องไม่ให้ถูกแก้ไข ตั้งแต่ต้นจนถึงการ deploy</span></li>
+<li><span style="font-weight: 400;"><strong>D9 Follow Immutable Paradigm : </strong>เพื่อช่วยเพิ่มความปลอดภัย ควรกำหนดให้ container มีการทำงานแบบ Read-only เพราะ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system อยู่แล้ว</span></li>
+<li style="font-weight: 400;" aria-level="1"><strong>D10 Logging : </strong><span style="font-weight: 400;">ควรจะมีการบันทึก log ของการทำงานต่างๆ จากทุก ๆ container, host และเครื่องมือในการ deploy และควรเก็บ log ไว้ในรูปแบบของ remote หรือพวก centralize log</span></li>
+</ul>
+<h1><strong>ยกตัวอย่างการใช้งานจาก docker image/container ของ Group1</strong></h1>
+<p>ในการใช้งาน docker image/container ของ Group1 จะมีรูปแบบของการทำงานที่ตรงกับข้อแนะนำใน top 10 :: docker security จาก OWASP อยู่ทั้งหมด ดังนี้</p>
+<ol>
+<li>มีการใช้งานข้อแนะนำ D4 Secure Defaults and Hardening เพราะสิ่งที่ถูกติดตั้งและใช้งานใน container เป็นสิ่งที่ได้ใช้งานจริงๆ<strong><br /></strong></li>
+<li>มีการใช้งานข้อแนะนำ D5 Maintain Security Contexts เพราะมีการแยกการทำงานในส่วนของ frontend และ backend ออกจากกัน</li>
+</ol>
+<h1>สรุปเรื่อง 12-factor</h1>
+<p><strong>12-factor</strong> หรือ <strong>THE TWELVE FACTORS</strong> เป็นข้อแนะนำ 12 ข้อ ที่ถูกเขียนขึ้นโดยบริษัท Heroku ซึ่งถูกเขียนขึ้นมาเป็นเวลานานแล้ว เพื่อใช้เป็นแนวทางในการพัฒนา application software เพื่อให้บริการผ่านอินเทอร์เน็ต และทำงานร่วมกับ cloud อย่างไรให้มีประสิทธิภาพ โดย 12-factor จำนวน 12 ข้อ สามารถแบ่งออกเป็นกลุ่มๆ ได้ทั้งหมด 3 กลุ่ม ดังนี้</p>
+<ul style="list-style-type: square;">
+<li><strong>build</strong> เป็นกลุ่มของแนวคิด 12-factor ที่เกี่ยวข้องกับการจัดการ Source Code จนได้เป็น Software เพื่อให้พร้อมใช้งานได้บน Environment ต่างๆ โดยมีอยู่ทั้งหมด 5 ข้อ ดังนี</li>
+</ul>
+<ol>
+<li><strong>Codebase</strong> คือ การที่โค้ดมีแหล่งที่อยู่ที่เดียวกันใน control version เช่น git และ sub version เป็นต้น โดย 1 โปรเจคควรอยู่เพียงแค่ที่เดียวถึงแม้ว่าจะมีการทำ microservice หลาย service ก็ควรอยู่ที่ repository เดียวกัน เพื่อลดปัญหาการสื่อสารกันภายใน</li>
+<li><strong>Dependencies</strong> เป็นการกำหนดตัว Dependency รวมไปถึง version ของ software ที่ถูกใช้งาน ให้ถูกต้อง ซึ่งทุกครั้งที่มีการแก้ไข หรือเปลี่ยนแปลงตัว source code และมีการ build ใหม่ จะต้องทำการเรียกใช้หรือติดตั้ง Dependency ใหม่ ทุกครั้งเสมอ</li>
+<li><strong>Config</strong> เป็นการแยกตัว configuration ออกจากตัว Application และDatabase ให้มาอยู่ที่ System environment, configuration server หรือ remote configuration เพื่อที่สามารถทำการแก้ไขได้ โดยไม่กระทบกับตัว code ใน Application</li>
+<li><strong>Backing services</strong> คือการที่ service ต่างๆ ทีถูกเรียกใช้ใน Applicationโดยเรียกใช้ผ่าน Network เช่น Database, Messaging/Queueing Systems และCaching Systems โดย service เหล่านี้ควรจะต้องถูกแยกออกจากตัว Application ซึ่งจะส่งผลให้สามารถนำ service เข้าใช้งาน หรือถอดจากการใช้งาน เพื่อทำการแก้ไขหรือเปลี่ยนใหม่ได้โดยง่าย และไม่ต้องแก้ไขในส่วนของ source code ใหม่</li>
+<li><strong>Build, release, run</strong> คือการแยก process ในการ Build, ReleaseและRun ออกจากกัน โดยจะเริ่มในส่วนของการ Build คือการเอา source code ทั้งหมด มาแปลงเป็นตัว software ที่พร้อมใช้งาน จากนั้นมาต่อในส่วนของ Release คือการนำ software ที่ได้จากการ Build มารวมกับ config ต่าง ๆ เพื่อเตรียมนำไปใช้งานจริง และส่วนสุดท้ายคือการ Run จะเป็นการนำตัว software ไปใช้ใน Environment ต่าง ๆ ซึ่งการแยกขั้นตอนตามนี้จะส่งผลให้มีการแก้ไขที่งาย และสามารถรับรู้ได้ว่าเกิดข้อผิดพลาดตรงไหนได้ง่ายขึ้น</li>
+</ol>
+<p>&nbsp;</p>
+<ul style="list-style-type: square;">
+<li><strong>scaleable</strong> เป็นกลุ่มของแนวคิด 12-factor ที่เกี่ยวข้องกับการรองรับขยายความสามารถของทรัพยากร หรือ Environment เพื่อให้รองรับปริมาณของผู้ใช้งานตามจริง โดยมีอยู่ทั้งหมด 4 ข้อ ดังนี้</li>
+</ul>
+<ol>
+<li><strong>Processes </strong><span style="font-weight: 400;">คือการกำหนดกระบวนการทำงาน</span> <span style="font-weight: 400;">ใน </span><span style="font-weight: 400;">12-factor ได้มีการแนะนำในส่วนของ processes ให้ทำงานแบบ stateless process เพื่อให้มีการเก็บ session ไว้ใช้ร่วมกันในรูปแบบของ server กลาง ให้สามารถใช้ร่วมกันได้จากทุกๆ cloud server เพื่อให้ยังสามารถใช้งานได้ปกติ แม้ว่าจะมีการเปลี่ยนแปลงของ cloud server ที่ใช้งาน</span></li>
+<li><span style="font-weight: 400;"><strong>Port binding </strong>คือ ข้อแนะนำในการกำาหนด port เพื่อเรียกใช้งาน ใน 12-factor ได้มีข้อแนะนำ ว่าให้มีการระบุชัดเจนในแต่ละ service ว่าแต่ละตัวใช้งาน port อะไร ทำให้เวลาเรียกใช้งาน เราไม่จำเป็นต้องสนใจว่าอยู่ที่ IP address ไหน รู้แค่ว่าถ้าอยู่วง Network เดียวกัน แต่ต่อด้วย Port นี้ จะต้องได้ Service นี้เสมอ</span></li>
+<li><span style="font-weight: 400;"><strong>Concurrency </strong>คือ การขยายทรัพยากร (scale out) โดยไม่ได้มีผลกระทบกับการทำงานทั้งระบบ หรือในส่วนอื่นๆของระบบที่ไม่มีความจำเป็นต้องขยาย ซึ่งคำแนะนำในข้อนี้ ถือเป็นส่วนหนึ่งจากคำแนะนำในส่วนของ processes นั่นคือเมื่อเรากำหนดกระบวนการทำงานให้อยู่ในรูปแบบของ stateless process แล้ว เราจึงสามารถขยายทรัพยากรเฉพาะในส่วนที่เกี่ยวข้องได้ โดยไม่ได้กระทบกับส่วนอื่นๆ</span></li>
+<li><span style="font-weight: 400;"><strong>Disposability</strong> คือ การที่ application ของเราควรจะเริ่มต้นการทำงานได้เร็ว (fast startup) โดยมีผลลัพธ์ในตอนจบของการทำงานที่สมบูรณ์ (graceful shutdown) เพื่อป้องกันข้อผิดพลาดที่อาจจะเกิดขึ้นจากการเปิดหรือปิดของ application ที่ไม่สมบูรณ์</span></li>
+</ol>
+<p>&nbsp;</p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>maintainable</strong> </span><span style="font-weight: 400;">เป็นกลุ่มของแนวคิด 12-factor ที่เกี่ยวข้องกับการดูและรักษา software และ environment ต่างๆ โดยมีอยู่ทั้งหมด 3 ข้อ ดังนี้</span></li>
+</ul>
+<ol>
+<li><span style="font-weight: 400;"><strong>Dev/prod parity</strong> เป็นการทำ Environment ให้มีความแตกต่างกันน้อยที่สุด เช่น หากตัว production มี load balance ที่ตัว dev ก็ควรจะมี load balance ด้วยเช่นกัน รวมถึงการทำ Deployment จาก Environment หนึ่ง ไปยังอีก Environment หนึ่ง จะต้องทำได้อย่างรวดเร็วเช่นกัน</span></li>
+<li><span style="font-weight: 400;"><strong>Logs</strong> คือการเก็บข้อมูลของเหตุการณ์ต่างๆทั้งหมดที่เกิดขึ้นใน process เพื่อนำมาเก็บเอาไว้ โดยใน 12-factor ได้มีการแนะนำให้ทุกๆเหตุการณ์ มีการปล่อย log ออกมาในรูปแบบของ stdout (standard output) และค่อยทำการนำซอฟแวร์ที่ใช้ในการเก็บ log มา capture ตัว log ที่ปล่อยออกมาในรูปแบบของ stdout อีกทีหนึ่ง</span></li>
+<li><span style="font-weight: 400;"><strong>Admin processes</strong> แยกชุดคำสั่งที่ใช้ทำงานในระดับ Server Admin อย่างเช่น Database Migrations ,Shell และCommandบางอย่าง ออกจากตัว Application แต่ต้องใช้คำสั่งข้างต้นให้อยู่ในชุดโค้ดเดียวกับ Application ซึ่งเมื่อใช้เสร็จแล้วจะต้องทำลายทิ้งให้หมด รวมถึงปิดการเข้าถึงภายในระบบของ server เพื่อป้องกันการกระทำที่ไม่ผ่านชุดคำสั่งที่ถูกกำหนดไว้ให้ ซึ่งสามารถลดปัญหาในการเปลี่ยนแปลงที่ไม่เหมือนกันในแต่ละ environment ได้<br /></span></li>
+</ol>
+<h1><span style="font-weight: 400;"><strong>สรุปเรื่อง 12-factor with docker</strong><br /></span></h1>
+<p><span style="font-weight: 400;">ในส่วนของ 12-factor with docker จะเป็นการประยุกต์ใช้ข้อแนะนำ 12-factor เข้ากับการใช้งานของตัว docker โดยจะยังมีข้อแนะนำอยู่ทั้งหมด 12 ข้อ แต่จะมีรายละเอียดโดยคร่าวๆที่เพิ่มเติมเข้ามา ดังนี้</span></p>
+<ol>
+<li><span style="font-weight: 400;"><strong>codebase</strong> ใน 12-factor with docker ได้มีการแนะนำให้มีการใช้ git versioning system เพื่อควบคุมตัว source code โดยในคำแนะนำนี้ การ update ใดๆ ก็ตามที่เราได้ทำไป จะยังไม่มีการ link เข้ากับตัว docker ของเรา แต่เราจะได้รู้ในข้อแนะนำถัดๆไป</span></li>
+<li><span style="font-weight: 400;"><strong>dependencies</strong> ใน 12-factor with docker ได้แนะนำให้มีการระบุ dependencies ที่ต้องทำการติดตั้ง รวมเอาไว้ใน file package.json ที่เดียว และทำการติดตั้งตัว dependencies เพิ่มเติม ที่มีชื่อว่า sails-mongo โดยใช้คำสั่ง npm install sails-mongo --save</span></li>
+<li><span style="font-weight: 400;"><strong>configuration</strong> ใน 12-factor with docker ได้แนะนำให้ใน file config/connections.js มีการระบุตัว mongo connection และให้ใช้ MONGO_URL environment variable เพื่อใช้ในการส่งผ่านตัว mongo connection string จากนั้นใน file config/model.js เราจะทำการตรวจสอบให้แน่ใจว่า mongo connection ที่เราได้ระบุไปก่อนหน้านี้ มีการใช้งานจริง</span></li>
+<li><span style="font-weight: 400;"><strong>external services </strong>ใน 12-factor with docker นั้น จะมี external service เพียงตัวเดียวที่ถูกใช้งาน นั่นก็คือ MongoDB database โดยที่ถ้าเกิดข้อผิดพลาดขึ้นกับตัว MongoDB instance ของเรา เราก็สามารถเปลี่ยนไปใช้ instance ใหม่ได้ง่าย โดยการเปลี่ยนตัว MONGO_URL environment variable และทำการ restart application</span></li>
+<li><span style="font-weight: 400;"><strong>build / release / run </strong>ใน 12-factor with docker นั้น จะใช้ Docker ในกระบวนการ development ทั้งหมด เริ่มจากการเพิ่ม Dockerfile เพื่อช่วยระบุขั้นตอนใน build phase หลังจากทำการ build เสร็จ จะได้ตัว image ออกมา ซึ่งจะนำมาใช้ในการ release ออกไปเป็น docker-compose file และทำการ run แบบ manual ผ่านตัว compose CLI</span></li>
+<li><span style="font-weight: 400;"><strong>processes </strong>ใน 12-factor with docker นั้น ได้ระบุว่าใน config/sessions.js จะต้องมีการปรับแต่งตัว adapter เพื่อใช้ในการเก็บ session ไว้ใน distributed Redis kv store</span></li>
+<li><span style="font-weight: 400;"><strong>port binding </strong>ใน 12-factor with docker นั้น ได้มีการระบุในส่วนของ port ไว้ให้แล้ว โดยจะถูกระบุไว้ใน docker-compose file</span></li>
+<li><span style="font-weight: 400;"><strong>concurrency</strong> ใน 12-factor with docker นั้น ระบุว่าในกระบวนการ process จะมีอยู่เพียงแบบเดียวคือ http server ซึ่งสามารถทำงานแบบ multiplexing โดยใช้ Node.js http server ทำให้ง่ายในการทำ scale out<br /></span></li>
+<li><span style="font-weight: 400;"><strong>disposability </strong>ใน 12-factor with docker นั้น ได้แนะนำให้มีการใช้งาน queueing system เช่น Apache, Kafka เป็นต้น เพื่อช่วยเพิ่มประสิทธิภาพในการ restart application</span></li>
+<li><span style="font-weight: 400;"><strong>dev / prod parity </strong>ใน 12-factor with docker นั้น ระบุว่าตัว docker-compose file นั้น สามารถ run ได้ทั้งบน local machine หรือบน Docker Host ทำให้ความแตกต่างในการ run บน environment ที่ต่างกันมีน้อย</span></li>
+<li><span style="font-weight: 400;"><strong>logs </strong>ใน 12-factor with docker นั้น ได้แนะนำว่าถ้าต้องการเก็บ log ในแบบ centralize สามารถเพิ่ม log service ลงใน docker-compose file ได้เลย</span></li>
+<li><span style="font-weight: 400;"><strong>admin processes </strong>ใน 12-factor with docker นั้น ได้แนะนำว่าควรมีการระบุตัว admin service ลงใน docker-compose file และ service ตัวนั้น ควรจะถูก run ในเวลาเดียวกันกับ application เพอื่ใช้ในการ run admin tasks</span></li>
+</ol>
+<p>&nbsp;</p>
+<h1><span style="font-weight: 400;"><strong>ยกตัวอย่างการใช้งาน 12-factor with docker </strong><strong>ของ Group1</strong></span></h1>
+<p><span style="font-weight: 400;">ในการใช้งาน docker image/container ของ Group1 จะมีรูปแบบของการทำงานที่ตรงกับข้อแนะนำใน 12-factor with docker อยู่ทั้งหมด ดังนี้</span></p>
+<ol>
+<li><span style="font-weight: 400;">มีการใช้งานข้อแนะนำในส่วนของ dependencies นั่นก็คือการระบุ dependencies ที่ต้องทำการติดตั้ง รวมเอาไว้ใน file package.json ที่เดียว ตามที่ได้ระบุไว้ใน 12-factor with docker</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">มีการใช้ข้อแนะนำในส่วนของ </span><span style="font-weight: 400;">build / release / run นั่นก็คือการแยกการทำงานของทั้ง 3 ส่วนออกจากกัน และมีการใช้ Dockerfile ในการกำหนดขั้นตอนภายใน build phase</span></li>
+</ol>
+<p>&nbsp;</p>
+<h2><span style="font-weight: 400;"><strong>feature ที่ปรับปรุง และเพิ่มเข้ามา</strong></span></h2>
+<p><span style="font-weight: 400;"><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/1.PNG?raw=true" alt="" /></strong></span></p>
+<p><span style="font-weight: 400;">ทำการออกแบบเว็บแอปพลิเคชันใหม่ Bestbeds 2.0 ซึ่งมีฟีเจอร์ ได้แก่</span></p>
+<p>&nbsp;</p>
+<h1><span style="font-weight: 400;"><strong>1.ปรับปรุงใหม่ ฟีเจอร์: แสดงสถิติข้อมูล Covid-19</strong></span></h1>
+<h4><strong>User Flow</strong></h4>
+<p><span style="font-weight: 400;"><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/2.PNG?raw=true" alt="" /></strong></span></p>
+<p><span style="font-weight: 400;">User Flow ของ feature แสดงสถิติข้อมูล Covid - 19 ประกอบด้วย 2 ขั้นตอน ดังนี้</span></p>
+<ol>
+<li><span style="font-weight: 400;">user ทำการเข้าสู่หน้า Home ของ website<br /></span></li>
+<li><span style="font-weight: 400;">user ทำการกดเลือกข้อมูลสถิติของ Covid - 19 ที่ต้องการให้แสดง</span></li>
+<li><span style="font-weight: 400;">website แสดงสถิติของ Covis - 19 ตามที่ user เลือก</span></li>
+</ol>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>UI Flow</strong></span></p>
+<p><span style="font-weight: 400;"><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/3.png?raw=true" alt="" /></strong></span></p>
+<p><span style="font-weight: 400;">UI Flow ของ feature แสดงสถิติข้อมูล Covid - 19 ประกอบด้วย 1 หน้าหลัก ได้แก่ หน้า Home ซึ่งเป็นหน้าแรกของ website ที่จะแสดงสถิติต่างๆของ Covid - 19 รวมอยู่ในหน้านี้นั่นเอง</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>Acceptance Test</strong></span></p>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/4.png?raw=true" alt="" width="1195" height="94" /></span></p>
+<p><span style="font-weight: 400;"><strong>case1:</strong> การที่ระบบจะสามารถแสดงผลข้อมูลเกี่ยวกับการติดเชื้อโควิดได้นั้นจะต้อง ทำการ Get ข้อมูลจากเว็บปลายทางสำเร็จ<br /><strong>case2:</strong> การที่ระบบไม่สามาถแสดงผลข้อมูลเกี่ยวกับการติดเชื้อโควิดได้นั้นสามารถเกิดจากระบบไม่สามารถ Get ข้อมูล จากเว็บปลายทางได้</span></p>
+<h4><strong>Technical</strong></h4>
+<p><span style="font-weight: 400;">ในด้าน technical ของ feature แสดงสถิติข้อมูล Covid-19 สามารถอธิบายและแบ่งออกเป็นหัวข้อย่อยๆได้ ดังนี้</span></p>
+<p><strong>Frontend</strong></p>
+<p><strong><span style="font-weight: 400;">ในส่วน Frontend เราจะมีการกำหนดขั้นตอนการพัฒนาอยู่ทั้งหมด 5 ขั้นตอน พร้อมกำหนดรายละเอียดคร่าวๆ ลงในแต่ละขั้นตอน ดังนี้</span></strong></p>
+<ol>
+<li><strong><span style="font-weight: 400;">ออกแบบ UI เป็นการออกแบบหน้าตา UI ของการทำงานต่างๆ ที่เกี่ยวข้องกับ Feature การค้นหาและจองเตียง โดยแบ่งออกได้เป็น 1 หน้าจอหลัก 3 หน้าจอย่อยได้แก่ ได้แก่</span></strong>
+<ol>
+<li><strong><span style="font-weight: 400;">หน้า Home (หน้าหลัก)<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;"> หน้าแสดงกราฟผู้ติดเชื้อประจำวัน (หน้าย่อยในหน้า Home)</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าแสดงรวมทุกกราฟสถิติ Covid - 19 (หน้าย่อยในหน้า Home)<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าแสดงสถิติรวมผู้ตืดเชื้อในแต่ละจังหวัด (หน้าย่อยในหน้า Home)<br /></span></strong></li>
+</ol>
+</li>
+<li><strong><span style="font-weight: 400;">ออกแบบ Business Logic เป็นการออกแบบตัว Frontend ให้ตอบสนองกับตัว Business ที่ต้องการจาก feature ตัวนี้</span></strong></li>
+<li><strong><span style="font-weight: 400;">ทำการเขียนโค้ดเพื่อพัฒนาหน้า UI ต่างๆขึ้นมา ตามที่ได้ออกแบบไว้ใน 2 ขั้นตอนที่กล่าวไปข้างต้น โดยในส่วนนี้จะใช้ Vue.JS ในการพัฒนาเป็นหลัก โดยที่อาจจะมีการใช้เครื่องมืออื่นๆในการพัฒนาร่วมด้วย ยกตัวอย่างเช่น</span></strong>
+<ul style="list-style-type: circle;">
+<li><strong><span style="font-weight: 400;">HTML</span></strong></li>
+<li><strong><span style="font-weight: 400;">CSS</span></strong></li>
+<li><strong><span style="font-weight: 400;">Bootstrap</span></strong></li>
+</ul>
+</li>
+<li><strong><span style="font-weight: 400;">ทำการ Test หรือก็คือ ทำการทดสอบตัว Frontend ที่พัฒนาจนเสร็จสิ้นแล้วในแต่ละส่วน ว่าสามารถทำงานได้สมบูรณ์ตามที่คาดหวังไว้หรือไม่ ไปจนถึงการทดสอบส่วนของ Frontend ที่เกี่ยวข้องทั้งหมด เพื่อทำการยืนยันความสมบูรณ์ในขั้นสุดท้าย<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">ทำการ Deploy เป็นขั้นตอนสุดท้ายในขั้นตอนการพัฒนาที่ได้กำหนดไว้ โดยเมื่อทำการทดสอบตัว Frontend จนสมบูรณ์แล้ว จะทำการ Deploy Frontend ในส่วนนั้นๆ โดยใช้ Docker</span></strong></li>
+</ol>
+<p><strong>Backend</strong></p>
+<p><span style="font-weight: 400;">API ของทาง Department of Disease Control of Thailand (กรมควบคุมโรค) โดยเราจะใช้ API ที่แตกต่างกันตามสถิติ ดังนี้&nbsp;</span></p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><span style="font-weight: 400;">API รายงานสถานการณ์ COVID-19 ระลอก 3 (ตั้งแต่ 01/04/2021 &ndash;ปัจจุบัน)&nbsp; &nbsp; <a href="https://covid19.ddc.moph.go.th/api/Cases/today-cases-all">https://covid19.ddc.moph.go.th/api/Cases/today-cases-all</a></span></span></li>
+<li>API รายงานสถานการณ์ COVID-19 ประจำวัน แยกตามรายจังหวัด&nbsp; <a href="https://covid19.ddc.moph.go.th/api/Cases/today-cases-by-provinces"><span style="font-weight: 400;">https://covid19.ddc.moph.go.th/api/Cases/today-cases-by-provinces</span></a></li>
+</ul>
+<h3><strong>List of Task</strong></h3>
+<p><strong>Frontend</strong></p>
+<table style="border-collapse: collapse; width: 100%; height: 348px;" border="1">
+<tbody>
+<tr style="height: 46px;">
+<td style="width: 56.1864%; height: 46px;">
+<p style="text-align: center;"><strong>Task</strong></p>
+</td>
+<td style="width: 18.4862%; height: 46px;">
+<p style="text-align: center;"><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 25.1819%; height: 46px;">
+<p style="text-align: center;"><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 56.1864%; height: 64px;">
+<p><span style="font-weight: 400;">1.ออกแบบหน้าตา UI ในส่วนของการแสดงสถิติข้อมูล Covid - 19</span></p>
+</td>
+<td style="width: 18.4862%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.1819%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายอคิราภ์ สีแสนยง</span></p>
+</td>
+</tr>
+<tr style="height: 46px;">
+<td style="width: 56.1864%; height: 46px;">
+<p><span style="font-weight: 400;">2.ทำการพัฒนาหน้า Home โดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.4862%; text-align: center; height: 46px;">
+<p><span style="font-weight: 400;">5 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.1819%; text-align: center; height: 46px;">
+<p><span style="font-weight: 400;">นายอคิราภ์ สีแสนยง</span></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 56.1864%; height: 64px;">
+<p><span style="font-weight: 400;">3.ทำการพัฒนาส่วนแสดงกราฟผู้ติดเชื้อประจำวัน โดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.4862%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.1819%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายวิชยุตม์ ทวิชัยยุทธ</span></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 56.1864%; height: 64px;">
+<p><span style="font-weight: 400;">4.ทำการพัฒนาส่วนแสดงรวมทุกกราฟสถิติของ Covid - 19 โดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.4862%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.1819%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายวิชยุตม์ ทวิชัยยุทธ</span></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 56.1864%; height: 64px;">
+<p><span style="font-weight: 400;">5.ทำการพัฒนาส่วนแสดงสถิติรวมผู้ติดเชื้อในแต่ละจังหวัด โดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.4862%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.1819%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายพิชญะ สิงห์มีศรี</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong>เงื่อนไขในการผ่าน Acceptance Test</strong></p>
+<p><strong>Frontend</strong></p>
+<p><strong>Task 1 : </strong>ออกแบบหน้าตา UI ในส่วนของการแสดงสถิติข้อมูล Covid - 19</p>
+<ul>
+<li><span style="font-weight: 400;">ต้องมีหน้า UI ของ 1 หน้าหลัก ได้แก่ หน้า Home และ 3 ส่วนย่อย ได้แก่ ส่วนแสดงกราฟผู้ติดเชื้อประจำวัน, ส่วนแสดงรวมทุกกราฟสถิติของ Covid - 19 และส่วนแสดงสถิติรวมผู้ติดเชื้อในแต่ละจังหวัด</span></li>
+<li><span style="font-weight: 400;">ในหน้า Home จะต้องมีในส่วนของปุ่มที่ใช้ในการกดเลือกดูสถิติของ Covid - 19 ซึ่งจะมี 3 โหมดในการดู เท่ากับจำนวนส่วนย่อยที่เราใช้ในการแสดงสถิติของ Covid - 19</span></li>
+<li><span style="font-weight: 400;">ในส่วนแสดงรวมกราฟสถิติของ Covid - 19 จะต้องมีการแสดงกราฟสถิติทั้งหมด 3 สถิติ ได้แก่่ กราฟสถิติรวมจำนวนผู้ติดเชื้อ, กราฟสถิติรวมจำนวนผู้ป่วยที่ได้รับการรักษาแล้ว และกราฟสถิติรวมจำนวนผู้เสียชีวิตจาก Covid - 19</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ในส่วนแสดงสถิติรวมผู้ติดเชื้อในแต่ละจังหวัด จะต้องมีช่องค้นหาสำหรับพิมพ์ชื่อจังหวัด เพื่อใช้หาจังหวัดที่ user ต้องการรู้สถิติโดยเฉพาะ</span></li>
+</ul>
+<p><span style="font-weight: 400;"><strong>Task 2 :</strong> ทำการพัฒนาหน้า Home โดยใช้ Vue.JS ในการพัฒนา</span></p>
+<ul>
+<li><span style="font-weight: 400;">หน้า Home ที่ได้ทำการพัฒนาแล้วนั้น ต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></li>
+<li><span style="font-weight: 400;">สามารถเลือกดูสถิติต่างๆเกี่ยวกับ Covid - 19 ได้ บนหน้า Home</span></li>
+</ul>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/5.png?raw=true" alt="" /></span></p>
+<p><span style="font-weight: 400;"> <br /><strong>Task 3 :</strong> ทำการพัฒนาส่วนแสดงกราฟผู้ติดเชื้อประจำวัน โดยใช้ Vue.JS ในการพัฒนา<br /></span></p>
+<ul>
+<li><span style="font-weight: 400;">ส่วนแสดงกราฟผู้ติดเชื้อประจำวันที่ได้ทำการพัฒนาแล้วนั้น ต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></li>
+<li><span style="font-weight: 400;">กราฟผู้ติดเชื้อ Covid - 19 ประจำวันที่แสดงผลออกมานั้น จะต้องเป็นข้อมูลที่อัปเดตในวันที่ปัจจุบัน (Up - to date)</span></li>
+</ul>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/6.PNG?raw=true" alt="" /></span></p>
+<p><span style="font-weight: 400;"><strong>Task 4 :</strong> ทำการพัฒนาส่วนแสดงรวมทุกกราฟสถิติของ Covid - 19 โดยใช้ Vue.JS ในการพัฒนา</span></p>
+<ul>
+<li><span style="font-weight: 400;">ส่วนแสดงรวมทุกกราฟสถิติของ Covid - 19 ที่ได้ทำการพัฒนาแล้วนั้น ต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน<br /></span></li>
+<li><span style="font-weight: 400;">ทุกกราฟสถิติรวมที่แสดงออกมา จะต้องเป็นข้อมูลที่อัปเดตในวันที่ปัจจุบัน (Up - to - date)</span></li>
+<li><span style="font-weight: 400;">จะต้องมีการแสดงกราฟสถิติทั้งหมด 3 สถิติ ได้แก่ กราฟสถิติรวมจำนวนผู้ติดเชื้อ, กราฟสถิติรวมจำนวนผู้ป่วยที่ได้รับการรักษาแล้ว และกราฟสถิติรวมจำนวนผู้เสียชีวิตจาก Covid - 19</span></li>
+</ul>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/7.PNG?raw=true" alt="" /></span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>Task 5 :</strong> ทำการพัฒนาส่วนแสดงสถิติรวมผู้ติดเชื้อในแต่ละจังหวัด โดยใช้ Vue.JS ในการพัฒนา</span></p>
+<ul>
+<li><span style="font-weight: 400;">ส่วนหน้าแสดงสถิติรวมผู้ติดเชื้อในแต่ละจังหวัด ที่ได้ทำการพัฒนาแล้วนั้น ต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></li>
+<li><span style="font-weight: 400;">ในช่องค้นหาจังหวัด เมื่อ user ทำการกรอกตัวอักษรลงไปในช่องค้นหา จะต้องปรากฏเฉพาะจังหวัดที่มีตัวอักษรดังกล่าวอยู่ภายในชื่อจังหวัดเท่านั้น</span></li>
+</ul>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/8.PNG?raw=true" alt="" /></span></p>
+<p><span style="font-weight: 400;"><strong>Test Stratergies</strong></span></p>
+<p><span style="font-weight: 400;">ในการทดสอบระบบเพิ่ม - ลดจำนวนเตียงที่ให้บริการ จะมีการแบ่งรูปแบบของการทดสอบออกเป็น 3 ส่วน ดังนี้</span></p>
+<p><span style="font-weight: 400;"><strong>Unit test</strong></span></p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>Frontend<br /></strong></span><span style="font-weight: 400;">ไม่มีการทำงานที่เป็นฟังก์ชันย่อยๆในส่วนนี้ จึงไม่มีในส่วนของ unit testing</span></li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br /></span><span style="font-weight: 400;">การทำงานในส่วนนี้เป็นการใช้ service API จากภายนอก จึงทำให้ไม่มีการ test ในส่วนของ Backend</span></li>
+</ul>
+<p><span style="font-weight: 400;"><strong>Component test</strong></span></p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>Frontend</strong></span></li>
+</ul>
+<p><span style="font-weight: 400;">เป็นการทดสอบว่าในแต่ละหน้าที่เกี่ยวข้องกับ feature แสดงสถิติข้อมูล Covid - 19 นั้น มีส่วนประกอบ หรือ component ที่ควรจะอยู่ในหน้านั้น ๆ ครบถ้วนหรือไม่ โดยจะเน้นเฉพาะส่วนของ Frontend ที่เกี่ยวข้อง การทดสอบในส่วน Component test จะสามารถแบ่งออกได้เป็น 4 ส่วน ดังนี้</span></p>
+<ol>
+<li><span style="font-weight: 400;">การทำ Component test ในส่วนของหน้าแสดงกราฟผู้ติดเชื้อประจำวัน เป็นการทดสอบเพื่อดูว่าหน้าแสดงกราฟผู้ติดเชื้อประจำวัน มีส่วนประกอบต่างๆครบถ้วนหรือไม่ โดยในหน้าแสดงกราฟผู้ติดเชื้อประจำวัน จะมีส่วนประกอบที่ต้องมีอยู่เพียง 1 ส่วนประกอบ ได้แก่ กราฟแสดงสถิติผู้ติดเชื้อประจำวัน<br /></span></li>
+<li><span style="font-weight: 400;">การทำ Component test ในส่วนของหน้าแสดงรวมทุกกราฟสถิติของ Covid - 19 เป็นการทดสอบเพื่อดูว่าหน้าแสดงรวมทุกกราฟสถิติของ Covid - 19 มีส่วนประกอบต่างๆครบถ้วนหรือไม่ โดยในหน้าแสดงรวมทุกกราฟสถิติของ Covid - 19 จะมีส่วนประกอบที่ต้องมีอยู่ทั้งหมด 3 ส่วนประกอบ ได้แก่</span>
+<ul>
+<li><span style="font-weight: 400;">กราฟสถิติรวมจำนวนผู้ติดเชื้อ</span></li>
+<li><span style="font-weight: 400;">กราฟสถิติรวมจำนวนผู้ป่วยที่ได้รับการรักษาแล้ว</span></li>
+<li><span style="font-weight: 400;">กราฟสถิติรวมจำนวนผู้เสียชีวิตจาก Covid - 19</span></li>
+</ul>
+</li>
+</ol>
+<p>&nbsp;</p>
+<ul style="list-style-type: square;">
+<li><strong>Backend&nbsp; </strong></li>
+</ul>
+<p>การทำงานในส่วนนี้เป็นการใช้ service API จากภายนอก จึงทำให้ไม่มีการ test ในส่วนของ Backend</p>
+<p><br /><strong>E2E test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend</strong>เป็นการทดสอบตัว feature แสดงสถิติข้อมูล Covid - 19 ซึ่งจะทดสอบที่หน้า main ที่มีหน้าย่อยทั้งหมด 4 หน้าย่อย โดยมีจุดประสงค์เพื่อทดลองว่า feature นี้ สามารถใช้งานได้จริง โดยเริ่มจาก
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">กดเข้าไปที่หน้าย่อย แท็บ ประจำวัน ในหน้า main จะต้องมีการแสดงข้อมูล ติดเชื้อรายใหม่, ตาย, รักษาหาย และกราฟแสดงผู้ติดเชื้อรายวัน</span></li>
+<li>กดเข้าไปที่หน้าย่อย แท็บ ทั้งหมด ในหน้า main จะต้องมีการแสดงข้อมูล ติดเชื้อสะสม, ตายสะสม และรักษาหายสะสม</li>
+<li>กดเข้าไปที่หน้าย่อย แท็บ ทั้งหมด ในหน้า main จะต้องมีการแสดงข้อมูล กราฟสถิติผู้ติดเชื้อเพิ่มในแต่ละวัน, กราฟสถิติการรักษาผู้ป่วยหายเพิ่มในแต่ละวัน และกราฟสถิติผู้เสียชีวิตสะสม</li>
+<li>กดเข้าไปที่หน้าย่อย แท็บ ทั้งหมด ในหน้า main จะต้องมีการแสดงข้อมูล รายงานสถานการณ์ Covid-19 ประจำวันของแต่ละจังหวัด และใส่ชื่อจังหวัดเพื่อดูข้อมูลในจังหวัดที่ต้องการ</li>
+</ol>
+</li>
+<li><strong>Backend</strong>การทำงานในส่วนนี้เป็นการใช้ service API จากภายนอก จึงทำให้ไม่มีการ test ในส่วนของ Backend</li>
+</ul>
+<p>&nbsp;</p>
+<h4><strong>Test Result</strong></h4>
+<p><strong>Unit test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend</strong>ไม่มีการทำงานที่เป็นฟังก์ชันย่อยๆในส่วนนี้ จึงไม่มีในส่วนของ unit testing</li>
+<li><strong>Backend</strong><strong><span style="font-weight: 400;">การทำงานในส่วนนี้เป็นการใช้ service API จากภายนอก จึงทำให้ไม่มีการ test ในส่วนของ Backend</span></strong></li>
+</ul>
+<p><strong>Component test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend</strong><strong><span style="font-weight: 400;">ผลการทดสอบ frontend component test จะแบ่งออกเป็น 3 ส่วน เหมือนที่ได้ระบุไว้ใน test stratergies ดังนี้</span></strong>
+<ol>
+<li><strong><span style="font-weight: 400;">การทำ Component test ในส่วนของหน้าแสดงกราฟผู้ติดเชื้อประจำวัน<br /></span></strong>
+<ul style="list-style-type: square;">
+<li><strong><span style="font-weight: 400;">กราฟแสดงสถิติผู้ติดเชื้อประจำวัน<br />ผลการทดสอบ : success (มี element นี้อยู่จริง)<br /></span></strong></li>
+</ul>
+</li>
+<li><strong><span style="font-weight: 400;">การทำ Component test ในส่วนของหน้าแสดงรวมทุกกราฟสถิติของ Covid - 19<br /></span></strong>
+<ul style="list-style-type: square;">
+<li><strong><span style="font-weight: 400;">กราฟสถิติรวมจำนวนผู้ติดเชื้อ<br />ผลการทดสอบ : success (มี element นี้อยู่จริง)<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">กราฟสถิติรวมจำนวนผู้ป่วยที่ได้รับการรักษาแล้ว<br />ผลการทดสอบ : success (มี element นี้อยู่จริง)<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">กราฟสถิติรวมจำนวนผู้เสียชีวิตจาก Covid - 19<br />ผลการทดสอบ : success (มี element นี้อยู่จริง)<br /></span></strong></li>
+</ul>
+</li>
+</ol>
+</li>
+<li>Backend<br />การทำงานในส่วนนี้เป็นการใช้ service API จากภายนอก จึงทำให้ไม่มีการ test ในส่วนของ Backend</li>
+</ul>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/9.PNG?raw=true" alt="" /></p>
+<p><strong>E2E test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend<br /></strong>ผลการทดสอบของ feature การแสดงข้อมูลสถิ Covid-19 ที่ฝั่ง Frontend มีเพียงผลลัพธ์การทดสอบเดียว คือการที่ผุ็ใช้สามารถเข้าถึงหน้า Home เพื่อดูข้อมูลได้: Success (สามารถเข้าถึงหน้า Home)</li>
+<li><strong>Backend</strong><br />การทำงานในส่วนนี้เป็นการใช้ service API จากภายนอก จึงทำให้ไม่มีการ test ในส่วนของ Backend</li>
+</ul>
+<p>&nbsp;</p>
+<h1>2.ปรับปรุงใหม่ ฟีเจอร์: การค้นหาและจองเตียง</h1>
+<p><strong>User Flow</strong></p>
+<p><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/10.PNG?raw=true" alt="" /></strong></p>
+<p><br />User Flow ของ feature การค้นหาและจองเตียง</p>
+<ol>
+<li>ผู้ใช้เลือกเข้าหน้าค้นหาเตียงผ่าน menu ค้นหาเตียง</li>
+<li><span style="font-weight: 400;">ผู้ใช้กรอกข้อมูลของสถานที่ ที่ต้องการค้นหาเตียง</span></li>
+<li><span style="font-weight: 400;">ผู้ใช้กดค้นหาเตียง</span></li>
+<li><span style="font-weight: 400;">ผู้ใช้ทำการเลือกเตียงที่ต้องการจอง</span></li>
+<li><span style="font-weight: 400;">ผู้ใช้ตรวจสอบข้อมูลเตียงที่ต้องการจองและเลือกวันที่จากนั้นกดยืนยันการจองเตียง</span></li>
+</ol>
+<p><strong>UI Flow</strong></p>
+<p><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/11.PNG?raw=true" alt="" /></strong></p>
+<p><span style="font-weight: 400;">UI Flow หลักๆที่มีส่วนเกี่ยวข้องกับ feature การค้นหาและจองเตียงได้แก่</span></p>
+<ol>
+<li><span style="font-weight: 400;">หน้า Home เป็นหน้าแรกของ website</span></li>
+<li><span style="font-weight: 400;">หน้าค้นหาเตียง เป็นหน้าที่ user ใช้ในการค้นหาสถานที่ให้บริการเตียง โดยดูจากตำแหน่งของ user หรือตำแหน่งที่ user ต้องการ<br /></span></li>
+<li><span style="font-weight: 400;">หน้าจองเตียง เป็นหน้าที่ user ใช้เพื่อยืนยันการจองเตียงในสถานที่ให้บริการเตียงที่ user ต้องการ</span></li>
+</ol>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>Acceptance Test</strong><br /></span></p>
+<p><span style="font-weight: 400;"><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/12.PNG?raw=true" alt="" /></strong></span></p>
+<p><span style="font-weight: 400;"><strong>case1: </strong>การค้นหาเตียงนั้นจะมีการแสดงผลก็ต่อเมื่อผู้ใช้ใส่ input ที่เป็นชื่อจังหวัดอย่างถูกต้องและมีในฐานข้อมูล<strong><br />case2: </strong>เมื่อผู้ใช้ใส่ input ที่เป็นชื่อจังหวัดไม่ถูกต้อง หรือไม่มีในฐานข้อมูลระบบจะไม่มีการแสดง ผลลัพธ์ออกมาให้<strong><br />case3: </strong>การจองเตียงที่สำเร็จนั้นจะเกิดจากการกดยืนยันแล้วระบบเช็คได้ว่ามีเตียงเหลือให้<strong><br />case4: </strong>การจองที่ไม่สำเร็จสามารถเกิดจากการกดยืนยันแล้วระบบเช็คได้ว่าเตียงเต็มแล้ว<strong><br />case5: </strong>การจองเตียงที่ไม่สำเร็จสามารถเกิดจากการกดยืนยันแล้วระบบเช็คได้ว่าผู้ใช้นั้นได้ใช้สิทธ์จองไปแล้ว<strong><br /></strong></span></p>
+<p>&nbsp;</p>
+<p><strong>Technical</strong></p>
+<p>ในด้าน Technical ของ feature การค้นหาและจองเตียง สามารถอธิบายและแบ่งออกเป็นหัวข้อย่อยๆได้ ดังนี้<strong><br /></strong></p>
+<p><strong>Frontend</strong></p>
+<p>ในส่วนของ Frontend เราจะมีการกำหนดขั้นตอนการพัฒนาอยู่ทั้งหมด 5 ขั้นตอน พร้อมกำหนดรายละเอียดคร่าวๆ ลงในแต่ละขั้นตอน ดังนี้</p>
+<ol>
+<li>ออกแบบ UI เป็นการออกแบบหน้าตา UI ของการทำงานต่างๆที่เกี่ยวข้องกับ Feature การค้นหาและจองเตียง โดยแบ่งออกได้เป็น 2 หน้าจอหลักๆ ได้แก่<br />
+<ol>
+<li>หน้าค้นหาเตียง</li>
+<li><span style="font-weight: 400;">หน้าจองเตียง</span></li>
+</ol>
+</li>
+<li><span style="font-weight: 400;">ออกแบบ Business Logic เป็นการออกแบบตัว Frontend ให้ตอบสนองกับตัว Business ที่ต้องการจาก feature ตัวนี้</span></li>
+<li><span style="font-weight: 400;">ทำการเขียนโค้ดเพื่อพัฒนาหน้า UI ต่างๆขึ้นมา ตามที่ได้ออกแบบไว้ใน 2 ขั้นตอนที่กล่าวไปข้างต้น โดยในส่วนนี้จะใช้ Vue.JS ในการพัฒนาเป็นหลัก โดยที่อาจจะมีการใช้เครื่องมืออื่นๆในการพัฒนาร่วมด้วย ยกตัวอย่างเช่น <br /></span>
+<ul>
+<li><span style="font-weight: 400;">HTML</span></li>
+<li><span style="font-weight: 400;">CSS</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Bootstrap</span></li>
+</ul>
+</li>
+<li><span style="font-weight: 400;">ทำการ Test หรือก็คือ ทำการทดสอบตัว Frontend ที่พัฒนาจนเสร็จแล้วในแต่ละส่วน ว่าสามารถทำงานได้สมบูรณ์ตามที่คาดหวังไว้หรือไม่ ไปจนถึงการทดสอบส่วนของ Frontend ที่เกี่ยวข้องทั้งหมด เพื่อทำการยืนยันความสมบูรณ์ในขั้นตอนสุดท้าย</span></li>
+<li><span style="font-weight: 400;">ทำการ Deploy เป็นขั้นตอนสุดท้ายในขั้นตอนการพัฒนาที่ได้กำหนดไว้ โดยเมื่อทำการทดสอบตัว Frontend จนสมบูรณ์แล้ว จะทำการ Deploy Frontend ในส่วนนั้นๆ โดยใช้ Docker</span></li>
+</ol>
+<p><strong>Backend</strong></p>
+<p>ในส่วนของ Backend เราจะมีการกำหนดขั้นตอนการพัฒนาอยู่ทั้งหมด 4 ขั้นตอน พร้อมกำหนดรายละเอียดคร่าวๆ ลงในแต่ละขั้นตอน ดังนี้</p>
+<ol>
+<li>ออกแบบ API ที่ใช้ในการค้นหาและจองเตียงทั้งหมด</li>
+<li>ทำการพัฒนาโดยใช้ Express.js ซึ่งเป็นเว็บเฟรมเวิร์คจาก NPM ที่ใช้สำหรับพัฒนาเว็บแอพพลิเคชั่นหรือเว็บไซต์บน Node.js ที่ทำงานที่ฝั่งของ Backend</li>
+<li>ทำการ Test หรือก็คือ ทำการทดสอบตัว Backend ที่พัฒนาจนเสร็จแล้วในแต่ละส่วน ว่าสามารถทำงานได้สมบูรณ์ตามที่คาดหวังไว้หรือไม่ ตามหัวข้อดังนี้
+<ul>
+<li>ตรวจสอบการส่งข้อมูลของผู้ใช้จาก Frontend ไปที่ Backend</li>
+<li><span style="font-weight: 400;">ตรวจสอบข้อมูลที่ส่งมา ว่าได้รับข้อมูลถูกต้องครบถ้วนหรือไม่</span></li>
+<li><span style="font-weight: 400;">ตรวจสอบการเข้าถึงและการเชื่อมต่อกับฐานข้อมูล</span></li>
+</ul>
+</li>
+<li><span style="font-weight: 400;">ทำการ Deploy เป็นขั้นตอนสุดท้ายในขั้นตอนการพัฒนาที่ได้กำหนดไว้ โดยเมื่อทำการทดสอบตัว Backend จนสมบูรณ์แล้ว จะทำการ Deploy Backend ในส่วนนั้นๆ โดยใช้ Docker</span></li>
+</ol>
+<p><strong>Database</strong></p>
+<p>ในส่วนของ database เราเลือกใช้เป็น MySQL เพื่อง่ายต่อการเข้าถึงข้อมูลที่มีความสัมพันธ์กันได้เป็นอย่างดี โดยเราจะทำการกำหนดข้อมูลที่ต้องการจัดเก็บและออกแบบตารางและความสัมพันธ์บนระบบคลาวด์ AWS Amazon RDS</p>
+<p>&nbsp;</p>
+<p><strong>List of Task</strong></p>
+<p><strong>Frontend</strong></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 58.8064%;">
+<p style="text-align: center;"><strong>Task</strong></p>
+</td>
+<td style="width: 15.2839%; text-align: center;">
+<p><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 25.7642%; text-align: center;">
+<p><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 58.8064%;">
+<p><span style="font-weight: 400;">1. ออกแบบหน้า UI ในส่วนของการค้นหาและจองเตียง</span></p>
+</td>
+<td style="width: 15.2839%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.7642%; text-align: center;">
+<p><span style="font-weight: 400;">นายวิชยุตม์ ทวิชัยยุทธ</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 58.8064%;">
+<p><span style="font-weight: 400;">2. ทำการพัฒนาหน้าค้นหาเตียงโดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 15.2839%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.7642%; text-align: center;">
+<p><span style="font-weight: 400;">นายอคิราภ์ สีแสนยง</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 58.8064%;">
+<p><span style="font-weight: 400;">3. ทำการพัฒนาหน้าการจองเตียงโดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 15.2839%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 25.7642%; text-align: center;">
+<p><span style="font-weight: 400;">นายพิชญะ สิงห์มีศรี</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong>Backend</strong></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 59.0976%; text-align: center;">
+<p><strong>Task</strong></p>
+</td>
