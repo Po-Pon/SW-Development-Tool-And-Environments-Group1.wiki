@@ -26,7 +26,7 @@
 <h2><strong>deploy ไปยังเครื่อง server ที่กำหนดให้</strong></h2>
 <ul>
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Frontend : </span><a href="http://159.65.12.177:6480/"><span style="font-weight: 400;">http://159.65.12.177:6480</span></a></li>
-<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Backend : </span><a href="http://159.223.45.216:6481/bedsdealing"><span style="font-weight: 400;">http://159.223.45.216:6481</span></a></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Backend : </span><a href="http://159.223.45.216:6481"><span style="font-weight: 400;">http://159.223.45.216:6481</span></a></li>
 </ul>
 <p>&nbsp;</p>
 <p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/33.png?raw=true" alt="" /></p>
