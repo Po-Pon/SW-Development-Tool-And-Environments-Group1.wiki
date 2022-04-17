@@ -26,7 +26,7 @@
 <h2><strong>deploy ไปยังเครื่อง server ที่กำหนดให้</strong></h2>
 <ul>
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Frontend : </span><a href="http://159.65.12.177:6480/"><span style="font-weight: 400;">http://159.65.12.177:6480</span></a></li>
-<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Backend : </span><a href="http://159.223.45.216:6481/bedsdealing"><span style="font-weight: 400;">http://159.223.45.216:6481/bedsdealing</span></a></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Backend : </span><a href="http://159.223.45.216:6481/bedsdealing"><span style="font-weight: 400;">http://159.223.45.216:6481</span></a></li>
 </ul>
 <h1>สรุป top 10 :: docker security จาก OWASP</h1>
 <p>top 10 :: docker security จาก OWASP คือ เป็นคำแนะนำ 10 ข้อ เพื่อเป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย โดยมีทั้งหมด ดังนี้</p>
