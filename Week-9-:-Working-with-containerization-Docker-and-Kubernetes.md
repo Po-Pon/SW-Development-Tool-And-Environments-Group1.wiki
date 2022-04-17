@@ -694,3 +694,344 @@
 <li><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงที่มีเตียงพร้อมให้บริการด้วยการค้นหา</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บริการที่มีเตียงพร้อมให้บริการด้วยการค้นหาได้จริงหรือไม่ (GET: /beds/search) =&gt; <strong>Success (เรียกได้)</strong></li>
 <li><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงโดยใช้เลขประจำตัวของผู้ให้บริการเตียง</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บริการว่าสามารถใช้เลขประจำตัวของผู้ให้บริการเตียงในการเรียกข้อมูลได้จริงหรือไม่ (GET: /bedsByUser) =&gt; <strong>Success (เรียกได้)</strong></li>
 <li><strong>ทำการเรียกดูข้อมูลรายละเอียดของสถานที่โดยใช้ ID ของเตียง : </strong>เพื่อทดสอบการเรียกดูข้อมูลรายละเอียดของเตียงโดยใช้ ID ของเตียงนั้น ๆว่าทำได้จริงหรือไม่ (GET: bed/125) =&gt;<strong> Success (เรียกได้)</strong></li>
+</ul>
+</li>
+<li><strong>ทดสอบระบบการจองเตียง และเรียกดูประวัติการจองเตียง</strong>
+<ul style="list-style-type: square;">
+<li><strong>ทำการจองเตียงโดยที่สถานที่ให้บริการนั้น ๆ ไม่มีเตียงเพียงพอ: </strong>เพื่อทดสอบว่าสามารถทำการจองเตียงในขณะที่สถานที่ให้บริการมีจำนวนเตียงไม่เพียงพอได้หรือไม่ (POST: /bedsdealing) =&gt;<strong> Success (ต้องจองไม่ได้)</strong></li>
+<li><strong>ทำการจองเตียงโดยใส่ข้อมูลทุกอย่างให้ถูกต้อง: <span style="font-weight: 400;">เพื่อทดสอบว่าสามารถทำการจองเตียงได้หรือไม่ถ้าได้กรอกข้อมูลทุกอย่างถูกต้องแล้ว (POST: /bedsdealing)&nbsp; =&gt; </span>Success (ต้องจองได้)</strong></li>
+<li style="font-weight: 400;" aria-level="1"><strong>ทำการจองเตียงซำ้ ในสถานที่ให้บริการที่เดียวกัน: </strong><span style="font-weight: 400;">เพื่อทดสอบว่าสามารถจองเตียงในสถานที่ให้บริการเตียงที่ซำ้กันได้หรือไม่ (POST: /bedsdealing)&nbsp; =&gt; </span><strong>Success (ต้องจองไม่ได้)</strong></li>
+<li><strong>ทำการจองเตียงโดยที่ไมสามารถระบุข้อมูลของสถานที่ให้บริการ:</strong> เพื่อทดสอบว่าสามารถทำการจองเตียงได้หรือไม่ถ้าไม่สามารถระบุข้อมูลของสถานที่ให้บริการ (POST: /bedsdealing) =&gt;<strong> Success (ต้องจองไม่ได้)</strong></li>
+<li><strong>ทำการเรียกดูประวัติการจองเตียงของผู้ใช้: </strong>เพื่อทดสอบว่าสามารถเรียกดูข้อมูลประวัติการจองเตียงของผู้ใช้ได้หรือไม่ (GET: /bedsdealingByUser) =&gt;<strong> Success (เรียกได้)</strong></li>
+<li><strong>ทำการเรียกดูประวัติการจองเตียงโดย ID ของผู้ใช้: </strong>เพื่อทดสอบว่าสามารถเรียกดูข้อมูลประวัติการจองเตียงผ่าน ID ของผู้ใช้ได้หรือไม่ (GET: /bedsdealing/customer/51) =&gt;<strong> Success (เรียกได้)</strong></li>
+<li><strong>ทำการทดสอบการเปลี่ยนสถานะของสถานที่ให้บริการผ่าน ID ของสถานที่ให้บริการนั้น ๆ: </strong>เพื่อทดสอบว่าสามารถทำการเปลี่ยนสถานะของสถานที่ให้บริการได้หรือไม่ =&gt;<strong> Success (เปลี่ยนได้)</strong></li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<p><strong>Component test</strong></p>
+<ul style="list-style-type: square;">
+<li>
+<p><strong>Frontend</strong></p>
+<p>ผลการทดสอบ frontend component test จะแบ่งออกเป็น 2 ส่วน เหมือนที่ได้ระบุไว้ใน test stratergies ดังนี้</p>
+<ol>
+<li><span style="font-weight: 400;">การทำ Component test ในส่วนของหน้าค้นหาเตียง</span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;">ช่องค้นหาสถานที่ให้บริการเตียง<br />ผลการทดสอบ : success (มี Element นี้อยู่จริง)<br /></span></li>
+<li><span style="font-weight: 400;">กล่องแสดงข้อมูลสถานที่ให้บริการเตียง<br />ผลการทดสอบ : success (มี Element นี้อยู่จริง)<br /></span></li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/16.PNG?raw=true" alt="" /></span></p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>Backend</strong><br /></span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>ส่วนที่ 1: การทดสอบการเรียกข้อมูลของสถานที่ให้บริการเตียง<br /></strong></span>
+<ul style="list-style-type: circle;">
+<li><span style="font-weight: 400;">สามารถเรียกดูจำนวนเตียงที่เหลือได้ (Success)<strong><br /></strong></span></li>
+<li><span style="font-weight: 400;">สามารถเรียกดูสถานที่ให้บริการผ่าน ID ได้ (Success)</span></li>
+<li><span style="font-weight: 400;">สามารถเรียกดูข้อมูลสถานที่ให้บริการผ่าน User ได้ (Success)</span></li>
+<li><span style="font-weight: 400;">สามารถตอบสนองต่อรายละเอียดของสถานที่ให้บริการได้ (Success)</span></li>
+<li><span style="font-weight: 400;">สามารถทำการค้นหาเตียงได้ (Success)</span></li>
+</ul>
+</li>
+<li><strong>ส่วนที่ 2: ทดสอบระบบการจองเตียง และเรียกดูประวัติการจองเตียง</strong>
+<ul style="list-style-type: circle;">
+<li>สามารถทำการจองเตียงได้ (Success)</li>
+<li>สามารถเรียกดูประวัติการจองผ่าน bed_id ได้ (Success)</li>
+<li><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองของผู้ใช้ (Success)</span></li>
+<li><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองผ่าน user id ได้ (Success)</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองของผู้ใช้ทุกคนได้ (Success)</span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>E2E test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend<br /></strong>ผลการทดสอบของ feature กาค้นหาและจองเตียง ที่ฝั่ง Frontend มีเพียงผลลัพธ์การทดสอบเดียว คือการที่สามารถค้นหาสถานที่ที่ต้องการ และทำการจองได้ หลังจากกรอกวันที่อย่างถูกต้อง: Success (สามารถค้นหา และจองเตียงได้)</li>
+<li><strong>Backend</strong></li>
+</ul>
+<p><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/17.PNG?raw=true" alt="" /></strong></p>
+<p>&nbsp;</p>
+<h1><strong>3.เพิ่มฟีเจอร์ใหม่ : การเพิ่มสถานที่ให้บริการเตียง</strong></h1>
+<p><strong>User Flow</strong></p>
+<p><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/18.PNG?raw=true" alt="" /></strong></p>
+<p><strong><span style="font-weight: 400;">User Flow ของ feature เพิ่มสถานที่ให้บริการเตียง ประกอบด้วยขั้นตอนดังนี้</span></strong></p>
+<ol>
+<li><strong><span style="font-weight: 400;">User ทำการ Login เข้าสู่หน้า Home ของ website</span></strong></li>
+<li><strong><span style="font-weight: 400;">User กดไปที่ปุ่ม ฉันต้องการลงเตียง ที่แถบ Nav bar เพื่อเข้าไปที่หน้า จัดกานสถานที่</span></strong></li>
+<li><strong><span style="font-weight: 400;">User กดไปที่ปุ่ม เพิ่มสถานที่ เพื่อไปที่หน้า เพิ่มสถานที่</span></strong></li>
+<li><strong><span style="font-weight: 400;">User ทำการกรอกจำนวนเตียง และระบุพิกัดที่อยู่</span></strong></li>
+<li><strong><span style="font-weight: 400;">User กดปุ่ม เพิ่มสถานที่เดี๋ยวนี้ และกดยืนยัน</span></strong></li>
+</ol>
+<p>&nbsp;</p>
+<p><strong>UI Flow</strong></p>
+<p><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/19.PNG?raw=true" alt="" width="1136" height="207" /></strong></p>
+<p><span style="font-weight: 400;">UI หลักๆที่เกี่ยวข้องกับ feature นี้ ประกอบด้วย</span></p>
+<ol>
+<li><span style="font-weight: 400;">หน้า bedsmanage (หน้าการจัดการเตียง) ในหน้านี้จะมีการแสดงผลของสถานที่ให้บริการเตียงทั้งหมดที่เปิดให้บริการโดย user ซึ่ง user สามารถเลือกสถานที่ให้บริการเตียงที่ต้องการแก้ไขข้อมูลได้ผ่านทางหน้านี้</span></li>
+<li><span style="font-weight: 400;">หน้าเพิ่มสถานที่ให้บริการเตียง ในหน้านี้จะมีฟอร์มให้ user กรอกข้อมูล เพื่อใช้้ในการเปิดสถานที่ให้บริการเตียงเพิ่ม</span></li>
+</ol>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>Acceptance Test</strong></span></p>
+<p><span style="font-weight: 400;"><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/20.PNG?raw=true" alt="" /></strong></span></p>
+<p><span style="font-weight: 400;"><strong>Technical</strong></span></p>
+<p><span style="font-weight: 400;">ในด้าน technical ของ feature เพิ่มสถานที่ให้บริการเตียง สามารถอธิบายและแบ่งออกเป็นหัวข้อย่อยๆได้ ดังนี้</span></p>
+<p><span style="font-weight: 400;"><strong>Frontend</strong><br />ในส่วน Frontend เราจะมีการกำหนดขั้นตอนการพัฒนาอยู่ทั้งหมด 5 ขั้นตอน พร้อมกำหนดรายละเอียดคร่าวๆ ลงในแต่ละขั้นตอน ดังนี้<br /></span></p>
+<ol>
+<li><span style="font-weight: 400;">ออกแบบ UI เป็นการออกแบบหน้าตา UI ของการทำงานต่างๆ ที่เกี่ยวข้องกับ Feature การเพิ่มสถานที่ให้บริการเตียง โดยแบ่งออกเป็น 2 หน้าจอหลัก</span>
+<ol>
+<li><span style="font-weight: 400;">หน้าจัดการสถานที่</span></li>
+<li><span style="font-weight: 400;">หน้าเพิ่มสถานที่</span></li>
+</ol>
+</li>
+<li><span style="font-weight: 400;">ออกแบบ Business Logic เป็นการออกแบบตัว Frontend ให้ตอบสนองกับตัว Business ที่ต้องการจาก feature ตัวนี้</span></li>
+<li><span style="font-weight: 400;">ทำการเขียนโค้ดเพื่อพัฒนาหน้า UI ต่าง ๆ ขึ้นมา ตามที่ได้ออกแบบไว้ใน 2 ขั้นตอนที่กล่าวไปข้างต้น โดยในส่วนนี้จะใช้ Vue.JS ในการพัฒนาเป็นหลัก โดยที่อาจจะมีการใช้เครื่องมืออื่นๆในการพัฒนาร่วมด้วย ยกตัวอย่างเช่น</span>
+<ul style="list-style-type: circle;">
+<li><span style="font-weight: 400;">HTML</span></li>
+<li><span style="font-weight: 400;">CSS</span></li>
+<li><span style="font-weight: 400;">Bootstrap</span></li>
+</ul>
+</li>
+<li><span style="font-weight: 400;">ทำการ Test หรือก็คือ ทำการทดสอบตัว Frontend ที่พัฒนาจนเสร็จสิ้นแล้วในแต่ละส่วน ว่าสามารถทำงานได้สมบูรณ์ตามที่คาดหวังไว้หรือไม่ ไปจนถึงการทดสอบส่วนของ Frontend ที่เกี่ยวข้องทั้งหมด เพื่อทำการยืนยันความสมบูรณ์ในขั้นสุดท้าย</span></li>
+<li><span style="font-weight: 400;">ทำการ Deploy เป็นขั้นตอนสุดท้ายในขั้นตอนการพัฒนาที่ได้กำหนดไว้ โดยเมื่อทำการทดสอบตัว Frontend จนสมบูรณ์ในแต่ละส่วนแล้ว จะทำการ Deploy Frontend ในส่วนนั้น ๆ โดยใช้ Docker</span></li>
+</ol>
+<p><strong>Backend</strong><br />ในส่วนของ Backend เราจะมีการกำหนดขั้นตอนการพัฒนาอยู่ทั้งหมด 4 ขั้นตอน พร้อมกำหนดรายละเอียดคร่าวๆ ลงในแต่ละขั้นตอน ดังนี้</p>
+<ol>
+<li><span style="font-weight: 400;">ออกแบบ API ที่ใช้ในการเพิ่มสถานที่ให้บริการเตียง</span></li>
+<li><span style="font-weight: 400;">ทำการพัฒนาโดยใช้ Express.js ซึ่งเป็นเฟรมเวิร์คจาก NPM ที่ใช้พัฒนาเว็บแอพพลิเคชั่นหรือเว็บไซต์บน Node.js ที่ทำงานที่ฝั่งของ Backend</span></li>
+<li><span style="font-weight: 400;">ทำการ Test หรือก็คือ ทำการทดสอบตัว Backend ที่พัฒนาจนเสร็จแล้วในแต่ละส่วน ว่าสามารถทำงานได้สมบูรณ์ตามที่คาดหวังไว้หรือไม่ ตามหัวข้อดังนี้</span>
+<ul style="list-style-type: circle;">
+<li><span style="font-weight: 400;">ตรวจสอบการส่งข้อมูลของผู้ใช้จาก Frontend ไปที่ Backend</span></li>
+<li><span style="font-weight: 400;">ตรวจสอบข้อมูลที่ส่งมา ว่าได้รับข้อมูลมูลถูกต้องครบถ้วนหรือไม่</span></li>
+<li><span style="font-weight: 400;">ตรวจสอบการเข้าถึงและการเชื่อมต่อฐานข้อมูล</span></li>
+</ul>
+</li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการ Deploy เป็นขั้นตอนสุดท้ายในขั้นตอนการพัฒนาที่ได้กำหนดไว้โดยเมื่อ ทำการทดสอบตัว Backend จนสมบูรณ์แล้ว จะทำการ Deploy Backend ในส่วนนั้นๆ โดยใช้ Docker</span></li>
+</ol>
+<p><span style="font-weight: 400;"><strong>Database</strong></span></p>
+<p><span style="font-weight: 400;">ในส่วนของ database เราเลือกใช้เป็น MySQL เพื่อง่ายต่อการเข้าถึงข้อมูลที่มีความสัมพันธ์กันได้เป็นอย่างดี โดยเราจะทำการกำหนดข้อมูลที่ต้องการจัดเก็บและออกแบบตารางและความสัมพันธ์บนระบบคลาวด์ AWS Amazon RDS</span></p>
+<p><span style="font-weight: 400;"><strong>List of Task</strong></span></p>
+<p><span style="font-weight: 400;"><strong>Frontend</strong></span></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 57.6419%; text-align: center;">
+<p><strong>Task</strong></p>
+</td>
+<td style="width: 18.1951%; text-align: center;">
+<p><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 24.0175%; text-align: center;">
+<p><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 57.6419%;">
+<p><span style="font-weight: 400;">1.ออกแบบหน้า UI ในส่วนของการเพิ่ม</span><span style="font-weight: 400;">สถานที่ให้บริการเตียง</span></p>
+</td>
+<td style="width: 18.1951%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 24.0175%; text-align: center;">
+<p><span style="font-weight: 400;">นายอคิราภ์ สีแสนยง</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 57.6419%;">
+<p><span style="font-weight: 400;">2.ทำการพัฒนาหน้าการจัดการสถานที่ โดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.1951%; text-align: center;">
+<p><span style="font-weight: 400;">2 ชั่วโมง</span></p>
+</td>
+<td style="width: 24.0175%; text-align: center;">
+<p><span style="font-weight: 400;">นายวิชยุตม์ ทวิชัยยุทธ</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 57.6419%;">
+<p><span style="font-weight: 400;">3.ทำการพัฒนาหน้า</span><span style="font-weight: 400;">เพิ่มสถานที่ให้บริการเตียง</span><span style="font-weight: 400;">โดยใช้ Vue.JS ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.1951%; text-align: center;">
+<p><span style="font-weight: 400;">4 ชั่วโมง</span></p>
+</td>
+<td style="width: 24.0175%; text-align: center;">
+<p><span style="font-weight: 400;">นายพิชญะ สิงห์มีศรี</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Backend</strong></p>
+<table style="border-collapse: collapse; width: 100%; height: 243px;" border="1">
+<tbody>
+<tr style="height: 46px;">
+<td style="width: 57.642%; text-align: center; height: 46px;">
+<p><strong>Task</strong></p>
+</td>
+<td style="width: 18.3405%; text-align: center; height: 46px;">
+<p><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 23.8719%; text-align: center; height: 46px;">
+<p><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr style="height: 69px;">
+<td style="width: 57.642%; height: 69px;">
+<p><span style="font-weight: 400;">1.ออกแบบ backend เพื่อรองรับในส่วนของการเพิ่ม</span><span style="font-weight: 400;">สถานที่ให้บริการเตียง</span></p>
+</td>
+<td style="width: 18.3405%; height: 69px; text-align: center;">
+<p><span style="font-weight: 400;">3 ชัวโมง</span></p>
+</td>
+<td style="width: 23.8719%; height: 69px; text-align: center;">
+<p><span style="font-weight: 400;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</span></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 57.642%; height: 64px;">
+<p><span style="font-weight: 400;">2.พัฒนา Backend เพื่อรองรับการเข้าถึงข้อมูลสถานที่ให้บริการเตียงโดยใช้ Node.js ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.3405%; height: 64px; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 23.8719%; height: 64px; text-align: center;">
+<p><span style="font-weight: 400;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</span></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 57.642%; height: 64px;">
+<p><span style="font-weight: 400;">3.พัฒนา Backend สำหรับการเพิ่มสถานที่ให้บริการเตียง โดยใช้ Node.js ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.3405%; height: 64px; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 23.8719%; height: 64px; text-align: center;">
+<p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Database</strong></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 58.8064%; text-align: center;">
+<p><strong>Task</strong></p>
+</td>
+<td style="width: 17.6129%; text-align: center;">
+<p><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 23.4352%; text-align: center;">
+<p><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 58.8064%;">
+<p><span style="font-weight: 400;">1.ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ</span></p>
+</td>
+<td style="width: 17.6129%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชัวโมง</span></p>
+</td>
+<td style="width: 23.4352%; text-align: center;">
+<p><span style="font-weight: 400;">นายปภัส เงาธัมมะสกุล</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 58.8064%;">
+<p><span style="font-weight: 400;">2.พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ MySQL ในการพัฒนา</span></p>
+</td>
+<td style="width: 17.6129%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 23.4352%; text-align: center;">
+<p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>เงื่อนไขในการผ่าน Acceptance Test</strong></p>
+<p><strong>Frontend</strong></p>
+<p><strong>Task 1 : ออกแบบหน้า UI ในส่วนของการเพิ่มสถานที่ให้บริการเตียง</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">ต้องมีหน้า UI ของ 2 หน้าหลักครบ ได้แก่ หน้าการจัดการสถานที่ และ</span><span style="font-weight: 400;">เพิ่ม</span><span style="font-weight: 400;">สถานที่ให้บริการเตียง</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าการจัดการเตียงที่ออกแบบออกมา จะต้องมีการแสดงผลข้อมูลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการทั้งหมด</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าการจัดการเตียงที่ออกแบบออกมา จะต้องมี Element ปุ่มที่ใช้ในการกด เพิ่มสถานที่ และปุ่มยกเลิก</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าเพิ่มสถานที่ให้บริการเตียง จะต้องมีการช่องกรอกข้อมูลทั้งหมด 5 ช่อง โดยจะสามารถกรอกได้เฉพาะ 2 ช่อง คือ ช่องจำนวนเตียง และช่องพิกัดที่อยู่</span></strong></li>
+<li><strong><span style="font-weight: 400;">ในหน้าเพิ่มสถานที่ให้บริการเตียง จะต้องมีการแสดง แผนทีีที่อยู่ หลังจากระบุพิกัดที่อยู่ที่ถูกต้อง</span></strong></li>
+</ul>
+<p><strong>Task 2 : ทำการพัฒนาหน้าการจัดการเตียง โดยใช้ Vue.JS ในการพัฒนา</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">หน้าการจัดการสถานที่</span><span style="font-weight: 400;">ที่ได้ทำการพัฒนาแล้วนั้นต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าการจัดการสถานที่ที่ได้ทำการพัฒนาแล้วนั้น จะต้องมีปุ่มที่สามารถลิ้งค์ไปที่หน้า เพิ่มสถานที่ให้บริการเตียงได้</span></strong></li>
+</ul>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/21.PNG?raw=true" alt="" /></p>
+<p><strong>Task 3 : </strong><strong>ทำการพัฒนาหน้าเพิ่ม</strong><strong>สถานที่ให้บริการเตียง</strong><strong> โดยใช้ Vue.JS ในการพัฒนา</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">หน้าเพิ่ม</span><span style="font-weight: 400;">สถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้นจะต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าเพิ่มสถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้นจะต้องสามารถกรอกข้อมูล จำนวนเตียง และพิกัดที่อยู่ได้</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าเพิ่มสถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้นจะต้องมีการแสดงผลในรูปแบบแผนที่ หลังจากระบุพิกัดเสร็จ</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าเพิ่มสถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้นจะต้องสามารถกดปุ่มเพื่อยืนยันความถูกต้องของข้อมูล และเพิ่มสถานที่ได้</span></strong></li>
+</ul>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/22.PNG?raw=true" alt="" /></p>
+<p><strong>Backend</strong></p>
+<p><strong>Task 1: ออกแบบ backend เพื่อรองรับในส่วนของการเพิ่มสถานที่ให้บริการเตียง</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">backend ที่ได้ออกแบบมีรูปแบบการทำงานที่รองรับการเรียกใช้งานจากฝั่ง frontend</span></strong></li>
+<li><strong><span style="font-weight: 400;">backend ที่ออกแแบบออกมาต้องมีรูปแบบของ API ที่เข้าใจได้ง่าย เพื่อง่ายแก่การเรียกใช้งาน</span></strong></li>
+<li><strong><span style="font-weight: 400;">Backend ที่ออกแบบมาจะต้องมีการรองรับฟังก์ชันทั้งหมด 2 ฟังก์ชันหลัก ได้แก่ การดึงข้อมูลขอลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการ และการเพิ่มข้อมูลสถานที่บริการเตียงใหม่ที่ user ต้องการเพิ่ม</span></strong></li>
+</ul>
+<p><strong>Task 2: พัฒนา Backend เพื่อรองรับการเข้าถึงข้อมูลสถานที่ให้บริการเตียงโดยใช้ Node.js ในการพัฒนา</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">สามารถเข้าถึงข้อมูลของสถานที่ให้บริการเตียงใน database ที่ user เป็นผู้ให้บริการได้</span></strong></li>
+<li><strong><span style="font-weight: 400;">สามารถส่งข้อมูลสถานที่ให้บริการเตียงดังกล่าว กลับไปยังฝั่งของ frontend ได้อย่างถูกต้อง</span></strong></li>
+</ul>
+<p><strong>Task 3: พัฒนา Backend สำหรับการเพิ่มสถานที่ให้บริการเตียง โดยใช้ Node.js ในการพัฒนา</strong></p>
+<ul>
+<li>สามารถเพิ่มข้อมูลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการลงใน database ได้<strong><br /></strong></li>
+<li>สามารถ check ของสถานที่ให้บริการเตียงที่จะเพิ่มว่ามีความถูกต้องหรือไม่ ก่อนทำการเพิ่มข้อมูลเข้าไปยัง database ได้</li>
+</ul>
+<p><strong>Database</strong></p>
+<p><strong>Task 1: ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">Database ที่ออกแบบจะต้องเป็นในรูปแบบของ MySQL</span></strong></li>
+<li><strong><span style="font-weight: 400;">Database ที่ออกแบบจะต้องมีการเก็บข้อมูลทั้งหมด 2 ส่วน ได้แก่ ข้อมูลสถานที่ให้บริการเตียง user ที่เป็นเจ้าของสถานที่ และจำนวนเตียงที่ให้บริการ</span></strong></li>
+</ul>
+<p><strong>Task 2: พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ MySQL ในการพัฒนา</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">Database ที่พัฒนาขึ้นมาสามารถจัดเก็บข้อมูลที่จำเป็นทั้งหมดได้ ตามที่ออกแบบไว้</span></strong></li>
+<li><strong><span style="font-weight: 400;">Database ที่พัฒนาขึ้นมาจะต้องมีการใช้ชนิดข้อมูล (Data Type) ที่เหมาะสมกับข้อมูลนั้น</span></strong></li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Test Stratergies</strong></p>
+<p><strong><span style="font-weight: 400;">ในการทดสอบระบบเพิ่ม</span><span style="font-weight: 400;">สถานที่ให้บริการเตียง</span><span style="font-weight: 400;"> จะมีการแบ่งรูปแบบของการทดสอบออกเป็น 3 ส่วน ดังนี้</span></strong></p>
+<p><strong>Unit Test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend<br /></strong>เป็นการทดสอบตัว feature เพิ่มสถานที่ให้บริการเตียง ของระบบ โดยจะทำการทดสอบในส่วนของ พิกัดที่อยู่ ซึ่งมีขั้นตอนดังนี้
+<ol>
+<li>ทดสอบการเปลี่ยนค่าจาก องศา(Degree) ไปเป็น เรเดียน
+<ol>
+<li>ทดสอบค่าองศาที่ 0</li>
+<li>ทดสอบค่าองศาที่ 90</li>
+<li>ทดสอบค่าองศาที่ 180</li>
+<li>ทดสอบค่าองศาที่ 360</li>
+</ol>
+</li>
+<li>ทดสอบการแปลงค่า Latitude และLongtitude เพื่อหาระยะทางในกิโล
+<ol>
+<li>ทดสอบค่า Latitude1 = 0 , Longtitude1 = 0, Latitude2 = 0 ,Longtitude2 = 0</li>
+<li><span style="font-weight: 400;">ทดสอบค่า Latitude1 = 0 , Longtitude1 = 0, Latitude2 = 0 ,Longtitude2 = 90</span></li>
+<li><span style="font-weight: 400;">ทดสอบค่า Latitude1 = 0 , Longtitude1 = 0, Latitude2 = 0 ,Longtitude2 = 180<br /></span></li>
+<li><span style="font-weight: 400;">ทดสอบค่า Latitude1 = 0 , Longtitude1 = 0, Latitude2 = 0 ,Longtitude2 = 360<br /></span></li>
+</ol>
+</li>
+</ol>
+</li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br />เป็นการทดสอบส่วนย่อยของระบบ โดยจะเน้นไปที่การทดสอบ Request ที่เข้ามา โดยที่เป็นส่วนสำคัญของระบบการเพิ่มสถานที่ให้บริการเตียง โดยมี test case คือ</span>
+<ul style="list-style-type: square;">
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">สามารสร้างสถานที่ให้บริการเตียงเพิ่มขึ้นใหม่ได้หรือไม่&nbsp; (POST: /beds)</span></li>
+</ul>
+</li>
+</ul>
