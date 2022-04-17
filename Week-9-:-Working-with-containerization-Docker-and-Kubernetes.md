@@ -23,6 +23,31 @@
 <li><strong><span style="font-weight: 400;">frontend : </span><span style="font-weight: 400;"><a href="http://128.199.188.21:8080/job/team-1-frontend/">http://128.199.188.21:8080/job/team-1-frontend/</a></span></strong></li>
 <li><strong><span style="font-weight: 400;">backend : <a href="http://128.199.188.21:8080/job/team-1-backend/">http://128.199.188.21:8080/job/team-1-backend/</a></span></strong></li>
 </ul>
+<p><strong>Update Pipeline : Auto Deploy and Build in target server</strong></p>
+<p>มีการเพิ่มขั้นตอน deploy ลงไปใน Jenkins Pipeline ทั้งในส่วนของ Frontend และ Backend ซึ่งเป็นการ deploy ไปยังเครื่อง server เป้าหมาย โดยมีกระบวนการทำงานของขั้นตอนนี้ ดังนี้</p>
+<p><strong>Frontend</strong></p>
+<ol>
+<li aria-level="1"><span style="font-weight: 400;">ทำการกำหนด environment variable เพื่อใช้ในการเชื่อมต่อไปยังเครื่อง target server และทำการเชื่อมต่อกับเครื่อง target server</span></li>
+<li aria-level="1"><span style="font-weight: 400;">ทำการ clone git ลงเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li aria-level="1"><span style="font-weight: 400;">ทำการ build เลข version โดยใช้ build number ของ jenkins มาช่วยในการกำหนดเลข version</span></li>
+<li aria-level="1"><span style="font-weight: 400;">ทำการสร้างไฟล์เพื่อใช้ในการเก็บเลข version ที่ build ขึ้นมา ก่อนจะส่งไฟล์ไปยังเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li aria-level="1"><span style="font-weight: 400;">ทำการ build Docker Image บนเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li aria-level="1"><span style="font-weight: 400;">ทำการ Run Container บนเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li aria-level="1"><span style="font-weight: 400;">ทำการ clear file ที่ clone จาก git ออกจากเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+</ol>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/34.png?raw=true" alt="" /></p>
+<p><strong>Backend</strong></p>
+<ol>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการกำหนด environment variable เพื่อใช้ในการเชื่อมต่อไปยังเครื่อง target server และทำการเชื่อมต่อกับเครื่อง target server</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการ clone git ลงเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">สร้าง file .env ผ่าน jenkins credential เพื่อใช้เก็บข้อมูลที่ secret</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการ build เลข version โดยใช้ build number ของ jenkins มาช่วยในการกำหนดเลข version</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการสร้างไฟล์เพื่อใช้ในการเก็บเลข version ที่ build ขึ้นมา ก่อนจะส่งไฟล์ไปยังเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการ build Docker Image บนเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการ Run Container บนเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">ทำการ clear file ที่ clone จาก git ออกจากเครื่อง target server ที่เชื่อมต่ออยู่</span></li>
+</ol>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/35.png?raw=true" alt="" /></p>
 <h2><strong>deploy ไปยังเครื่อง server ที่กำหนดให้</strong></h2>
 <ul>
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Frontend : </span><a href="http://159.65.12.177:6480/"><span style="font-weight: 400;">http://159.65.12.177:6480</span></a></li>
