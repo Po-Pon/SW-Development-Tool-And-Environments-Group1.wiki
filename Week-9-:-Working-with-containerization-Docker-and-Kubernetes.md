@@ -1306,3 +1306,321 @@
 </td>
 </tr>
 <tr style="height: 64px;">
+<td style="width: 61.4265%; height: 64px;">
+<p><span style="font-weight: 400;">2.พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ MySQL ในการพัฒนา</span></p>
+</td>
+<td style="width: 17.0306%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 21.3974%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong>เงื่อนไขในการผ่าน Acceptance Test</strong></p>
+<p><strong>Frontend</strong></p>
+<p><strong>Task 1 : ออกแบบหน้า UI ในส่วนของการเพิ่ม - ลดจำนวนเตียง</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">ต้องมีหน้า UI ของ 2 หน้าหลักครบ ได้แก่ หน้าการจัดการเตียง และหน้าแก้ไขข้อมูลสถานที่ให้บริการเตียง</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าการจัดการเตียงที่ออกแบบออกมา จะต้องมีการแสดงผลข้อมูลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการทั้งหมด</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าการจัดการเตียงที่ออกแบบออกมา จะต้องมี Element ปุ่มที่ใช้ในการกดเลือกสถานที่ให้บริการเตียงที่ต้องการแก้ไขข้อมูล</span></strong></li>
+<li><strong><span style="font-weight: 400;">หน้าแก้ไขข้อมูลสถานที่ให้บริการเตียง จะต้องมีการแสดงผลจำนวนเตียงที่ให้บริการ ของสถานที่ให้บริการเตียงที่เลือกมา และสามารถพิมพ์ค่าเพื่อแก้ไขจำนวนเตียงได้</span></strong></li>
+</ul>
+<p><strong>Task 2 : ทำการพัฒนาหน้าการจัดการเตียง โดยใช้ Vue.JS ในการพัฒนา</strong></p>
+<ul>
+<li>หน้าการจัดการเตียงที่ได้ทำการพัฒนาแล้วนั้นต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</li>
+<li><span style="font-weight: 400;">หน้าการจัดการเตียงที่ได้ทำการพัฒนาแล้วนั้น ต้องสามารถกดปุ่มเพื่อเลือกสถานที่ให้บริการเตียงที่จะทำการแก้ไขข้อมูลได้</span></li>
+</ul>
+<p><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/28.PNG?raw=true" alt="" /></span></p>
+<p><strong>Task 3 : ทำการพัฒนาหน้าแก้ไขข้อมูลสถานที่ให้บริการเตียง โดยใช้ Vue.JS ในการพัฒนา</strong></p>
+<ul>
+<li>หน้าแก้ไขข้อมูลสถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้นต้องมีรูปแบบ UI ตามที่ได้ออกแบบไว้ครบถ้วน</li>
+<li>หน้าแก้ไขข้อมูลสถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้น ต้องสามารถพิมพ์ค่าเพื่อเพิ่ม - ลดจำนวนเตียงที่ให้บริการได้</li>
+<li>หน้าแก้ไขข้อมูลสถานที่ให้บริการเตียงที่ได้ทำการพัฒนาแล้วนั้น ต้องสามารถกดปุ่มเพื่อยืนยันการแก้ไขข้อมูลสถานที่ให้บริการเตียงนั้นๆได้</li>
+</ul>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/29.PNG?raw=true" alt="" /></p>
+<p>&nbsp;</p>
+<p><strong>Backend</strong></p>
+<p><strong>Task 1: ออกแบบ backend เพื่อรองรับในส่วนของการเพิ่ม - ลดจำนวนเตียง</strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">Backend ที่ได้ออกแบบมีรูปแบบการทำงานที่รองรับการเรียกใช้งานจากฝั่ง frontend</span></strong></li>
+<li><strong><span style="font-weight: 400;">Backend ที่ออกแแบบออกมาต้องมีรูปแบบของ API ที่เข้าใจได้ง่าย เพื่อง่ายแก่การเรียกใช้งาน<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">Backend ที่ออกแบบมาจะต้องมีการรองรับฟังก์ชันทั้งหมด 2 ฟังก์ชันหลัก ได้แก่ การเข้าถึงข้อมูลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการ และการจัดเก็บและแก้ไขข้อมูลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการ</span></strong></li>
+</ul>
+<p><strong>Task 2: พัฒนา Backend เพื่อรองรับการเข้าถึงข้อมูลสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการ โดยใช้ Node.js ในการพัฒนา</strong></p>
+<ul>
+<li>สามารถเข้าถึงข้อมูลของสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการใน database ได้<strong><br /></strong></li>
+<li>สามารถส่งข้อมูลสถานที่ให้บริการเตียงกลับไปยังฝั่งของ frontend ได้อย่างถูกต้อง</li>
+</ul>
+<p><strong>Task 3: พัฒนา Backend สำหรับแก้ไขข้อมูสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการ โดยใช้ Node.js ในการพัฒนา</strong></p>
+<ul>
+<li>สามารถเข้าถึงและแก้ไขข้อมูลใน Database ของสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการได้</li>
+<li><span style="font-weight: 400;">สามารถนำข้อมูลการจองเตียงของ User จัดเก็บลง database ที่ใช้จัดเก็บข้อมูลของสถานที่ให้บริการเตียงที่ user เป็นผู้ให้บริการได้</span></li>
+</ul>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>Database</strong></span></p>
+<p><span style="font-weight: 400;"><strong>Task 1: ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ</strong></span></p>
+<ul>
+<li><span style="font-weight: 400;">Database ที่ออกแบบจะต้องเป็นในรูปแบบของ MySQL</span></li>
+<li><span style="font-weight: 400;">Database ที่ออกแบบจะต้องมีการเก็บข้อมูลทั้งหมด 2 ส่วน ได้แก่ ข้อมูลสถานที่ให้บริการเตียง user ที่เป็นเจ้าของสถานที่ และจำนวนเตียงที่ให้บริการ</span></li>
+</ul>
+<p><strong>Task 2: พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ MySQL ในการพัฒนา</strong></p>
+<ul>
+<li>Database ที่พัฒนาขึ้นมาสามารถจัดเก็บข้อมูลที่จำเป็นทั้งหมดได้ ตามที่ออกแบบไว้</li>
+<li>Database ที่พัฒนาขึ้นมาจะต้องมีการใช้ชนิดข้อมูล (Data Type) ที่เหมาะสมกับข้อมูลนั้น</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Test Stratergies</strong></p>
+<p>ในการทดสอบระบบเพิ่ม - ลดจำนวนเตียงที่ให้บริการ จะมีการแบ่งรูปแบบของการทดสอบออกเป็น 3 ส่วน ดังนี้</p>
+<p><strong>Unit Test</strong></p>
+<ul style="list-style-type: square;">
+<li>
+<p><strong>Frontend</strong></p>
+<p>ไม่มีการทำงานที่เป็นฟังก์ชันย่อยๆในส่วนนี้ จึงไม่มีในส่วนของ unit testing</p>
+</li>
+<li><strong>Backend</strong><br />เป็นการทดสอบส่วนย่อยของระบบ โดยจะเน้นไปที่การทดสอบ Request ที่เข้ามา โดยที่เป็นส่วนสำคัญของระบบการเพิ่ม - ลดจำนวนเตียง โดยมี test case คือ สามารถทำการแก้ไข เพิ่ม - ลดจำนวนเตียงได้ (PUT: /bed/amount/125)</li>
+</ul>
+<p><strong>Component Test</strong></p>
+<ul style="list-style-type: square;">
+<li>
+<p><strong>Frontend</strong></p>
+<p>เป็นการทดสอบว่าในแต่ละหน้าที่เกี่ยวข้องกับ feature ผู้ให้บริการเตียงเพิ่ม/ลดจำนวนเตียงที่ให้บริการได้นั้น มีส่วนประกอบ หรือ component ที่ควรจะอยู่ในหน้านั้น ๆ ครบถ้วนหรือไม่ โดยจะเน้นเฉพาะส่วนของ Frontend ที่เกี่ยวข้อง การทดสอบในส่วน Component test จะสามารถแบ่งออกได้เป็น 2 ส่วน ดังนี้</p>
+<ol>
+<li><strong>การทำ Component test ในส่วนของหน้าการจัดการเตียง</strong> เป็นการทดสอบเพื่อดูว่าหน้าการจัดการเตียง มีส่วนประกอบต่างๆครบถ้วนหรือไม่ โดยในหน้าการจัดการเตียง จะมีส่วนประกอบที่ต้องมีอยู่ทั้งหมด 2 ส่วนประกอบ ได้แก่
+<ul style="list-style-type: square;">
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">กล่องแสดงรายละเอียดของสถานที่ให้บริการเตียง</span></li>
+<li><span style="font-weight: 400;">ปุ่มสำหรับกดเพื่อเลือกสถานที่ให้บริการเตียงที่ต้องการแก้ไขข้อมูล</span></li>
+</ul>
+</li>
+</ol>
+</li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br />การทดสอบ component test ของ feature การเพิ่มเพิ่ม - ลดจำนวนเตียง ของฝั่ง Backend มี test case คือ<br /></span>
+<ol>
+<li><span style="font-weight: 400;">การทดสอบการ Update เพิ่ม - ลดจำนวนเตียงของสถานที่ได้ <br /></span></li>
+</ol>
+</li>
+</ul>
+<p><span style="font-weight: 400;"><strong>E2E Test</strong><br /></span></p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>Frontend<br /></strong>เป็นการทดสอบตัว feature ระบบเพิ่ม - ลดจำนวนเตียง ตั้งแต่เริ่มต้น จนจบ ซึ่งจะเริ่มตั้งแต่หน้า Login เข้าสู่ระบบ =&gt; หน้า main =&gt;หน้าจัดการสถานที่ =&gt; หน้าแก้ไขสถานที่ จำนวนเตียง โดยมีจุดประสงค์เพื่อทดลองว่า feature นี้ สามารถใช้งานได้จริง โดยเริ่มจาก<strong><br /></strong></span>
+<ol>
+<li><span style="font-weight: 400;">การกรอกข้อมูล email และ รหัสผ่านให้ถูกต้อง เพื่อลงชื่อเข้าใช้งานที่หน้า login</span></li>
+<li><span style="font-weight: 400;">กดปุ่ม ฉันต้องการลงเตียง ที่แถบ Nav bar เพื่อไปที่หน้า จัดการสถานที่</span></li>
+<li><span style="font-weight: 400;">กดปุ่ม แก้ไข ที่ช่องของสถานที่ ที่ต้องการแก้ไข เพื่อไปที่หน้า แก้ไขสถานที่ จำนวนเตียง</span></li>
+<li><span style="font-weight: 400;">กรอกเลขจำนวนเตียงให้ถูกต้อง</span></li>
+<li><span style="font-weight: 400;">กดปุ่มบันทึก</span></li>
+</ol>
+</li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br />เป็นการทดสอบการเรียก API ทั้งหมดที่เกี่ยวข้องกับ feature การเพิ่ม - ลด จำนวนเตียง ตั้งแต่การ Signin จนถึง การแก้ไขจำนวนเตียง ดังนี้</span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;">POST: user/signin</span></li>
+<li><span style="font-weight: 400;">PUT: /bed/amount/51</span></li>
+</ul>
+</li>
+</ul>
+<p><strong>Test Result</strong></p>
+<p><strong>Unit test</strong></p>
+<ul style="list-style-type: square;">
+<li>
+<p><strong>Frontend</strong></p>
+<p>ไม่มีการทำงานที่เป็นฟังก์ชันย่อยๆในส่วนนี้ จึงไม่มีในส่วนของ unit testing</p>
+</li>
+<li><strong>Backend</strong><br />เป็นการทดสอบส่วนย่อยของระบบ โดยจะเน้นไปที่การทดสอบ Request ที่เข้ามา โดยที่เป็นส่วนสำคัญของระบบการเพิ่ม - ลดจำนวนเตียง โดยมี test case คือ สามารถทำการแก้ไข เพิ่ม - ลดจำนวนเตียงได้ (PUT: /bed/amount/125) =&gt; (Success)</li>
+</ul>
+<p><strong>Component test</strong></p>
+<ul style="list-style-type: square;">
+<li>
+<p><strong>Frontend</strong></p>
+<p>ผลการทดสอบ frontend component test จะแบ่งออกเป็น 2 ส่วน เหมือนที่ได้ระบุไว้ใน test stratergies ดังนี้</p>
+<ol>
+<li>การทำ Component test ในส่วนของหน้าการจัดการเตียง
+<ul style="list-style-type: square;">
+<li>กล่องแสดงรายละเอียดของสถานที่ให้บริการเตียง<br />ผลการทดสอบ : success (มี Element นี้อยู่จริง)</li>
+<li>ปุ่มสำหรับกดเพื่อเลือกสถานที่ให้บริการเตียงที่ต้องการแก้ไขข้อมูล<br />ผลการทดสอบ : success (มี Element นี้อยู่จริง)</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/30.PNG?raw=true" alt="" /></p>
+<ul style="list-style-type: square;">
+<li><strong>Backend</strong><br />การทดสอบ component test ของ feature การเพิ่มเพิ่ม - ลดจำนวนเตียง ของฝั่ง Backend มี test case คือ
+<ul style="list-style-type: square;">
+<li>การทดสอบการ Update เพิ่ม - ลดจำนวนเตียงของสถานที่ได้ (Success)</li>
+</ul>
+</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>E2E test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend<br /></strong>ผลการทดสอบของ feature การแก้ไขสถานที่ให้บริการเตียง ที่ฝั่ง Frontend มีเพียงผลลัพธ์การทดสอบเดียว คือ การแก้ไขสถานที่จองเตียง หลังจากกรอกข้อมูลที่ต้องการแก้ไขอย่างถูกต้อง: Success (สามารถแก้ไขข้อมูลสถานที่จองเตียงได้)</li>
+<li><strong>Backend</strong></li>
+</ul>
+<p><strong><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/31.PNG?raw=true" alt="" /></strong></p>
+<h1><strong>สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้</strong></h1>
+<p><strong>Frontend</strong></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">Date</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">Build</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">Build success</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">Build failure</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/11</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/12</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/13</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/14</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/15</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/16</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 22.7075%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/17</span></p>
+</td>
+<td style="width: 25.6186%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.0553%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Backend</strong></p>
+<table style="border-collapse: collapse; width: 100%;" border="1">
+<tbody>
+<tr>
+<td style="width: 23.1441%; text-align: center;">
+<p><span style="font-weight: 400;">Date</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">Build</span></p>
+</td>
+<td style="width: 26.7832%; text-align: center;">
+<p><span style="font-weight: 400;">Build success</span></p>
+</td>
+<td style="width: 24.4541%; text-align: center;">
+<p><span style="font-weight: 400;">Build failure</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 23.1441%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/11</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.7832%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 24.4541%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 23.1441%; text-align: center;">
+<p><span style="font-weight: 400;">2022/04/12</span></p>
+</td>
+<td style="width: 25.4731%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 26.7832%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+<td style="width: 24.4541%; text-align: center;">
+<p><span style="font-weight: 400;">0</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 23.1441%; text-align: center;">
