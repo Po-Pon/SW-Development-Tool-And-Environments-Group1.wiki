@@ -1613,13 +1613,13 @@
 <p><span style="font-weight: 400;">2022/04/17</span></p>
 </td>
 <td style="width: 25.6186%; text-align: center;">
-<p><span style="font-weight: 400;">0</span></p>
+<p><span style="font-weight: 400;">5</span></p>
 </td>
 <td style="width: 26.0553%; text-align: center;">
-<p><span style="font-weight: 400;">0</span></p>
+<p><span style="font-weight: 400;">4</span></p>
 </td>
 <td style="width: 25.4731%; text-align: center;">
-<p><span style="font-weight: 400;">0</span></p>
+<p><span style="font-weight: 400;">1</span></p>
 </td>
 </tr>
 </tbody>
@@ -1730,13 +1730,13 @@
 <p><span style="font-weight: 400;">2022/04/17</span></p>
 </td>
 <td style="width: 25.4731%; text-align: center;">
-<p><span style="font-weight: 400;">0</span></p>
+<p><span style="font-weight: 400;">5</span></p>
 </td>
 <td style="width: 26.7832%; text-align: center;">
-<p><span style="font-weight: 400;">0</span></p>
+<p><span style="font-weight: 400;">3</span></p>
 </td>
 <td style="width: 24.4541%; text-align: center;">
-<p><span style="font-weight: 400;">0</span></p>
+<p><span style="font-weight: 400;">2</span></p>
 </td>
 </tr>
 </tbody>
