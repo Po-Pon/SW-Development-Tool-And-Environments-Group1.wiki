@@ -1845,7 +1845,7 @@
 <p><span style="font-weight: 400;">นายปภัส&nbsp; เงาธัมมะสกุล</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">2.68%</span></p>
+<p><span style="font-weight: 400;">2.68% (2,357)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">12%</span></p>
@@ -1859,7 +1859,7 @@
 <p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">4.15%</span></p>
+<p><span style="font-weight: 400;">4.15% (3,644)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">7%</span></p>
@@ -1873,7 +1873,7 @@
 <p><span style="font-weight: 400;">นายพลัฏฐ์&nbsp; วงศ์สิทธิพรรุ่ง</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">18.09%</span></p>
+<p><span style="font-weight: 400;">18.09% (15,891)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">12%</span></p>
@@ -1887,7 +1887,7 @@
 <p><span style="font-weight: 400;">นายพิชญะ&nbsp; สิงห์มีศรี</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">1.73%</span></p>
+<p><span style="font-weight: 400;">1.73% (1,523)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">8%</span></p>
@@ -1901,7 +1901,7 @@
 <p><span style="font-weight: 400;">นายวิชยุตม์&nbsp; ทวิชัยยุทธ</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">2.04%</span></p>
+<p><span style="font-weight: 400;">2.04% (1,795)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">14%</span></p>
@@ -1915,7 +1915,7 @@
 <p><span style="font-weight: 400;">นายอคิราภ์&nbsp; สีแสนยง</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">71.30%</span></p>
+<p><span style="font-weight: 400;">71.30% (62,665)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">41%</span></p>
@@ -1948,7 +1948,7 @@
 <p><span style="font-weight: 400;">นายปภัส&nbsp; เงาธัมมะสกุล</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">4.37%</span></p>
+<p><span style="font-weight: 400;">4.37% (2,357 => 4815) +</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">14.77%</span></p>
@@ -1962,7 +1962,7 @@
 <p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">4.88%</span></p>
+<p><span style="font-weight: 400;">4.88% (3,644 => 5,380) +</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">9.66%</span></p>
@@ -1976,7 +1976,7 @@
 <p><span style="font-weight: 400;">นายพลัฏฐ์&nbsp; วงศ์สิทธิพรรุ่ง</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">14.40%</span></p>
+<p><span style="font-weight: 400;">14.40% (15,891)</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">9.66%</span></p>
@@ -1990,7 +1990,7 @@
 <p><span style="font-weight: 400;">นายพิชญะ&nbsp; สิงห์มีศรี</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">9.84%</span></p>
+<p><span style="font-weight: 400;">9.84% (1,523 => 10,861) +</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">7.95%</span></p>
@@ -2004,7 +2004,7 @@
 <p><span style="font-weight: 400;">นายวิชยุตม์&nbsp; ทวิชัยยุทธ</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">9.72%</span></p>
+<p><span style="font-weight: 400;">9.72% (1,795 => 10,728) +</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">17.05%</span></p>
@@ -2018,7 +2018,7 @@
 <p><span style="font-weight: 400;">นายอคิราภ์&nbsp; สีแสนยง</span></p>
 </td>
 <td style="width: 24.5997%; text-align: center;">
-<p><span style="font-weight: 400;">56.79%</span></p>
+<p><span style="font-weight: 400;">56.79% (62,665 => 63,544) +</span></p>
 </td>
 <td style="width: 27.802%; text-align: center;">
 <p><span style="font-weight: 400;">40.91%</span></p>
