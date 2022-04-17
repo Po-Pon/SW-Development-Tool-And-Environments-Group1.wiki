@@ -437,3 +437,260 @@
 <td style="width: 59.0976%; text-align: center;">
 <p><strong>Task</strong></p>
 </td>
+<td style="width: 16.4483%; text-align: center;">
+<p><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 24.3086%; text-align: center;">
+<p><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 59.0976%;">
+<p><span style="font-weight: 400;">1. ออกแบบ Backend เพื่อรองรับในส่วนของการค้นหาและจองเตียง</span></p>
+</td>
+<td style="width: 16.4483%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 24.3086%; text-align: center;">
+<p><span style="font-weight: 400;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 59.0976%;">
+<p><span style="font-weight: 400;">2. พัฒนา Backend เพื่อรองรับการเข้าถึงข้อมูลสถานที่ให้บริการเตียงโดยใช้ Node.js ในการพัฒนา</span></p>
+</td>
+<td style="width: 16.4483%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 24.3086%; text-align: center;">
+<p><span style="font-weight: 400;">นายพลัฏฐ์ วงศ์สิทธิพรรุ่ง</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 59.0976%;">
+<p><span style="font-weight: 400;">3. พัฒนา Backend สำหรับจัดเก็บข้อมูลการจองเตียง เพื่อรองรับการจองเตียงของ User โดยใช้ Node.js ในการพัฒนา</span></p>
+</td>
+<td style="width: 16.4483%; text-align: center;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 24.3086%; text-align: center;">
+<p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong>Database</strong></p>
+<table style="border-collapse: collapse; width: 100%; height: 174px;" border="1">
+<tbody>
+<tr style="height: 46px;">
+<td style="width: 58.8064%; text-align: center; height: 46px;">
+<p><strong>Task</strong></p>
+</td>
+<td style="width: 18.0495%; text-align: center; height: 46px;">
+<p><strong>เวลาที่กำหนด</strong></p>
+</td>
+<td style="width: 22.9985%; text-align: center; height: 46px;">
+<p><strong>ผู้รับผิดชอบ</strong></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 58.8064%; height: 64px;">
+<p><span style="font-weight: 400;">1. ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ</span></p>
+</td>
+<td style="width: 18.0495%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 22.9985%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายปภัส เงาธัมมะสกุล</span></p>
+</td>
+</tr>
+<tr style="height: 64px;">
+<td style="width: 58.8064%; height: 64px;">
+<p><span style="font-weight: 400;">2. พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ MySQL ในการพัฒนา</span></p>
+</td>
+<td style="width: 18.0495%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">3 ชั่วโมง</span></p>
+</td>
+<td style="width: 22.9985%; text-align: center; height: 64px;">
+<p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong>เงื่อนไขในการผ่าน Acceptance Test</strong></p>
+<p><strong>Frontend</strong></p>
+<p><strong>task 1: <span style="font-weight: 400;">ออกแบบหน้า UI ในส่วนของการค้นหาและจองเตียง</span></strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">ต้องมีหน้า UI ทั้ง 2 หน้าครบได้แก่ หน้าค้นหาเตียง และ หน้าจองเตียง<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">ในส่วนหน้า UI ของหน้าค้นหาเตียง ต้องมีการแสดงผล UI Elements ต่างๆที่ช่วยให้ User สามารถ Interact ในการเข้าถึงฟังก์ชั่นการค้นหาเตียงที่ User ต้องการ</span></strong></li>
+<li><strong><span style="font-weight: 400;">ในส่วนหน้า UI ของหน้าจองเตียง ต้องมีการแสดงผล UI Components ที่แสดงรายละเอียดของเตียงที่ User ต้องการจองครบถ้วน และมี UI Components ที่เป็นช่อง Input ที่ User สามารถเลือกวันที่ต้องการจองได้</span></strong></li>
+</ul>
+<p><strong><span style="font-weight: 400;"><strong>task 2:</strong> ทำการพัฒนาหน้าค้นหาเตียงโดยใช้ Vue.JS ในการพัฒนา</span></strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">feature ค้นหาเตียงต้องที่ได้พัฒนาแล้วนั้น ต้องมีหน้า UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></strong></li>
+<li><strong><span style="font-weight: 400;">ต้องสามารถใช้งานฟังก์ชั่นการค้นหาเตียงที่ user ต้องการได้อย่างถูกต้อง</span></strong></li>
+<li><strong><span style="font-weight: 400;">ต้องมีการแสดงผลลัพธ์ของการค้นหาเตียงที่ user ต้องการได้อย่างถูกต้อง</span></strong></li>
+</ul>
+<p><strong><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/13.PNG?raw=true" alt="" /></span></strong></p>
+<p><strong><span style="font-weight: 400;"><strong>task 3:</strong> ทำการพัฒนาหน้าการจองเตียงโดยใช้ Vue.JS ในการพัฒนา</span></strong></p>
+<ul>
+<li><strong><span style="font-weight: 400;">feature การจองเตียงที่ได้พัฒนาแล้วนั้นต้องมีหน้า UI ตามที่ได้ออกแบบไว้ครบถ้วน</span></strong></li>
+<li><strong><span style="font-weight: 400;">ต้องมีการแสดงผลรายละเอียดของเตียงที่ user ต้องการจองได้ครบถ้วน<br /></span></strong></li>
+<li><strong><span style="font-weight: 400;">ต้องมีการ validate ช่อง Input วันที่ ที่ user ต้องการจอง</span></strong></li>
+</ul>
+<p>&nbsp;</p>
+<p><strong><span style="font-weight: 400;"><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/14.PNG?raw=true" alt="" /></span></strong></p>
+<p><strong>Backend</strong></p>
+<p><strong>task 1:</strong> ออกแบบ Backend เพื่อรองรับในส่วนของการค้นหาและจองเตียง<strong><br /></strong></p>
+<ul>
+<li>Backend ที่ได้ออกแบบมีรูปแบบการทำงานที่รองรับการเรียกใช้จากฝั่ง Frontend</li>
+<li>Backend ที่ได้ออกแบบแล้วต้องมีรูปแบบของ API ที่เข้าใจง่ายไม่ซับซ้อนเพื่อง่ายต่อการเรียกใช้งาน</li>
+<li>Backend ที่ได้ออกแบบแล้วต้องมีการรองรับฟังก์ชั่นการค้นหาและจองเตียงทั้งหมด</li>
+</ul>
+<p><strong>task 2:</strong> พัฒนา Backend เพื่อรองรับการเข้าถึงข้อมูลสถานที่ให้บริการเตียงโดยใช้ Node.js ในการพัฒนา</p>
+<ul>
+<li><span style="font-weight: 400;">สามารถเข้าถึงข้อมูลสถานที่ให้บริการเตียงในฐานข้อมูลได้</span></li>
+<li><span style="font-weight: 400;">สามารถส่งข้อมูลสถานที่บริการเตียงที่ผู้ใช้ทำการค้นไปแสดงที่ฝั่ง Frontend ได้อย่างถูกต้อง</span></li>
+</ul>
+<p><span style="font-weight: 400;"><strong>task 3:</strong> พัฒนา Backend สำหรับจัดเก็บข้อมูลการจองเตียง เพื่อรองรับการจองเตียงของ User โดยใช้ Node.js ใน</span></p>
+<ul>
+<li><span style="font-weight: 400;">สามารถเข้าถึงและแก้ไขข้อมูลในฐานข้อมูลของการจองเตียงได้</span></li>
+<li><span style="font-weight: 400;">สามารถนำข้อมูลการจองเตียงของผู้ใช้จัดเก็บลงฐานข้อมูลได้ ที่ใช้จัดเก็บข้อมูลการจองเตียงได้อย่างถูกต้อง</span></li>
+</ul>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;"><strong>Database</strong></span></p>
+<p><span style="font-weight: 400;"><strong>task 1: </strong>ออกแบบ Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้บริการ และจำนวนเตียงที่ให้บริการ</span></p>
+<ul>
+<li><span style="font-weight: 400;">ฐานข้อมูลที่ได้ทำการออกแบบต้องเป็นรูปแบบของ SQL</span></li>
+<li><span style="font-weight: 400;">ฐานข้อมูลที่ได้ทำการออกแบบต้องมีการเก็บข้อมูลแยกกันเป็น 2 ตาราง ได้แก่ ข้อมูลสถานที่ให้บริการเตียง (beds) และ ข้อมูลการจองเตียงของผู้ใช้ (bedsdealing)</span></li>
+</ul>
+<p><span style="font-weight: 400;"><strong>task 2:</strong> พัฒนา Database สำหรับเก็บข้อมูลของสถานที่ให้บริการเตียง, ผู้ให้ บริการ และจำนวนเตียงที่ให้บริการ โดยใช้ MySQL ในการพัฒนา<br /></span></p>
+<ul>
+<li><span style="font-weight: 400;">ฐานข้อมูลที่ได้ทำการพัฒนาขึ้นจะต้องมีชนิดของข้อมูล หรือ Data type ที่เหมาะสมกับชนิดข้อมูลนั้นๆ<br /></span></li>
+<li><span style="font-weight: 400;">ฐานข้อมูลที่ได้ทำการพัฒนาขึ้นมาสามารถจัดเก็บข้อมูลที่จำเป็นในการใช้งานฟีเจอร์ ค้นหาและจองเตียงได้ ตามที่ได้ออกแบบไว้</span></li>
+</ul>
+<p><strong>Test Stratergies</strong></p>
+<p><strong>Unit test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend<br /></strong>เป็นการทดสอบตัว feature การค้นหาและจองเตียง ของระบบ โดยจะทำการทดสอบในส่วนของ วันเดือนปี ซึ่งมีขั้นตอนดังนี้<strong><br /></strong>
+<ol>
+<li><span style="font-weight: 400;">ทดสอบการเปลี่ยน format วันที่แบบปกติให้อยู่ในรูปแบบ ไทย โดยมีขั้นตอนย่อยดังนี้</span>
+<ol>
+<li><span style="font-weight: 400;">ทดสอบในส่วนของวันที่ ตั้งแต่วันที่ 1 - 31 (31 cases)</span></li>
+<li><span style="font-weight: 400;">ทดสอบในส่วนของเดือน ตั้งแต่มกราคม - ธันวาคม (12 cases)</span></li>
+<li><span style="font-weight: 400;">ทดสอบในส่วนของปี ตั้งแต่ 1970 - 2021 (51 cases)<br /></span></li>
+</ol>
+</li>
+</ol>
+</li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br />เป็นการทดสอบส่วนย่อยของระบบ โดยจะเน้นไปที่การทดสอบ Request ที่เข้ามา โดยที่เป็นส่วนสำคัญของระบบค้นหาและจองเตียง โดยจะแบ่งออกเป็น 2 ส่วน และมีการทดสอบด้วย Test case ต่างๆ ดังนี้<br /></span>
+<ol>
+<li><span style="font-weight: 400;"><strong>ทดสอบการเรียกข้อมูลของสถานที่ให้บริการเตียง</strong><br />การทดสอบในส่วนนี้จะใช้การ Get และ Post ในรูปแบบต่าง ๆ ในการทดสอบโดยแบ่งออกเป็น 3 รูปแบบ ดังนี้<br /></span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงที่มีเตียงพร้อมให้บริการ</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บรอการเตียงทั้งหมดที่มีเตียงพร้อมให้บริการได้จริงหรือไม่ (GET: /beds/available)</span></li>
+<li><span style="font-weight: 400;"><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงที่มีเตียงพร้อมให้บริการด้วยการค้นหา</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บริการที่มีเตียงพร้อมให้บริการด้วยการค้นหาได้จริงหรือไม่ (GET: /beds/search)<br /></span></li>
+<li><span style="font-weight: 400;"><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงโดยใช้เลขประจำตัวของผู้ให้บริการเตียง</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บริการว่าสามารถใช้เลขประจำตัวของผู้ให้บริการเตียงในการเรียกข้อมูลได้จริงหรือไม่ (GET: /bedsByUser)<br /></span></li>
+<li><span style="font-weight: 400;"><strong>ทำการเรียกดูข้อมูลรายละเอียดของสถานที่โดยใช้ ID ของเตียง :</strong> เพื่อทดสอบการเรียกดูข้อมูลรายละเอียดของเตียงโดยใช้ ID ของเตียงนั้น ๆว่าทำได้จริงหรือไม่<br /></span></li>
+</ul>
+</li>
+<li><span style="font-weight: 400;"><strong>ทดสอบระบบการจองเตียง&nbsp; และเรียกดูประวัติการจองเตียง</strong></span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>ทำการจองเตียงโดยที่สถานที่ให้บริการนั้น ๆ ไม่มีเตียงเพียงพอ:</strong> เพื่อทดสอบว่าสามารถทำการจองเตียงในขณะที่สถานที่ให้บริการมีจำนวนเตียงไม่เพียงพอได้หรือไม่ (POST: /bedsdealing)</span></li>
+<li><span style="font-weight: 400;"><strong>ทำการจองเตียงโดยใส่ข้อมูลทุกอย่างให้ถูกต้อง: </strong>เพื่อทดสอบว่าสามารถทำการจองเตียงได้หรือไม่ถ้าได้กรอกข้อมูลทุกอย่างถูกต้องแล้ว (POST: /bedsdealing)</span></li>
+<li><span style="font-weight: 400;"><strong>ทำการจองเตียงโดยที่ไมสามารถระบุข้อมูลของสถานที่ให้บริการ:</strong> เพื่อทดสอบว่าสามารถทำการจองเตียงได้หรือไม่ถ้าไม่สามารถระบุข้อมูลของสถานที่ให้บริการ (POST: /bedsdealing)<br /></span></li>
+<li><span style="font-weight: 400;"><strong>ทำการเรียกดูประวัติการจองเตียงของผู้ใช้:</strong> เพื่อทดสอบว่าสามารถเรียกดูข้อมูลประวัติการจองเตียงของผู้ใช้ได้หรือไม่ (GET: /bedsdealingByUser)</span></li>
+<li><span style="font-weight: 400;"><strong>ทำการเรียกดูประวัติการจองเตียงโดย ID ของผู้ใช้:</strong> เพื่อทดสอบว่าสามารถเรียกดูข้อมูลประวัติการจองเตียงผ่าน ID ของผู้ใช้ได้หรือไม่ (GET: /bedsdealing/customer/51)</span></li>
+<li><span style="font-weight: 400;"><strong>ทำการทดสอบการเปลี่ยนสถานะของสถานที่ให้บริการผ่าน ID ของสถานที่ให้บริการนั้น ๆ:</strong> เพื่อทดสอบว่าสามารถทำการเปลี่ยนสถานะของสถานที่ให้บริการได้หรือไม่</span></li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+<p><span style="font-weight: 400;"><strong>Component test</strong></span></p>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;"><strong>Frontend</strong></span>
+<p><span style="font-weight: 400;">เป็นการทดสอบว่าในแต่ละหน้าที่เกี่ยวข้องกับ feature </span><span style="font-weight: 400;">การค้นหาและจองเตียง</span><span style="font-weight: 400;">นั้น มีส่วนประกอบ หรือ component ที่ควรจะอยู่ในหน้านั้น ๆ ครบถ้วนหรือไม่ โดยจะเน้นเฉพาะส่วนของ Frontend ที่เกี่ยวข้อง การทดสอบในส่วน Component test จะสามารถแบ่งออกได้เป็น 1 ส่วน ดังนี้</span></p>
+<ol>
+<li><span style="font-weight: 400;"><strong>การทำ Component test ในส่วนของหน้าค้นหาเตียง </strong>เป็นการทดสอบเพื่อดูว่าหน้าค้นหาเตียง มีส่วนประกอบต่างๆครบถ้วนหรือไม่ โดยในหน้าค้นหาเตียง จะมีส่วนประกอบที่ต้องมีอยู่ทั้งหมด 2 ส่วนประกอบ ได้แก่</span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;">ช่องค้นหาสถานที่ให้บริการเตียง</span></li>
+<li><span style="font-weight: 400;">กล่องแสดงข้อมูลสถานที่ให้บริการเตียง</span></li>
+</ul>
+</li>
+</ol>
+</li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br />การทดสอบ component test ของ feature การค้นหาและจองเตียง ของฝั่ง Backend มี 2 ส่วนดังนี้<br /></span></li>
+</ul>
+<ul>
+<li><strong>ส่วนที่ 1: การทดสอบการเรียกข้อมูลของสถานที่ให้บริการเตียง</strong></li>
+<li style="list-style-type: none;">
+<ul style="list-style-type: square;">
+<li>สามารถเรียกดูจำนวนเตียงที่เหลือได้</li>
+<li>สามารถเรียกดูสถานที่ให้บริการผ่าน ID ได้</li>
+<li>สามารถเรียกดูข้อมูลสถานที่ให้บริการผ่าน User ได้</li>
+<li><span style="font-weight: 400;">สามารถตอบสนองต่อรายละเอียดของสถานที่ให้บริการได้</span></li>
+<li><span style="font-weight: 400;">สามารถทำการค้นหาเตียงได้</span></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><strong>ส่วนที่ 2: ทดสอบระบบการจองเตียง&nbsp; และเรียกดูประวัติการจองเตียง</strong>
+<ul style="list-style-type: square;">
+<li><strong><span style="font-weight: 400;">สามารถทำการจองเตียงได้</span></strong></li>
+<li><strong><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองผ่าน bed_id ได้</span></strong></li>
+<li><strong><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองของผู้ใช้</span></strong></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองผ่าน user id ได้</span></li>
+<li><strong><span style="font-weight: 400;">สามารถเรียกดูประวัติการจองของผู้ใช้ทุกคนได้</span></strong></li>
+</ul>
+</li>
+</ul>
+<p><strong>E2E test</strong></p>
+<ul style="list-style-type: square;">
+<li><strong>Frontend</strong><br />เป็นการทดสอบตัว feature ระบบการค้นหาและจองเตียง ตั้งแต่เริ่มต้น จนจบ ซึ่งจะเริ่มตั้งแต่หน้า Login เข้าสู่ระบบ =&gt; หน้า main =&gt; หน้าค้นหาเตียง =&gt; หน้าจองเตียง โดยมีจุดประสงค์เพื่อทดลองว่า feature นี้ สามารถใช้งานได้จริง โดยมีขั้นตอนดังนี้ โดยเริ่มจาก<br />
+<ol>
+<li><span style="font-weight: 400;">การกรอกข้อมูล email และ รหัสผ่านให้ถูกต้อง เพื่อลงชื่อเข้าใช้งานที่หน้า login</span></li>
+<li><span style="font-weight: 400;">กดปุ่ม ค้นหาเตียง ที่แถบ Nav bar เพื่อไปที่หน้า ค้นหาเตียง</span></li>
+<li><span style="font-weight: 400;">กรอกชื่อจังหวัด หรือคำที่ใกล้เคียง เพื่อค้นหาสถานที่ ที่ต้องการ</span></li>
+<li><span style="font-weight: 400;">กดปุ่ม ดูรายละเอียด ในช่องสถานที่ที่ต้องการ เพื่อไปที่หน้า จองเตียง</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">เลือกวันที่ต้องการจองให้ถูกต้อง</span></li>
+<li><span style="font-weight: 400;">กดปุ่ม จอง และยืนยัน</span></li>
+</ol>
+</li>
+<li><span style="font-weight: 400;"><strong>Backend</strong><br />เป็นการทดสอบการเรียก API ทั้งหมดที่เกี่ยวข้องกับ feature การค้นหา และจองเตียง ตั้งแต่การ Signin จนถึง การจองเตียง ดังนี้<br /></span>
+<ul style="list-style-type: square;">
+<li><span style="font-weight: 400;">POST: user/signin</span></li>
+<li><span style="font-weight: 400;">GET: bedsByUser</span></li>
+<li><span style="font-weight: 400;">POST: /users/signin</span></li>
+<li><span style="font-weight: 400;">POST: bedsdealing</span></li>
+<li><span style="font-weight: 400;">GET: bedsdealingByUser</span></li>
+<li><span style="font-weight: 400;">POST: /users/logout</span></li>
+<li><span style="font-weight: 400;">PUT: /bedsdealing/customer/104</span></li>
+</ul>
+</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Test Result</strong></p>
+<p><strong>Unit test<br /></strong></p>
+<ul style="list-style-type: square;">
+<li>
+<p><strong>Frontend</strong></p>
+<p>ผลการทดสอบ unit test ของ function การเปลี่ยน format วันที่แบบปกติให้อยู่ในรูปแบบ ไทย มีผลลัพธ์จากการทดสอบ ดังนี้</p>
+<ul style="list-style-type: square;">
+<li>ทดสอบในส่วนของวันที่ ตั้งแต่วันที่ 1 - 31 (31 cases)<br />ผลการทดสอบ : success (ผ่านทั้ง 31 case)</li>
+<li>ทดสอบในส่วนของเดือน ตั้งแต่มกราคม - ธันวาคม (12 cases)<br />ผลการทดสอบ : success (ผ่านทั้ง 12 case)</li>
+<li>ทดสอบในส่วนของปี ตั้งแต่ 1970 - 2021 (51 cases)<br />ผลการทดสอบ : success (ผ่านทั้ง 51 case)</li>
+</ul>
+</li>
+</ul>
+<p><img src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task9/15.PNG?raw=true" alt="" /></p>
+<ul style="list-style-type: square;">
+<li><strong>Backend</strong>
+<ol>
+<li><strong>ทดสอบการเรียกข้อมูลของสถานที่ให้บริการเตียง<br /></strong>การทดสอบในส่วนนี้จะใช้การGet และ Post ในรูปแบบต่าง ๆ ในการทดสอบโดยแบ่งออกเป็น 3 รูปแบบ ดังนี้<strong><br /></strong>
+<ul style="list-style-type: square;">
+<li><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงที่มีเตียงพร้อมให้บริการ</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บรอการเตียงทั้งหมดที่มีเตียงพร้อมให้บริการได้จริงหรือไม่ (GET: /beds/available) =&gt; <strong>Success (เรียกได้)</strong></li>
+<li><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงที่มีเตียงพร้อมให้บริการด้วยการค้นหา</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บริการที่มีเตียงพร้อมให้บริการด้วยการค้นหาได้จริงหรือไม่ (GET: /beds/search) =&gt; <strong>Success (เรียกได้)</strong></li>
+<li><strong>ทำการเรียกข้อมูลสถานที่ให้บริการเตียงโดยใช้เลขประจำตัวของผู้ให้บริการเตียง</strong><br /><strong>เป้าหมายในการทดสอบ :</strong> เพื่อทดสอบการเรียกข้อมูลของสถานที่ให้บริการว่าสามารถใช้เลขประจำตัวของผู้ให้บริการเตียงในการเรียกข้อมูลได้จริงหรือไม่ (GET: /bedsByUser) =&gt; <strong>Success (เรียกได้)</strong></li>
+<li><strong>ทำการเรียกดูข้อมูลรายละเอียดของสถานที่โดยใช้ ID ของเตียง : </strong>เพื่อทดสอบการเรียกดูข้อมูลรายละเอียดของเตียงโดยใช้ ID ของเตียงนั้น ๆว่าทำได้จริงหรือไม่ (GET: bed/125) =&gt;<strong> Success (เรียกได้)</strong></li>
