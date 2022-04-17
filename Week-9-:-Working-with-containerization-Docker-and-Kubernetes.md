@@ -1740,8 +1740,8 @@
 <td style="width: 29.9854%; text-align: center;">
 <p><span style="font-weight: 400;">นายปภัส&nbsp; เงาธัมมะสกุล</span></p>
 </td>
-<td style="width: 24.5997%;">&nbsp;</td>
-<td style="width: 27.802%;">&nbsp;</td>
+<td style="width: 24.5997%;">16.63%</td>
+<td style="width: 27.802%;">13.98%</td>
 </tr>
 <tr>
 <td style="width: 17.4672%; text-align: center;">
@@ -1750,8 +1750,8 @@
 <td style="width: 29.9854%; text-align: center;">
 <p><span style="font-weight: 400;">นายประธาน นาเวียง</span></p>
 </td>
-<td style="width: 24.5997%;">&nbsp;</td>
-<td style="width: 27.802%;">&nbsp;</td>
+<td style="width: 24.5997%;">16.74%</td>
+<td style="width: 27.802%;">8.60%</td>
 </tr>
 <tr>
 <td style="width: 17.4672%; text-align: center;">
@@ -1760,8 +1760,8 @@
 <td style="width: 29.9854%; text-align: center;">
 <p><span style="font-weight: 400;">นายพลัฏฐ์&nbsp; วงศ์สิทธิพรรุ่ง</span></p>
 </td>
-<td style="width: 24.5997%;">&nbsp;</td>
-<td style="width: 27.802%;">&nbsp;</td>
+<td style="width: 24.5997%;">16.66%</td>
+<td style="width: 27.802%;">11.29%</td>
 </tr>
 <tr>
 <td style="width: 17.4672%; text-align: center;">
@@ -1770,8 +1770,8 @@
 <td style="width: 29.9854%; text-align: center;">
 <p><span style="font-weight: 400;">นายพิชญะ&nbsp; สิงห์มีศรี</span></p>
 </td>
-<td style="width: 24.5997%;">&nbsp;</td>
-<td style="width: 27.802%;">&nbsp;</td>
+<td style="width: 24.5997%;">16.65%</td>
+<td style="width: 27.802%;">15.59%</td>
 </tr>
 <tr>
 <td style="width: 17.4672%; text-align: center;">
@@ -1780,8 +1780,8 @@
 <td style="width: 29.9854%; text-align: center;">
 <p><span style="font-weight: 400;">นายวิชยุตม์&nbsp; ทวิชัยยุทธ</span></p>
 </td>
-<td style="width: 24.5997%;">&nbsp;</td>
-<td style="width: 27.802%;">&nbsp;</td>
+<td style="width: 24.5997%;">16.66%</td>
+<td style="width: 27.802%;">15.59%</td>
 </tr>
 <tr>
 <td style="width: 17.4672%; text-align: center;">
@@ -1790,8 +1790,8 @@
 <td style="width: 29.9854%; text-align: center;">
 <p><span style="font-weight: 400;">นายอคิราภ์&nbsp; สีแสนยง</span></p>
 </td>
-<td style="width: 24.5997%;">&nbsp;</td>
-<td style="width: 27.802%;">&nbsp;</td>
+<td style="width: 24.5997%;">16.65%</td>
+<td style="width: 27.802%;">34.95%</td>
 </tr>
 </tbody>
 </table>
